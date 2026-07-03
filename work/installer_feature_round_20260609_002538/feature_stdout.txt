@@ -1,0 +1,319 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Please                                             Please                                             Please report                                      Please report                                      Please report bugs                                 Please report bugs                                 Please report bugs at                              Please report bugs at                              
+https://www.craftos-pc.cc/bugreport.               https://www.craftos-pc.cc/bugreport.               https://www.craftos-pc.cc/bugreport. Thanks!       
+OK:                                                OK:                                                OK: Sound                                          OK: Sound                                          OK: Sound Manager                                  OK: Sound Manager                                  OK: Sound Manager vorhanden                        
+OK:                                                OK:                                                OK: Trash                                          OK: Trash                                          OK: Trash Manager                                  OK: Trash Manager                                  OK: Trash Manager vorhanden                        
+OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo API                                 OK: Systeminfo API                                 OK: Systeminfo API vorhanden                       
+OK:                                                OK:                                                OK: Exit                                           OK: Exit                                           OK: Exit API                                       OK: Exit API                                       OK: Exit API vorhanden                             
+OK:                                                OK:                                                OK: Trash                                          OK: Trash                                          OK: Trash API                                      OK: Trash API                                      OK: Trash API vorhanden                            
+OK:                                                OK:                                                OK: Bootdauer                                      OK: Bootdauer                                      OK: Bootdauer Setting                              OK: Bootdauer Setting                              OK: Bootdauer Setting vorhanden                    
+OK:                                                OK:                                                OK: Boot-Sound                                     OK: Boot-Sound                                     OK: Boot-Sound Setting                             OK: Boot-Sound Setting                             OK: Boot-Sound Setting vorhanden                   
+OK:                                                OK:                                                OK: Shutdown-Sound                                 OK: Shutdown-Sound                                 OK: Shutdown-Sound Setting                         OK: Shutdown-Sound Setting                         OK: Shutdown-Sound Setting vorhanden               
+OK:                                                OK:                                                OK: Update-Kanal                                   OK: Update-Kanal                                   OK: Update-Kanal Setting                           OK: Update-Kanal Setting                           OK: Update-Kanal Setting vorhanden                 
+OK:                                                OK:                                                OK: Update-Kanal                                   OK: Update-Kanal                                   OK: Update-Kanal speicherbar                       
+OK:                                                OK:                                                OK: Rechner                                        OK: Rechner                                        OK: Rechner startet                                
+OK:                                                OK:                                                OK: Rechner                                        OK: Rechner                                        OK: Rechner berechnet                              OK: Rechner berechnet                              OK: Rechner berechnet sicher                       
+OK:                                                OK:                                                OK: Spiele-App                                     OK: Spiele-App                                     OK: Spiele-App startet                             
+OK:                                                OK:                                                OK: Notizen-App                                    OK: Notizen-App                                    OK: Notizen-App startet                            
+OK:                                                OK:                                                OK: Neue                                           OK: Neue                                           OK: Neue Notiz                                     OK: Neue Notiz                                     OK: Neue Notiz moeglich                            
+OK:                                                OK:                                                OK: Notiz                                          OK: Notiz                                          OK: Notiz speicherbar                              
+Please report bugs at                              
+https://www.craftos-pc.cc/bugreport. Thanks!       
+OK: Sound Manager vorhanden                        
+OK: Trash Manager vorhanden                        
+OK: Systeminfo API vorhanden                       
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+                                                   OK:                                                OK:                                                OK: Notiz-Datei                                    OK: Notiz-Datei                                    OK: Notiz-Datei angelegt                           
+https://www.craftos-pc.cc/bugreport. Thanks!       
+OK: Sound Manager vorhanden                        
+OK: Trash Manager vorhanden                        
+OK: Systeminfo API vorhanden                       
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+                                                   OK:                                                OK:                                                OK: Datei                                          OK: Datei                                          OK: Datei in                                       OK: Datei in                                       OK: Datei in Papierkorb                            OK: Datei in Papierkorb                            OK: Datei in Papierkorb verschiebbar               
+OK: Sound Manager vorhanden                        
+OK: Trash Manager vorhanden                        
+OK: Systeminfo API vorhanden                       
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+                                                   OK:                                                OK:                                                OK: Papierkorb                                     OK: Papierkorb                                     OK: Papierkorb listet                              OK: Papierkorb listet                              OK: Papierkorb listet Datei                        
+OK: Trash Manager vorhanden                        
+OK: Systeminfo API vorhanden                       
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+                                                   OK:                                                OK:                                                OK: Papierkorb                                     OK: Papierkorb                                     OK: Papierkorb restore                             OK: Papierkorb restore                             OK: Papierkorb restore moeglich                    
+OK: Systeminfo API vorhanden                       
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+                                                   OK:                                                OK:                                                OK: Papierkorb                                     OK: Papierkorb                                     OK: Papierkorb leerbar                             
+OK: Exit API vorhanden                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+                                                   OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo Version                             
+OK: Trash API vorhanden                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+                                                   OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo Prozesse                            
+OK: Bootdauer Setting vorhanden                    
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+OK: Systeminfo Prozesse                            
+                                                   OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo Fenster                             
+OK: Boot-Sound Setting vorhanden                   
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+OK: Systeminfo Prozesse                            
+OK: Systeminfo Fenster                             
+                                                   OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo Speakerstatus                       
+OK: Shutdown-Sound Setting vorhanden               
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+OK: Systeminfo Prozesse                            
+OK: Systeminfo Fenster                             
+OK: Systeminfo Speakerstatus                       
+                                                   OK:                                                OK:                                                OK: Systeminfo                                     OK: Systeminfo                                     OK: Systeminfo Monitorstatus                       
+OK: Update-Kanal Setting vorhanden                 
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+OK: Systeminfo Prozesse                            
+OK: Systeminfo Fenster                             
+OK: Systeminfo Speakerstatus                       
+OK: Systeminfo Monitorstatus                       
+                                                   OK:                                                OK:                                                OK: Fenster                                        OK: Fenster                                        OK: Fenster fuer                                   OK: Fenster fuer                                   OK: Fenster fuer Exit                              OK: Fenster fuer Exit                              OK: Fenster fuer Exit vorhanden                    
+OK: Update-Kanal speicherbar                       
+OK: Rechner startet                                
+OK: Rechner berechnet sicher                       
+OK: Spiele-App startet                             
+OK: Notizen-App startet                            
+OK: Neue Notiz moeglich                            
+OK: Notiz speicherbar                              
+OK: Notiz-Datei angelegt                           
+OK: Datei in Papierkorb verschiebbar               
+OK: Papierkorb listet Datei                        
+OK: Papierkorb restore moeglich                    
+OK: Papierkorb leerbar                             
+OK: Systeminfo Version                             
+OK: Systeminfo Prozesse                            
+OK: Systeminfo Fenster                             
+OK: Systeminfo Speakerstatus                       
+OK: Systeminfo Monitorstatus                       
+OK: Fenster fuer Exit vorhanden                    
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+ShadowOS                                           ShadowOS                                           ShadowOS beendet.                                  ShadowOS beendet.                                  ShadowOS beendet. Zurueck                          ShadowOS beendet. Zurueck                          ShadowOS beendet. Zurueck in                       ShadowOS beendet. Zurueck in                       ShadowOS beendet. Zurueck in CraftOS.              
+OK:                                                OK:                                                OK: ShadowOS                                       OK: ShadowOS                                       OK: ShadowOS verlassen                             OK: ShadowOS verlassen                             OK: ShadowOS verlassen stoppt                      OK: ShadowOS verlassen stoppt                      OK: ShadowOS verlassen stoppt Loop                 
+OK:                                                OK:                                                OK: ShadowOS                                       OK: ShadowOS                                       OK: ShadowOS verlassen                             OK: ShadowOS verlassen                             OK: ShadowOS verlassen schliesst                   OK: ShadowOS verlassen schliesst                   OK: ShadowOS verlassen schliesst Fenster           
+FEATURE_ROUND_SMOKE_OK                             

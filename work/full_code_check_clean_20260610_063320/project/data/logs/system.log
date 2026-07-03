@@ -1,0 +1,32 @@
+[2026-06-10 06:33:47] Phase-1-Smoke-Test System-Log.
+[2026-06-10 06:33:47] snapshot erstellt: snapshot_2026_06_10_063347.cfg (theme_change)
+[2026-06-10 06:33:47] Theme gesetzt: matrix
+[2026-06-10 06:33:48] snapshot erstellt: snapshot_2026_06_10_063348.cfg (wallpaper_change)
+[2026-06-10 06:33:48] Benachrichtigung: Phase-2-Test
+[2026-06-10 06:33:48] snapshot erstellt: snapshot_2026_06_10_063348_1.cfg (theme_change)
+[2026-06-10 06:33:48] Theme gesetzt: shadow_dark
+[2026-06-10 06:33:48] snapshot erstellt: snapshot_2026_06_10_063348_2.cfg (wallpaper_change)
+[2026-06-10 06:33:48] Benachrichtigung: Neue Nachricht von Kasi
+[2026-06-10 06:33:48] Benachrichtigung: Neue Nachricht von Node43
+[2026-06-10 06:33:48] snapshot erstellt: snapshot_2026_06_10_063348_3.cfg (package_install_notes_demo)
+[2026-06-10 06:33:49] Benachrichtigung: Package installiert: notes_demo
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349.cfg (package_remove_notes_demo)
+[2026-06-10 06:33:49] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349_1.cfg (plugin_enable_example_tools)
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349_2.cfg (plugin_disable_example_tools)
+[2026-06-10 06:33:49] backup erstellt: backup_2026_06_10_063349.cfg (phase5_restore)
+[2026-06-10 06:33:49] Backup wiederhergestellt: shadowos/data/backups/backup_2026_06_10_063349.cfg
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349_3.cfg (phase5_manual)
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349_4.cfg (package_install_notes_demo)
+[2026-06-10 06:33:49] Benachrichtigung: Package installiert: notes_demo
+[2026-06-10 06:33:49] snapshot erstellt: snapshot_2026_06_10_063349_5.cfg (package_remove_notes_demo)
+[2026-06-10 06:33:49] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-10 06:33:49] App im Safe Mode blockiert: chat
+[2026-06-10 06:33:49] Benachrichtigung: Safe Mode: App blockiert.
+[2026-06-10 06:33:50] Benachrichtigung: Monitorrolle gespeichert.
+[2026-06-10 06:33:51] Benachrichtigung: Notiz gespeichert.
+[2026-06-10 06:33:51] Datei in Papierkorb verschoben: data/trash_feature_round.txt
+[2026-06-10 06:33:51] Datei aus Papierkorb wiederhergestellt: data/trash_feature_round.txt
+[2026-06-10 06:33:51] Datei in Papierkorb verschoben: data/trash_feature_round.txt
+[2026-06-10 06:33:51] Papierkorb geleert.
+[2026-06-10 06:33:52] Theme gesetzt: shadow_dark

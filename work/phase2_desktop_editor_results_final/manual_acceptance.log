@@ -1,0 +1,299 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Bootsequenz                                    OK: Bootsequenz                                    OK: Bootsequenz abgeschlossen                      
+OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop renderbar                              
+OK:                                                OK:                                                OK: Startmenue                                     OK: Startmenue                                     OK: Startmenue renderbar                           
+OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal geoeffnet                             
+OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings geoeffnet                             
+OK:                                                OK:                                                OK: Datei-Manager                                  OK: Datei-Manager                                  OK: Datei-Manager geoeffnet                        
+OK:                                                OK:                                                OK: Chat-App                                       OK: Chat-App                                       OK: Chat-App geoeffnet                             
+OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal minimierbar                           
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+                                                   OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings schliessbar                           
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+                                                   OK:                                                OK:                                                OK: Neustart                                       OK: Neustart                                       OK: Neustart angefordert                           
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+                                                   OK:                                                OK:                                                OK: Neustart-Boot                                  OK: Neustart-Boot                                  OK: Neustart-Boot erfolgreich                      
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+                                                   OK:                                                OK:                                                OK: Boot-Log                                       OK: Boot-Log                                       OK: Boot-Log vorhanden                             
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+                                                   OK:                                                OK:                                                OK: System-Log                                     OK: System-Log                                     OK: System-Log vorhanden                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+                                                   OK:                                                OK:                                                OK: App-Log                                        OK: App-Log                                        OK: App-Log vorhanden                              
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+                                                   OK:                                                OK:                                                OK: Error-Log                                      OK: Error-Log                                      OK: Error-Log vorhanden                            
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+OK: Error-Log vorhanden                            
+                                                   OK:                                                OK:                                                OK: Crash                                          OK: Crash                                          OK: Crash Reports                                  OK: Crash Reports                                  OK: Crash Reports leer                             
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+OK: Error-Log vorhanden                            
+OK: Crash Reports leer                             
+                                                   MANUAL_ACCEPTANCE_OK                               
+                                                   
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+OK: Error-Log vorhanden                            
+OK: Crash Reports leer                             
+MANUAL_ACCEPTANCE_OK                               
+                                                   REPORT=shadowos/tests/reports/manual_acceptance_rep
+ 
+
+OK: Bootsequenz abgeschlossen                      
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+OK: Error-Log vorhanden                            
+OK: Crash Reports leer                             
+MANUAL_ACCEPTANCE_OK                               
+REPORT=shadowos/tests/reports/manual_acceptance_rep
+                                                   ort.md                                             
+OK: Desktop renderbar                              
+OK: Startmenue renderbar                           
+OK: Terminal geoeffnet                             
+OK: Settings geoeffnet                             
+OK: Datei-Manager geoeffnet                        
+OK: Chat-App geoeffnet                             
+OK: Terminal minimierbar                           
+OK: Settings schliessbar                           
+OK: Neustart angefordert                           
+OK: Neustart-Boot erfolgreich                      
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+OK: Error-Log vorhanden                            
+OK: Crash Reports leer                             
+MANUAL_ACCEPTANCE_OK                               
+REPORT=shadowos/tests/reports/manual_acceptance_rep
+ort.md                                             
+                                                   

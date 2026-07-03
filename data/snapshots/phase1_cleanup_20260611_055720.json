@@ -1,0 +1,743 @@
+﻿{
+    "kind":  "phase1_cleanup_snapshot",
+    "created":  "2026-06-11T05:57:21",
+    "backup":  "C:\\Users\\tobia\\Documents\\Codex\\2026-06-08\\files-mentioned-by-the-user-shadowos-2\\data\\backups\\phase1_cleanup_20260611_055720",
+    "file_count":  147,
+    "files":  [
+                  {
+                      "path":  "boot.lua",
+                      "bytes":  984,
+                      "sha256":  "B4B9683D81473D123933D08342FE86053D63A9638B0C9351DD21BD2E50C1B581"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  6229,
+                      "sha256":  "285648DB4464BBC5524DCDDCB2DFB42DE28113968E278C7F597ABA42B85FE56F"
+                  },
+                  {
+                      "path":  "ShadowOS_ProjectAnalysis_And_Roadmap.md",
+                      "bytes":  11711,
+                      "sha256":  "672ED8224D670BC37BC30895BF23875324640279DA2226B9A61AD7779971C09F"
+                  },
+                  {
+                      "path":  "startup.lua",
+                      "bytes":  83,
+                      "sha256":  "0D2E3CD146B856726DF61F820BE451A6E4DD81BA70C65AD95F99B657F724AE20"
+                  },
+                  {
+                      "path":  "apps/appmanager.app",
+                      "bytes":  344,
+                      "sha256":  "53B5B5A2B27D8D1F05ADFF154FC466DDFD3DACB9C36789AE890C632E9A027E69"
+                  },
+                  {
+                      "path":  "apps/app_manager.lua",
+                      "bytes":  6092,
+                      "sha256":  "A931428AC67451D2FD423B9BFD9390964E522CFAB8D35AD790F4A508D53D5518"
+                  },
+                  {
+                      "path":  "apps/browser.app",
+                      "bytes":  274,
+                      "sha256":  "2D9A4424136C1DB64A2AE429B4DAD626C842D3E44DE8327300FC18A7DC5CC02F"
+                  },
+                  {
+                      "path":  "apps/browser.lua",
+                      "bytes":  804,
+                      "sha256":  "7CE431A2B9221001D2A3C38F0DBAA795D3042F59AFDB5C71E6CE46F9FEB76E62"
+                  },
+                  {
+                      "path":  "apps/calculator.app",
+                      "bytes":  247,
+                      "sha256":  "D22A11D07C6DB3196BA08E29647EAD34A4C948F3AA7CD659E4633F8EFD752624"
+                  },
+                  {
+                      "path":  "apps/calculator.lua",
+                      "bytes":  5476,
+                      "sha256":  "1E791DFF38B78ED01CA8AB8150714DB3F3696D0F1C0EA088721B85D8D3D05456"
+                  },
+                  {
+                      "path":  "apps/chat.app",
+                      "bytes":  274,
+                      "sha256":  "0031171EC045F93288BEFFFDD46CF5BBE53CD65B5853044A7C743984263AF83F"
+                  },
+                  {
+                      "path":  "apps/chat.lua",
+                      "bytes":  5484,
+                      "sha256":  "B8DB633003047052F02B9BBF7A94C6A3BC38253A2B1CDE0765C88BD73B98B60C"
+                  },
+                  {
+                      "path":  "apps/devtools.app",
+                      "bytes":  325,
+                      "sha256":  "5CB0DDDA050A4C452DA5CFA1D6DB54755B77E4C15991EF5D86CB30E7CC49BF53"
+                  },
+                  {
+                      "path":  "apps/dev_tools.lua",
+                      "bytes":  4453,
+                      "sha256":  "95256AE62C0112A1C40F61D484E7C7757DBF3EA49C513AC04EE834C248896E76"
+                  },
+                  {
+                      "path":  "apps/files.app",
+                      "bytes":  257,
+                      "sha256":  "7A5ED05D14C7236EE0CF669224CD99E19FECF4A5F051D215F2A57750F7635452"
+                  },
+                  {
+                      "path":  "apps/file_manager.lua",
+                      "bytes":  6249,
+                      "sha256":  "E93ADC1F2BB6B300AB35035519D57D615DA06D6099E12B186E71C6BBC6D42820"
+                  },
+                  {
+                      "path":  "apps/games.app",
+                      "bytes":  257,
+                      "sha256":  "7CCB757F8FE4E465FDB2799CC741321C238AEF93C7384379F5BB4311F1C55353"
+                  },
+                  {
+                      "path":  "apps/games.lua",
+                      "bytes":  2032,
+                      "sha256":  "E9909C363B9739CFAA802DD66AF2B72CDFDBD74BFC801662C80AB5F0E6323D5A"
+                  },
+                  {
+                      "path":  "apps/notes.app",
+                      "bytes":  254,
+                      "sha256":  "FCA91C8A9A51346607752EAFB32DBD0919023F2F77B39A30AB302075341B562B"
+                  },
+                  {
+                      "path":  "apps/notes.lua",
+                      "bytes":  7462,
+                      "sha256":  "4B36DDC9C5A6732A3A9E76A0902C1FC7EA91974370921FDC12841620C3E6FDF1"
+                  },
+                  {
+                      "path":  "apps/packages.app",
+                      "bytes":  311,
+                      "sha256":  "159E4937FD174504B636E7526794030C87CB2BA53B9486FE2C4973889C2BDA58"
+                  },
+                  {
+                      "path":  "apps/package_manager.lua",
+                      "bytes":  3798,
+                      "sha256":  "9DFEF1A5FC78910B9459E938A2FE31A83B9F8DE016B5FCEF3FA6E299F2D8E12F"
+                  },
+                  {
+                      "path":  "apps/paint.app",
+                      "bytes":  330,
+                      "sha256":  "B11A2170F5906B3D7103EA7AC24290F1B0CE1AB9CFDC9FD4D38D9E69C12FEB64"
+                  },
+                  {
+                      "path":  "apps/paint.lua",
+                      "bytes":  6723,
+                      "sha256":  "1CAD288897FB00CD5863BD70C51EC0509900701C4AA5D267F0A7F4F31E07305D"
+                  },
+                  {
+                      "path":  "apps/printer.app",
+                      "bytes":  349,
+                      "sha256":  "04484F7793CA46B0649A6CFB954CD0908EF21A2E4B7A844919A6153DC792C268"
+                  },
+                  {
+                      "path":  "apps/printer.lua",
+                      "bytes":  5822,
+                      "sha256":  "D0F4F935A4488CADB9689797C8BF27FFB2D94F33FFFFEE784DCA6107D3FA24FA"
+                  },
+                  {
+                      "path":  "apps/settings.app",
+                      "bytes":  300,
+                      "sha256":  "7599D2C51BD7BFE90F4A78F5C2677F0B0D1B420CD03E71E122175698565560B2"
+                  },
+                  {
+                      "path":  "apps/settings.lua",
+                      "bytes":  20920,
+                      "sha256":  "432B5C1D902B2DFAE96B0B81484B4BDC47C1A3EBF90BF26E5187A8AD8B056E86"
+                  },
+                  {
+                      "path":  "apps/shadowpaint_pro.app",
+                      "bytes":  292,
+                      "sha256":  "1E97A2070F551B1DA510D93139654240E9FC04212A3B0C789D72E67F3FAAA5DE"
+                  },
+                  {
+                      "path":  "apps/shadowpaint_pro.lua",
+                      "bytes":  835,
+                      "sha256":  "69CC579B2C784C775CB49F1DA1E777A56A34616A28704EC1A885027CB0ABF225"
+                  },
+                  {
+                      "path":  "apps/snake.app",
+                      "bytes":  270,
+                      "sha256":  "0AEB52C4A6319FB82AC1DB3F54AB102A2C5050B27826599261D16AA36B317A7A"
+                  },
+                  {
+                      "path":  "apps/terminal.app",
+                      "bytes":  296,
+                      "sha256":  "F00F3F265281A04636680FF0A17356A200557C4C07E09CEA7083CBBD410C96BD"
+                  },
+                  {
+                      "path":  "apps/terminal.lua",
+                      "bytes":  13237,
+                      "sha256":  "63E8204346630576689D55492E00E0DAB1BE3DA9DE2315719003F3A68FAACFDC"
+                  },
+                  {
+                      "path":  "apps/wallpaper_platform.app",
+                      "bytes":  295,
+                      "sha256":  "31AD499DE797C28EAD0753343275F403AD75BB2438EB14F9EAE4F8CCB3C23308"
+                  },
+                  {
+                      "path":  "apps/wallpaper_platform.lua",
+                      "bytes":  862,
+                      "sha256":  "C0E38C975EC1376E3B1DA57153329CB61E739E7BAC9EC0766549DAC40198567D"
+                  },
+                  {
+                      "path":  "apps/games/.keep",
+                      "bytes":  1,
+                      "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+                  },
+                  {
+                      "path":  "apps/games/snake.lua",
+                      "bytes":  4363,
+                      "sha256":  "C3204269887681B8A0540640F755AA353725F693EAFAD5E4DEE910DCEF873AE2"
+                  },
+                  {
+                      "path":  "config/0.json",
+                      "bytes":  128,
+                      "sha256":  "9596CCE9571FA5D69FD54333E73AA71CB1950E4DE1CAE0EE04DE3DC9552E3D8C"
+                  },
+                  {
+                      "path":  "config/global.json",
+                      "bytes":  1808,
+                      "sha256":  "560C2C222C5A030F27B2076927898DDF1AC161F8FA01AEB9B32B5A5E092DA715"
+                  },
+                  {
+                      "path":  "data/app_state.cfg",
+                      "bytes":  979,
+                      "sha256":  "BBF6218ABD84CB63A7CE3AFC81B2EE29AF41649A9F57AF6CB5C78A6DFF053C52"
+                  },
+                  {
+                      "path":  "data/app_store.cfg",
+                      "bytes":  528,
+                      "sha256":  "82D6EA22CA5D0F72959579D2C9D35CDA0EA0E2EADF35FDA5C4CD0FB6586CEF82"
+                  },
+                  {
+                      "path":  "data/chat_history.cfg",
+                      "bytes":  40,
+                      "sha256":  "65E57B656EC35DF63E80A48CDD5A886F5C86BD48BA960B99783FAD269DC5C505"
+                  },
+                  {
+                      "path":  "data/contacts.cfg",
+                      "bytes":  4,
+                      "sha256":  "D914176FD50BD7F565700006A31AA97B79D3AD17CEE20C8E5FF2061D5CB74817"
+                  },
+                  {
+                      "path":  "data/desktop_icons.cfg",
+                      "bytes":  1162,
+                      "sha256":  "EBB9A3A1D044EFB36F51699CB1D812B3F773067F12458205D4B65F0A7A41DEAD"
+                  },
+                  {
+                      "path":  "data/installed_packages.cfg",
+                      "bytes":  2,
+                      "sha256":  "44136FA355B3678A1146AD16F7E8649E94FB4FC21FE77E8310C060F61CAAFF8A"
+                  },
+                  {
+                      "path":  "data/monitor_layout.cfg",
+                      "bytes":  72,
+                      "sha256":  "776653DBD54B0BCD32D59B11502D925FEF4561DB2B9F048B9AFAEA1BCAD3F9D1"
+                  },
+                  {
+                      "path":  "data/plugin_state.cfg",
+                      "bytes":  48,
+                      "sha256":  "DCCECAFF07A2597E76EF106E120203D7C186D44857875605F4390F3ACC7CAFF1"
+                  },
+                  {
+                      "path":  "data/recovery_state.cfg",
+                      "bytes":  50,
+                      "sha256":  "2AE9CA41764AC7367CE1337885D10DE3D958442816636188587FF51BDCC21939"
+                  },
+                  {
+                      "path":  "data/settings.cfg",
+                      "bytes":  797,
+                      "sha256":  "4560DCB28BD7DED510DD8D2C795F94E1CDAB3D930BC268473DAE8EBD814304D5"
+                  },
+                  {
+                      "path":  "data/games/.keep",
+                      "bytes":  1,
+                      "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+                  },
+                  {
+                      "path":  "data/lang/de.lua",
+                      "bytes":  3957,
+                      "sha256":  "B98E1D25668E3E81E80896A0773845165C0097411ED35C7FA1CC471BB0D4C0BA"
+                  },
+                  {
+                      "path":  "data/lang/en.lua",
+                      "bytes":  3847,
+                      "sha256":  "74C98B17EDCC58FFC99C929E42C7694400FE74BA8E1788BA8E8E4065A06932C1"
+                  },
+                  {
+                      "path":  "data/logs/apps.log",
+                      "bytes":  1825,
+                      "sha256":  "869A6F5454E0B93F618DA7B3870DD91C3079C39EC8E4E29E7AC50757E3553F9D"
+                  },
+                  {
+                      "path":  "data/logs/apps.log.1",
+                      "bytes":  17442,
+                      "sha256":  "BF0927B2813CEF18DEAA5073AC99B3298E61DBF7EBFE9C1D34A17C5185ECB45E"
+                  },
+                  {
+                      "path":  "data/logs/boot.log",
+                      "bytes":  2584,
+                      "sha256":  "BC4D6985AA609D5A68439BDBF6E0675865A4CC93D882D35974EBFB3E4BF26649"
+                  },
+                  {
+                      "path":  "data/logs/boot.log.1",
+                      "bytes":  18039,
+                      "sha256":  "A03CB02A046C9D3FA37C431E4F62C8D8879AF1332CD6E38664912AC866023D09"
+                  },
+                  {
+                      "path":  "data/logs/errors.log",
+                      "bytes":  980,
+                      "sha256":  "15E6737C1F423A61769F0C0834BED9D0FB4D94EB0E473FBDBC8B00FA533575F2"
+                  },
+                  {
+                      "path":  "data/logs/network.log",
+                      "bytes":  3809,
+                      "sha256":  "D56C70472A3F35F019910ACAEE5D03EB9C15A6AEA2A46EAFD06AA87E2399082E"
+                  },
+                  {
+                      "path":  "data/logs/system.log",
+                      "bytes":  1011,
+                      "sha256":  "D1D7A23A00466F9107CE1287D129D72A7D126DC0E664E2EF42AC028811E539DE"
+                  },
+                  {
+                      "path":  "data/logs/system.log.1",
+                      "bytes":  24880,
+                      "sha256":  "68BA7A1D497763135CAD52B8D3326ED6FAB078FD22CCBF749ECB991DD9FB0130"
+                  },
+                  {
+                      "path":  "data/notes/.keep",
+                      "bytes":  1,
+                      "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+                  },
+                  {
+                      "path":  "data/paint/.keep",
+                      "bytes":  5,
+                      "sha256":  "F660A7996DEACFBC7560E4240054A8AD82EB02FE25A95064257E07084BCACB85"
+                  },
+                  {
+                      "path":  "data/paint/paint_1.nfp",
+                      "bytes":  250,
+                      "sha256":  "902D7014403AB94A6AC38F36FBEEFCA5F475F8CAD3B5512B43A451AD1964AEC7"
+                  },
+                  {
+                      "path":  "data/paint/paint_2.nfp",
+                      "bytes":  250,
+                      "sha256":  "902D7014403AB94A6AC38F36FBEEFCA5F475F8CAD3B5512B43A451AD1964AEC7"
+                  },
+                  {
+                      "path":  "data/themes/kali_inspired.cfg",
+                      "bytes":  389,
+                      "sha256":  "111DD830B6F1C3FC29014631DE3AE11839686763F8D0270C8E0F70C63AB2C34D"
+                  },
+                  {
+                      "path":  "data/themes/matrix.cfg",
+                      "bytes":  379,
+                      "sha256":  "E36CC467DA05B0024E1C56FDBA96429A26B5EB00C78609B12FE839207B4B3F70"
+                  },
+                  {
+                      "path":  "data/themes/retro.cfg",
+                      "bytes":  366,
+                      "sha256":  "9F2B636C3F587C18370F8332EEA85ABE5348A28B23465910CB1BF4EE7F4D2BA4"
+                  },
+                  {
+                      "path":  "data/themes/shadow_dark.cfg",
+                      "bytes":  393,
+                      "sha256":  "AFD0AD4F79DC0C46AFFC4C596DEF7228A770AF2EE019C7DDA9C919183CE47196"
+                  },
+                  {
+                      "path":  "data/tmp/backup_logger/data/logs/system.log",
+                      "bytes":  416,
+                      "sha256":  "EA5021FD89A266DCC4C84F1F4164A527AE19A8F90D8C8705836435C78F477DD2"
+                  },
+                  {
+                      "path":  "data/trash/.keep",
+                      "bytes":  1,
+                      "sha256":  "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+                  },
+                  {
+                      "path":  "data/trash/index.cfg",
+                      "bytes":  2,
+                      "sha256":  "44136FA355B3678A1146AD16F7E8649E94FB4FC21FE77E8310C060F61CAAFF8A"
+                  },
+                  {
+                      "path":  "data/wallpapers/shadowos.nfp",
+                      "bytes":  407,
+                      "sha256":  "732F815CEE90959068EFB6B14B04A5C333C729C1F0E332FFED3A80206A99DA65"
+                  },
+                  {
+                      "path":  "data/wallpapers/smoke_wallpaper.nfp",
+                      "bytes":  250,
+                      "sha256":  "902D7014403AB94A6AC38F36FBEEFCA5F475F8CAD3B5512B43A451AD1964AEC7"
+                  },
+                  {
+                      "path":  "data/wallpapers/smoke_wallpaper_1.nfp",
+                      "bytes":  250,
+                      "sha256":  "902D7014403AB94A6AC38F36FBEEFCA5F475F8CAD3B5512B43A451AD1964AEC7"
+                  },
+                  {
+                      "path":  "docs/future_projects.md",
+                      "bytes":  805,
+                      "sha256":  "36F8D39BEB365DC6123F33D54885F3D35A6B9117FDD1739BB9E4BCC7C25C6BFA"
+                  },
+                  {
+                      "path":  "lib/shadow_api.lua",
+                      "bytes":  14584,
+                      "sha256":  "CB950D8179936BD74F818D6FFB01D4D69A7775169BADB6F6FFFD532C9B72CD6C"
+                  },
+                  {
+                      "path":  "plugins/example_tools.cfg",
+                      "bytes":  426,
+                      "sha256":  "9791128AD2696ED66BF2CD7B32E2BD3F729525DD534660BC33606B7C46B59D9F"
+                  },
+                  {
+                      "path":  "system/animation_manager.lua",
+                      "bytes":  1839,
+                      "sha256":  "8468705EACF1C4CF48C721BA5B72B443BEC7C2175D9645D2C46855C6C98AF5E8"
+                  },
+                  {
+                      "path":  "system/app_manager.lua",
+                      "bytes":  6383,
+                      "sha256":  "153B25EC7027C6E797415CC071EDE749B49B533B208F6B5304195F9FD85ECB24"
+                  },
+                  {
+                      "path":  "system/app_store.lua",
+                      "bytes":  2169,
+                      "sha256":  "A6C196AAC8AA19EDECAE6FCAAF4706ACFBDB91283DC6737F99B8D94AC7EB6C78"
+                  },
+                  {
+                      "path":  "system/backup_manager.lua",
+                      "bytes":  8823,
+                      "sha256":  "1C6456EE97FE28F58537815DADCE8B4185CDBA5331986A76A0BACCCF55F65B03"
+                  },
+                  {
+                      "path":  "system/chat_history.lua",
+                      "bytes":  2757,
+                      "sha256":  "EE7C1BA475764558C56E45B1BB3C5B2E367F27B0D34907EA941B1D499FEB34AB"
+                  },
+                  {
+                      "path":  "system/contact_manager.lua",
+                      "bytes":  2634,
+                      "sha256":  "8A9E24285199707DDDBAF42CB119E12F751D947B2E9136CC2677F6F292BF1E03"
+                  },
+                  {
+                      "path":  "system/crash_reporter.lua",
+                      "bytes":  2548,
+                      "sha256":  "2DE1CFD6530D556D34D72B90AF081BB286B26E4EB323D258FC85124EDCC1856E"
+                  },
+                  {
+                      "path":  "system/desktop.lua",
+                      "bytes":  8611,
+                      "sha256":  "1999406D4E875FD8B2AECB4F3AAEEEBFAEDC326FC9FF3EF4D972BFE1BA39875E"
+                  },
+                  {
+                      "path":  "system/desktop_icons.lua",
+                      "bytes":  5295,
+                      "sha256":  "CB721E4B5D8CF59C10F6FB8A58BAF82643CC44CBD43AB8ED69E8E8FAF54433DA"
+                  },
+                  {
+                      "path":  "system/developer_tools.lua",
+                      "bytes":  1121,
+                      "sha256":  "812C4F97927C41FBF6C24C4712F352DC0F11637B7F582675B12B81D170B4F843"
+                  },
+                  {
+                      "path":  "system/display_manager.lua",
+                      "bytes":  4654,
+                      "sha256":  "C6ADEC6E713CDE44D42453F0E6F0B61226F10B3F6606AD04EE94D9247F376854"
+                  },
+                  {
+                      "path":  "system/kernel.lua",
+                      "bytes":  20441,
+                      "sha256":  "4F52D0EC6E3D791E9FC1D9B9526710678EF602ACE9469A3F1EAF483AEBB7A34B"
+                  },
+                  {
+                      "path":  "system/language_manager.lua",
+                      "bytes":  2757,
+                      "sha256":  "F57F27ED757A682825B2C3BE01E474B7EEC80611B1E0411DA9E16527044F2A98"
+                  },
+                  {
+                      "path":  "system/logger.lua",
+                      "bytes":  6488,
+                      "sha256":  "23162C5B01EBB7002105583FBD5867B855D5BDADAE5467A7E169049B6F589B22"
+                  },
+                  {
+                      "path":  "system/message_bus.lua",
+                      "bytes":  1458,
+                      "sha256":  "CAF07E9AB037843B30A0FCB9D519F9BC17768434ECE96D5E0B2CBFF0A4C1C932"
+                  },
+                  {
+                      "path":  "system/minecraft_date.lua",
+                      "bytes":  1714,
+                      "sha256":  "45FC04BB38B679541C363E60FB7F17B82FF8404DD057DDFAC6B40A3E9916156A"
+                  },
+                  {
+                      "path":  "system/monitor_manager.lua",
+                      "bytes":  6348,
+                      "sha256":  "75129002FBB51B94EA7378A0628CE62ABB4E868E263EF787D46F8DBA85116741"
+                  },
+                  {
+                      "path":  "system/network_manager.lua",
+                      "bytes":  8835,
+                      "sha256":  "8BB50A4F477515823823386817D9E0D10059BA0CA8CC7264D14643B833D444DC"
+                  },
+                  {
+                      "path":  "system/notification_center.lua",
+                      "bytes":  1035,
+                      "sha256":  "2FBC623A755C56F764E2A9868F18E52303FE890CDEBE7F6863E97EDD5D247D53"
+                  },
+                  {
+                      "path":  "system/on_screen_keyboard.lua",
+                      "bytes":  4126,
+                      "sha256":  "628B65C7D5700EFEA852C2ECD0A958E4DE245F9A72D973EBBAFBDC0C40D0FF61"
+                  },
+                  {
+                      "path":  "system/package_manager.lua",
+                      "bytes":  3573,
+                      "sha256":  "F9F6F98BF13FF7A9ACAD0E5C69AED3DEA6F661B3750D4D23533247F043953C78"
+                  },
+                  {
+                      "path":  "system/performance_manager.lua",
+                      "bytes":  2037,
+                      "sha256":  "DCE79C264C7E92B4FCDA54929AE1F59CDFFFA85B653E854ABDA5A8AA1465E0ED"
+                  },
+                  {
+                      "path":  "system/peripheral_manager.lua",
+                      "bytes":  2803,
+                      "sha256":  "2D68DD49C980A0F26784900177210581B17AE6D7FE08FF37C3F2321AE97CC687"
+                  },
+                  {
+                      "path":  "system/permission_manager.lua",
+                      "bytes":  1254,
+                      "sha256":  "575A21D85065FB203AF522865C4A80BE64BC66D967EC6BF97C1B09449E1D647A"
+                  },
+                  {
+                      "path":  "system/plugin_manager.lua",
+                      "bytes":  5063,
+                      "sha256":  "331E161A406D5B5825302E3E28FB0EFCE0F7B9D304F855F02133EEE729E082AF"
+                  },
+                  {
+                      "path":  "system/printer_manager.lua",
+                      "bytes":  5590,
+                      "sha256":  "218EA6C3F8BC1DA4296D565C92E8B29D2A08AB26768537B1145B874053CCEF04"
+                  },
+                  {
+                      "path":  "system/process_manager.lua",
+                      "bytes":  1616,
+                      "sha256":  "E574AF38698A2C16542C9BB5EBCAAF9AC73FC19EBB8B9161A6C9641C7A924570"
+                  },
+                  {
+                      "path":  "system/recovery_manager.lua",
+                      "bytes":  2409,
+                      "sha256":  "3B7903778174C294182BBF2672BA118B62E0F2C2E53742D3B101A13B36971DBC"
+                  },
+                  {
+                      "path":  "system/redraw_manager.lua",
+                      "bytes":  971,
+                      "sha256":  "DBC858BA6DEA71537C16EAA39D647EF9AAF9F78A92EEFC5DE390C3669DB7CF0F"
+                  },
+                  {
+                      "path":  "system/screensaver_manager.lua",
+                      "bytes":  4003,
+                      "sha256":  "1468497CC8CB818DB40EF2E43EDC97069F8028EC7A21E1D240A3B3B5CA870218"
+                  },
+                  {
+                      "path":  "system/settings.lua",
+                      "bytes":  2942,
+                      "sha256":  "19A48F8EF6FFC5AEBD1594F526F019FD63BEC48C53A4A740D7BF92D8F7E54E30"
+                  },
+                  {
+                      "path":  "system/sound_manager.lua",
+                      "bytes":  3598,
+                      "sha256":  "46CD71D55F4337E00F790AE585C338853270904D0E580603F6AEBD4C3EDD5FED"
+                  },
+                  {
+                      "path":  "system/theme_manager.lua",
+                      "bytes":  5420,
+                      "sha256":  "9F187AFAFF814EBFCB3E14F66C5CBF176B64C4CEFB95B2301123A422A66B4DBD"
+                  },
+                  {
+                      "path":  "system/trash_manager.lua",
+                      "bytes":  5398,
+                      "sha256":  "D92FE387B9312FF705D29AB2799C51D871C134DD852121A4374506803A9208BD"
+                  },
+                  {
+                      "path":  "system/ui.lua",
+                      "bytes":  2445,
+                      "sha256":  "10E3143A97CE9F91C519997F86A36D10C518F3A58C8FA68A723C2B47EE69EDEA"
+                  },
+                  {
+                      "path":  "system/wallpaper_manager.lua",
+                      "bytes":  4158,
+                      "sha256":  "13A0B4010B50F9D0B12C95643D9B45BCD5D1469B87A34739E2D3F40C8D1F4638"
+                  },
+                  {
+                      "path":  "system/window_manager.lua",
+                      "bytes":  8741,
+                      "sha256":  "2934F2AABD791B88398B8174540AB7B997FFB685C34B9D1C447DBAE6C5F9FD39"
+                  },
+                  {
+                      "path":  "tests/craftos/display_animation_smoke.lua",
+                      "bytes":  6091,
+                      "sha256":  "4584DB9997B11ABE083BE24FC773304815751F942FB0C367690F33E112F2B90C"
+                  },
+                  {
+                      "path":  "tests/craftos/feature_round_smoke.lua",
+                      "bytes":  4088,
+                      "sha256":  "F005674D51987513899E983836DB5C7B11A5C0C15F07520BD510F966E778FDC1"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_computer_setup_smoke.lua",
+                      "bytes":  5248,
+                      "sha256":  "5354B89895BB3D0944B8458DA2C0F169255E5235C2A9FEC9DFAF645986C6D7CD"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_monitor_choice_smoke.lua",
+                      "bytes":  6334,
+                      "sha256":  "178A210E8BD4FD143739911A35F371087195C49F672CDF36F336187DEA72EBAD"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_reboot_button_startup.lua",
+                      "bytes":  720,
+                      "sha256":  "64C9373E6BE37682619E599ACE2C64F17624B12255138EA8E0EC79B34CD2C026"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_touch_controls_smoke.lua",
+                      "bytes":  4852,
+                      "sha256":  "1FE5B6E3E4EC4295791F14E5DA7B13D6F89C94341780E51CB64D24FF77DD40E7"
+                  },
+                  {
+                      "path":  "tests/craftos/language_apps_smoke.lua",
+                      "bytes":  2415,
+                      "sha256":  "0F9326ADF13D48DD6D115C691D98C0C63E81D2DDFFD95CB0F11BAE1FB5E14BA8"
+                  },
+                  {
+                      "path":  "tests/craftos/manual_acceptance.lua",
+                      "bytes":  5468,
+                      "sha256":  "23C9E0884417FFD119FF6CFC00BD71CCC6A3F4830B8D8DCC374EE74BC88A76BE"
+                  },
+                  {
+                      "path":  "tests/craftos/peripheral_settings_smoke.lua",
+                      "bytes":  5428,
+                      "sha256":  "4C0670C16E3D19FCF3B59616F205D4BC54016C3EC03AB7837B9DE2E87A605289"
+                  },
+                  {
+                      "path":  "tests/craftos/phase1_smoke.lua",
+                      "bytes":  2722,
+                      "sha256":  "E98AB490A44938553D226800A54813CCBD21008517AC00DBEF934DE893542EF3"
+                  },
+                  {
+                      "path":  "tests/craftos/phase2_smoke.lua",
+                      "bytes":  3070,
+                      "sha256":  "077F24CB74C06EDB38FE7875A4B5A24A2C8B8C37BD2D320BB9C62F7D05CCCBCD"
+                  },
+                  {
+                      "path":  "tests/craftos/phase3_smoke.lua",
+                      "bytes":  4588,
+                      "sha256":  "1821B771D15AD0E71E738F0F7E75B24016EEB71963468D849D49E6D0250EDE51"
+                  },
+                  {
+                      "path":  "tests/craftos/phase4_smoke.lua",
+                      "bytes":  3342,
+                      "sha256":  "D8C4ABF970C2E8037391624856F3F0860561169AD8A9DEC0DF5779F576470C80"
+                  },
+                  {
+                      "path":  "tests/craftos/phase5_smoke.lua",
+                      "bytes":  3976,
+                      "sha256":  "C06FD14AC5770FE8CD6DA9D19C0319A261B535341B73EA96B704F91120231DE5"
+                  },
+                  {
+                      "path":  "tests/craftos/phase6_smoke.lua",
+                      "bytes":  3989,
+                      "sha256":  "20D3DC0BB535AF430E0A096E4047A28AB2263FBF20982447BC2F836554DD9F9A"
+                  },
+                  {
+                      "path":  "tests/craftos/setup_touch_round_smoke.lua",
+                      "bytes":  4127,
+                      "sha256":  "3A44F111DE43DB3E3F75A417457A0D598301887D5653AACA2DC17DADEC66BCCA"
+                  },
+                  {
+                      "path":  "tests/craftos/storage_resilience_smoke.lua",
+                      "bytes":  4653,
+                      "sha256":  "6CA10E5D37D84FF02A9D3476E9CA7968252075EB3F92830FF865510CEA497B68"
+                  },
+                  {
+                      "path":  "tests/reports/feature_round_test_report.md",
+                      "bytes":  3194,
+                      "sha256":  "0CC3A70C3A17F8DD0AC07A6407F287961F6FDB37525D243A9AFD0B42B3482F08"
+                  },
+                  {
+                      "path":  "tests/reports/full_installer_test_report.md",
+                      "bytes":  1922,
+                      "sha256":  "BD6D52C90299C2A030189F377646A517652C89C74D4C18B002FFF118104DD020"
+                  },
+                  {
+                      "path":  "tests/reports/keyboard_setup_fix_report.md",
+                      "bytes":  3032,
+                      "sha256":  "80C6F49B543B3206C1B417125AA0393F73CBEE3C61188D63DEB8B77DA9C62D75"
+                  },
+                  {
+                      "path":  "tests/reports/manual_acceptance_report.md",
+                      "bytes":  4653,
+                      "sha256":  "5123C2CB7AF6C2BBD9535BAC6A9FED4AD94B0BAEC0FB5D1AFD16545C6C02338C"
+                  },
+                  {
+                      "path":  "tests/reports/peripheral_settings_test_report.md",
+                      "bytes":  2365,
+                      "sha256":  "A862DC61D62859050CCCCA0C248AFB3284EF9EDDC5583E9AE09A52D2BFD178DC"
+                  },
+                  {
+                      "path":  "tests/reports/phase1_test_report.md",
+                      "bytes":  1268,
+                      "sha256":  "594C13E0F7E48BC07F2E0065304F728A89C4D3BC278964F9BEB09F8E013A01AD"
+                  },
+                  {
+                      "path":  "tests/reports/phase2_test_report.md",
+                      "bytes":  2422,
+                      "sha256":  "05F183C5F62792212E39E90BC6610CB180A2C80208E6605714CAC4EA87F3E04C"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_test_report.md",
+                      "bytes":  2311,
+                      "sha256":  "0D8B4D363E1837C155C596D1C6383060D8ED429D78D3D2287456E1C6B036A1A4"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_test_report.md",
+                      "bytes":  2302,
+                      "sha256":  "84DFA71A4C14A410A3A4076D745681F712333443770B04ED4BCA2DE01C124A5A"
+                  },
+                  {
+                      "path":  "tests/reports/phase5_test_report.md",
+                      "bytes":  4177,
+                      "sha256":  "67E22186BEA066516561DBDA2BA4D754ABA68660B7D5A1E69491555A9647E054"
+                  },
+                  {
+                      "path":  "tests/reports/phase6_test_report.md",
+                      "bytes":  3918,
+                      "sha256":  "D66E1F35B30C09FF2D474E50E8C3B26C94CA965744350C45541B5388ECA2C94F"
+                  },
+                  {
+                      "path":  "tests/reports/setup_touch_language_desktop_test_report.md",
+                      "bytes":  6966,
+                      "sha256":  "B0BEB803E4CC353C89720DAB2041B6D6079C1CB60B3C2A27114161BECBE44056"
+                  },
+                  {
+                      "path":  "tests/reports/storage_resilience_test_report.md",
+                      "bytes":  4155,
+                      "sha256":  "49BC393B9251DEF7FFC9D9075F4DB67737CE4034EDD711978E9226B02990C95F"
+                  },
+                  {
+                      "path":  "tools/build_full_installer.py",
+                      "bytes":  35517,
+                      "sha256":  "58CDC60ABEA3940951BCD1B8F66759EE649BD8A46A3E4F9EC8BD582C61609307"
+                  },
+                  {
+                      "path":  "tools/project_validator.py",
+                      "bytes":  5556,
+                      "sha256":  "8C3B549E5E51328EDB36C640E7FCD37A168049EE2224838D047FE1C2308C5DE1"
+                  },
+                  {
+                      "path":  "tools/__pycache__/build_full_installer.cpython-314.pyc",
+                      "bytes":  21468,
+                      "sha256":  "097CC1A6B1374E83492BF2178D09C0917EB2F4C42C0AF59642853B7F933BC65C"
+                  }
+              ]
+}

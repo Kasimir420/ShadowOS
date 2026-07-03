@@ -1,0 +1,627 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+On                                                 On                                                 On an                                              On an                                              On an advanced                                     On an advanced                                     On an advanced computer                            On an advanced computer                            On an advanced computer you                        On an advanced computer you                        On an advanced computer you can                    On an advanced computer you can                    On an advanced computer you can use                On an advanced computer you can use                On an advanced computer you can use "fg"           On an advanced computer you can use "fg"           On an advanced computer you can use "fg" or        On an advanced computer you can use "fg" or        On an advanced computer you can use "fg" or "bg"   On an advanced computer you can use "fg" or "bg"   On an advanced computer you can use "fg" or "bg" to
+ 
+run                                                run                                                run multiple                                       run multiple                                       run multiple programs                              run multiple programs                              run multiple programs at                           run multiple programs at                           run multiple programs at the                       run multiple programs at the                       run multiple programs at the same                  run multiple programs at the same                  run multiple programs at the same time.            
+OK:                                                OK:                                                OK: Performance                                    OK: Performance                                    OK: Performance Manager                            OK: Performance Manager                            OK: Performance Manager vorhanden                  
+OK:                                                OK:                                                OK: Monitor                                        OK: Monitor                                        OK: Monitor Manager                                OK: Monitor Manager                                OK: Monitor Manager vorhanden                      
+OK:                                                OK:                                                OK: Performance                                    OK: Performance                                    OK: Performance API                                OK: Performance API                                OK: Performance API vorhanden                      
+OK:                                                OK:                                                OK: Monitor                                        OK: Monitor                                        OK: Monitor API                                    OK: Monitor API                                    OK: Monitor API vorhanden                          
+OK:                                                OK:                                                OK: Display-Liste                                  OK: Display-Liste                                  OK: Display-Liste vorhanden                        
+OK:                                                OK:                                                OK: Terminal-Display                               OK: Terminal-Display                               OK: Terminal-Display vorhanden                     
+OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal als                                   OK: Terminal als                                   OK: Terminal als Desktop                           
+OK:                                                OK:                                                OK: Monitor-Rolle                                  OK: Monitor-Rolle                                  OK: Monitor-Rolle speicherbar                      
+OK:                                                OK:                                                OK: Monitor-Layout                                 OK: Monitor-Layout                                 OK: Monitor-Layout lesbar                          
+OK:                                                OK:                                                OK: Monitor-Refresh                                OK: Monitor-Refresh                                OK: Monitor-Refresh moeglich                       
+OK:                                                OK:                                                OK: Performance                                    OK: Performance                                    OK: Performance Stats                              OK: Performance Stats                              OK: Performance Stats lesbar                       
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                       
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+ 
+[Start]                                                                         [Start]                             --- Tag 1 6:00 
+ 
+
+ ShadowOS                                          
+ Phase 6 Polish                                    
+                                                   
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+                                                   OK:                                                OK:                                                OK: Performance                                    OK: Performance                                    OK: Performance Draw                               OK: Performance Draw                               OK: Performance Draw zaehlt                        
+ Phase 6 Polish                                    
+                                                   
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+                                                   OK:                                                OK:                                                OK: Draw-Dauer                                     OK: Draw-Dauer                                     OK: Draw-Dauer gespeichert                         
+                                                   
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+                                                   OK:                                                OK:                                                OK: Resize-Event                                   OK: Resize-Event                                   OK: Resize-Event behandelbar                       
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+                                                   OK:                                                OK:                                                OK: Performance                                    OK: Performance                                    OK: Performance Event                              OK: Performance Event                              OK: Performance Event zaehlt                       
+ Terminal    Chat        Notizen                   
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+                                                   OK:                                                OK:                                                OK: Letztes                                        OK: Letztes                                        OK: Letztes Event                                  OK: Letztes Event                                  OK: Letztes Event gespeichert                      
+                                                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal startet                               OK: Terminal startet                               OK: Terminal startet fuer                          OK: Terminal startet fuer                          OK: Terminal startet fuer Resize-Test              
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+                                                   OK:                                                OK:                                                OK: Fensterbreite                                  OK: Fensterbreite                                  OK: Fensterbreite angepasst                        
+ Dateien     Pakete      Rechner                   
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+                                                   OK:                                                OK:                                                OK: Fensterhoehe                                   OK: Fensterhoehe                                   OK: Fensterhoehe angepasst                         
+                                                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+                                                   OK:                                                OK:                                                OK: Fenster-X                                      OK: Fenster-X                                      OK: Fenster-X angepasst                            
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+                                                   OK:                                                OK:                                                OK: Fenster-Y                                      OK: Fenster-Y                                      OK: Fenster-Y angepasst                            
+ Setup       Dev         Spiele                    
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+OK: Fenster-Y angepasst                            
+                                                   OK:                                                OK:                                                OK: Developer                                      OK: Developer                                      OK: Developer Performance                          OK: Developer Performance                          OK: Developer Performance sichtbar                 
+                                                   
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+OK: Fenster-Y angepasst                            
+OK: Developer Performance sichtbar                 
+                                                   OK:                                                OK:                                                OK: Developer                                      OK: Developer                                      OK: Developer Monitore                             OK: Developer Monitore                             OK: Developer Monitore sichtbar                    
+                                                   
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+OK: Fenster-Y angepasst                            
+OK: Developer Performance sichtbar                 
+OK: Developer Monitore sichtbar                    
+                                                   OK:                                                OK:                                                OK: Dev                                            OK: Dev                                            OK: Dev Tools                                      OK: Dev Tools                                      OK: Dev Tools starten                              
+                                                   
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+OK: Fenster-Y angepasst                            
+OK: Developer Performance sichtbar                 
+OK: Developer Monitore sichtbar                    
+OK: Dev Tools starten                              
+                                                   OK:                                                OK:                                                OK: Dev                                            OK: Dev                                            OK: Dev Tools                                      OK: Dev Tools                                      OK: Dev Tools Monitor-Tab                          
+                                                   
+ Bereit                                            
+                                                   
+[Start]                             --- Tag 1 6:00 
+OK: Performance Draw zaehlt                        
+OK: Draw-Dauer gespeichert                         
+OK: Resize-Event behandelbar                       
+OK: Performance Event zaehlt                       
+OK: Letztes Event gespeichert                      
+OK: Terminal startet fuer Resize-Test              
+OK: Fensterbreite angepasst                        
+OK: Fensterhoehe angepasst                         
+OK: Fenster-X angepasst                            
+OK: Fenster-Y angepasst                            
+OK: Developer Performance sichtbar                 
+OK: Developer Monitore sichtbar                    
+OK: Dev Tools starten                              
+OK: Dev Tools Monitor-Tab                          
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                       
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
++-------------------------------------------------+
+ 
+|ShadowOS                                                                                           |ShadowOS                                         |
+ 
+|Phase 6 Polish                                                                                     |Phase 6 Polish                                   |
+ 
+|                                                                                                   |                                                 |
+ 
+|[>]         [@]         [N]                                                                        |[>]         [@]         [N]                      |
+ 
+|Terminal    Chat        Notizen                                                                    |Terminal    Chat        Notizen                  |
+ 
+|                                                                                                   |                                                 |
+ 
+|[#]         [+]         [=]                                                                        |[#]         [+]         [=]                      |
+ 
+|Dateien     Pakete      Rechner                                                                    |Dateien     Pakete      Rechner                  |
+ 
+|                                                                                                   |                                                 |
+ 
+|[*]         [D]         [G]                                                                        |[*]         [D]         [G]                      |
+ 
+|Setup       Dev         Spiele                                                                     |Setup       Dev         Spiele                   |
+ 
+|                                                                                                   |                                                 |
+ 
+|                                                                                                   |                                                 |
+ 
+|                                                                                                   |                                                 |
+ 
+|                                                                                                   |                                                 |
+ 
+|Bereit                                                                                             |Bereit                                           |
+ 
++-------------------------------------------------+
+  
++ Terminal                                  ------+ + Terminal                                  -^----+ + Terminal                                  -^-_--+ + Terminal                                  -^-_-x+
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|                                                 |
+|ShadowOS Terminal                                |
+|Tippe 'help' fuer Befehle.                       |
+|/>                                               |
+|  +----------------------------------------------+
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|  |                                              |                                              |  |                                              |
+    
+|/>|                                              |                                              |/>|                                              |
+    
++--|----------------------------------------------+                                              +--|----------------------------------------------|
+    
+   +----------------------------------------------+
+     
+|  + Dev Tools                              ------+ |  + Dev Tools                              -^----+ |  + Dev Tools                              -^-_--+ |  + Dev Tools                              -^-_-x+
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|/>|                                              |
++--|                                              |
+|  |Dev Tools [monitors]                          |
+|  |Displays                                      |
+|  |terminal terminal desktop 51x19               |
++--|D: Status  E: Events  P: Prozesse  B: Backups |
+                                                   
+ 
+[Start]                                             [Start]  Terminal                                   [Start]  Terminal   Dev Tools                            [Start]  Terminal   Dev Tools       --- Tag 1 6:00 
+ 
+
+|ShadowOS Terminal                                |
+|Tippe 'help' fuer Befehle.                       |
+|  + Dev Tools                              -^-_-x+
+|  |Dev Tools [monitors]                          |
+|  |Displays                                      |
+|  |terminal terminal desktop 51x19               |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|/>|                                              |
++--|D: Status  E: Events  P: Prozesse  B: Backups |
+[Start]  Terminal   Dev Tools       --- Tag 1 6:00 
+                                                   OK:                                                OK:                                                OK: Phase-6-UI                                     OK: Phase-6-UI                                     OK: Phase-6-UI renderbar                           
+|Tippe 'help' fuer Befehle.                       |
+|  + Dev Tools                              -^-_-x+
+|  |Dev Tools [monitors]                          |
+|  |Displays                                      |
+|  |terminal terminal desktop 51x19               |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|/>|                                              |
++--|D: Status  E: Events  P: Prozesse  B: Backups |
+[Start]  Terminal   Dev Tools       --- Tag 1 6:00 
+OK: Phase-6-UI renderbar                           
+                                                   PHASE6_SMOKE_OK                                    
+|  + Dev Tools                              -^-_-x+
+|  |Dev Tools [monitors]                          |
+|  |Displays                                      |
+|  |terminal terminal desktop 51x19               |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|  |                                              |
+|/>|                                              |
++--|D: Status  E: Events  P: Prozesse  B: Backups |
+[Start]  Terminal   Dev Tools       --- Tag 1 6:00 
+OK: Phase-6-UI renderbar                           
+PHASE6_SMOKE_OK                                    
+                                                   

@@ -1,0 +1,221 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS Vollinstallation     [ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Version:                      [ShadowOS Installer] Version:                      [ShadowOS Installer] Version: 0.1.0                
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 50/74    
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 60/74    
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben:          [ShadowOS Installer] Dateien geschrieben: 70/74    
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Installation                  [ShadowOS Installer] Installation                  [ShadowOS Installer] Installation erfolgreich.     
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+[ShadowOS Installer] Installation erfolgreich.     
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt lokal      [ShadowOS Installer] ShadowOS ist jetzt lokal      
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+[ShadowOS Installer] Installation erfolgreich.     
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+                                                   installiert.                                       
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+[ShadowOS Installer] Installation erfolgreich.     
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+installiert.                                       
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte reboot      [ShadowOS Installer] Zum Starten bitte reboot      
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+[ShadowOS Installer] Installation erfolgreich.     
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+installiert.                                       
+[ShadowOS Installer] Zum Starten bitte reboot      
+                                                   ausfuehren.                                        
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+[ShadowOS Installer] ShadowOS Vollinstallation     
+startet.                                           
+[ShadowOS Installer] Version: 0.1.0                
+[ShadowOS Installer] Dateien geschrieben: 10/74    
+[ShadowOS Installer] Dateien geschrieben: 20/74    
+[ShadowOS Installer] Dateien geschrieben: 30/74    
+[ShadowOS Installer] Dateien geschrieben: 40/74    
+[ShadowOS Installer] Dateien geschrieben: 50/74    
+[ShadowOS Installer] Dateien geschrieben: 60/74    
+[ShadowOS Installer] Dateien geschrieben: 70/74    
+[ShadowOS Installer] Installation erfolgreich.     
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+installiert.                                       
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+                                                   

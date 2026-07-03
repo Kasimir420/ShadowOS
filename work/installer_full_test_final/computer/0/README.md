@@ -1,0 +1,175 @@
+# ShadowOS
+
+ShadowOS ist ein Desktop-Betriebssystem fuer ComputerCraft / CC:Tweaked Advanced Computers.
+
+## Installation
+
+Kopiere den Projektinhalt auf einen Advanced Computer oder mounte den Projektordner in CraftOS-PC.
+
+Pastebin-Installation fuer Minecraft / CC:Tweaked:
+
+```text
+pastebin get <code> startup
+reboot
+```
+
+Der Pastebin-Code muss auf den Inhalt von `/dist/shadowos_startup_installer.lua` zeigen. Der Installer erstellt ShadowOS vollstaendig lokal und ersetzt sich danach durch den normalen Autostart.
+
+Wichtige Startdateien:
+
+```text
+/startup.lua
+/boot.lua
+```
+
+## Start
+
+In CraftOS-PC kann Phase 1 ueber den Bootloader gestartet werden:
+
+```text
+boot.lua
+```
+
+Fuer lokale Tests wird CraftOS-PC mit einem projektinternen Datenverzeichnis gestartet.
+
+## Bedienung
+
+Das MVP enthaelt:
+
+```text
+Desktop
+Taskleiste
+Startmenue
+Fenster-System
+Terminal
+Dateimanager
+Einstellungen
+Chat-Basis
+Logging
+```
+
+Phase 2 ergaenzt:
+
+```text
+Themes
+Wallpaper
+Desktop-Icons
+Benachrichtigungen
+bessere Fenster
+Redraw-System
+```
+
+Phase 3 ergaenzt:
+
+```text
+Netzwerk-Manager
+Modem-Erkennung
+Paketvalidierung
+Discovery
+Ping
+Kontakte
+Direktnachrichten
+Gruppenchat
+Chatverlauf
+Online-Status
+```
+
+Phase 4 ergaenzt:
+
+```text
+App-Metadaten
+App-Aktivierung und Deaktivierung
+Package Manager
+lokaler App Store
+Plugin-System
+vorbereitete Rechte-Struktur
+```
+
+Phase 5 ergaenzt:
+
+```text
+Crash Reports
+Backups
+Snapshots vor kritischen Aktionen
+Safe Mode
+Recovery-Optionen
+Entwicklerwerkzeuge
+```
+
+Phase 6 ergaenzt:
+
+```text
+Performance-Diagnose
+Multi-Monitor-Vorbereitung
+Monitor-Layout-Datei
+Resize-Stabilisierung fuer Fenster
+Dev-Tools-Polish
+finale Regressionstests
+```
+
+Das Startmenue oeffnet Apps. Fenster koennen fokussiert, minimiert und geschlossen werden.
+Desktop-Icons starten Apps direkt. Die Einstellungen-App kann Theme und Wallpaper wechseln.
+Die Chat-App unterstuetzt `/contacts`, `/discover`, `/net`, `/to <id> <text>` und `/g <raum> <text>`.
+Die Paket-App verwaltet lokale Store-Pakete, installierte Apps und Plugins.
+Die Dev-Tools-App zeigt Diagnoseinformationen zu Safe Mode, Backups, Crash Reports, Events und Prozessen.
+Performance- und Monitorstatus sind ueber Dev Tools, Terminal und die ShadowOS-API abrufbar.
+
+## Entwicklung
+
+Kernmodule liegen unter:
+
+```text
+/system
+/lib
+```
+
+Apps liegen unter:
+
+```text
+/apps
+```
+
+Apps sollen ueber die oeffentliche ShadowOS-API arbeiten und nicht direkt auf Kernel-Interna zugreifen.
+
+## Tests
+
+Phase-1-Tests:
+
+```text
+/tools/project_validator.py
+/tests/craftos/phase1_smoke.lua
+```
+
+Phase-2-Tests:
+
+```text
+/tests/craftos/phase2_smoke.lua
+```
+
+Phase-3-Tests:
+
+```text
+/tests/craftos/phase3_smoke.lua
+```
+
+Phase-4-Tests:
+
+```text
+/tests/craftos/phase4_smoke.lua
+```
+
+Phase-5-Tests:
+
+```text
+/tests/craftos/phase5_smoke.lua
+```
+
+Phase-6-Tests:
+
+```text
+/tests/craftos/phase6_smoke.lua
+```
+
+## Bekannte Einschraenkungen
+
+Recovery und Backups arbeiten lokal mit definierten Dateien und App-Zustand, aber noch nicht als vollstaendiges Systemabbild. Safe Mode reduziert Apps, Autostarts und Plugins, ersetzt aber keine harte Sandbox. Multi-Monitor ist vorbereitet und erkennt Monitor-Peripherals, rendert aber noch keinen vollstaendigen Mehrmonitor-Desktop. Netzwerkkommunikation benoetigt in echter Nutzung ein verfuegbares Modem. Das Rechte-System validiert Metadaten, setzt Rechte aber noch nicht hart zur Laufzeit durch.

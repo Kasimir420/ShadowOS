@@ -1,0 +1,460 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Crash                                          OK: Crash                                          OK: Crash Reporter                                 OK: Crash Reporter                                 OK: Crash Reporter vorhanden                       
+OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup Manager                                 OK: Backup Manager                                 OK: Backup Manager vorhanden                       
+OK:                                                OK:                                                OK: Recovery                                       OK: Recovery                                       OK: Recovery Manager                               OK: Recovery Manager                               OK: Recovery Manager vorhanden                     
+OK:                                                OK:                                                OK: Developer                                      OK: Developer                                      OK: Developer Tools                                OK: Developer Tools                                OK: Developer Tools vorhanden                      
+OK:                                                OK:                                                OK: Crash                                          OK: Crash                                          OK: Crash Report                                   OK: Crash Report                                   OK: Crash Report erstellt                          
+OK:                                                OK:                                                OK: Crash                                          OK: Crash                                          OK: Crash Report                                   OK: Crash Report                                   OK: Crash Report gelistet                          
+OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup erstellt                                
+OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup wiederherstellbar                       
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+                                                   OK:                                                OK:                                                OK: Restore                                        OK: Restore                                        OK: Restore Inhalt                                 OK: Restore Inhalt                                 OK: Restore Inhalt korrekt                         
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot erstellt                              
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+                                                   OK:                                                OK:                                                OK: Kritische                                      OK: Kritische                                      OK: Kritische Package-Aktion                       OK: Kritische Package-Aktion                       OK: Kritische Package-Aktion erzeugt               OK: Kritische Package-Aktion erzeugt               OK: Kritische Package-Aktion erzeugt Snapshot      
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+                                                   OK:                                                OK:                                                OK: Demo-App                                       OK: Demo-App                                       OK: Demo-App nach                                  OK: Demo-App nach                                  OK: Demo-App nach Test                             OK: Demo-App nach Test                             OK: Demo-App nach Test entfernt                    
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+                                                   OK:                                                OK:                                                OK: Recovery                                       OK: Recovery                                       OK: Recovery Optionen                              OK: Recovery Optionen                              OK: Recovery Optionen vorhanden                    
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode aktivierbar                          
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode Boot                                 
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode enthaelt                             OK: Safe Mode enthaelt                             OK: Safe Mode enthaelt Terminal                    
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode enthaelt                             OK: Safe Mode enthaelt                             OK: Safe Mode enthaelt Dateien                     
+                                                   
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode blockiert                            OK: Safe Mode blockiert                            OK: Safe Mode blockiert Chat                       
+OK: Crash Reporter vorhanden                       
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+OK: Safe Mode blockiert Chat                       
+                                                   OK:                                                OK:                                                OK: Safe                                           OK: Safe                                           OK: Safe Mode                                      OK: Safe Mode                                      OK: Safe Mode deaktivierbar                        
+OK: Backup Manager vorhanden                       
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+OK: Safe Mode blockiert Chat                       
+OK: Safe Mode deaktivierbar                        
+                                                   OK:                                                OK:                                                OK: Developer                                      OK: Developer                                      OK: Developer Status                               OK: Developer Status                               OK: Developer Status lesbar                        
+OK: Recovery Manager vorhanden                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+OK: Safe Mode blockiert Chat                       
+OK: Safe Mode deaktivierbar                        
+OK: Developer Status lesbar                        
+                                                   OK:                                                OK:                                                OK: Event                                          OK: Event                                          OK: Event Monitor                                  OK: Event Monitor                                  OK: Event Monitor zeichnet                         OK: Event Monitor zeichnet                         OK: Event Monitor zeichnet auf                     
+OK: Developer Tools vorhanden                      
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+OK: Safe Mode blockiert Chat                       
+OK: Safe Mode deaktivierbar                        
+OK: Developer Status lesbar                        
+OK: Event Monitor zeichnet auf                     
+                                                   OK:                                                OK:                                                OK: Dev                                            OK: Dev                                            OK: Dev Tools                                      OK: Dev Tools                                      OK: Dev Tools App                                  OK: Dev Tools App                                  OK: Dev Tools App startet                          
+OK: Crash Report erstellt                          
+OK: Crash Report gelistet                          
+OK: Backup erstellt                                
+OK: Backup wiederherstellbar                       
+OK: Restore Inhalt korrekt                         
+OK: Snapshot erstellt                              
+OK: Kritische Package-Aktion erzeugt Snapshot      
+OK: Demo-App nach Test entfernt                    
+OK: Recovery Optionen vorhanden                    
+OK: Safe Mode aktivierbar                          
+OK: Safe Mode Boot                                 
+OK: Safe Mode enthaelt Terminal                    
+OK: Safe Mode enthaelt Dateien                     
+OK: Safe Mode blockiert Chat                       
+OK: Safe Mode deaktivierbar                        
+OK: Developer Status lesbar                        
+OK: Event Monitor zeichnet auf                     
+OK: Dev Tools App startet                          
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Alpha 1.1                                         
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Einstellungen                                     
+ [@]                                               
+ Chat                                                  
+ [>]         [+]                                   
+ Terminal    Pakete                                
+ [#]         [D]                                   
+ Dateien     Dev Tools                             
+ [*]         [N]                                   
+ EinstellungeNotizen                               
+ [@]         [=]                                   
+ Chat        Rechner                                   
+ [>]         [+]         [G]                       
+ Terminal    Pakete      Spiele                    
+ [#]         [D]         [A]                       
+ Dateien     Dev Tools   App-Manager               
+ +----------------------------------------------+  
+ |lpha 1.1                                                                                        |lpha 1.1                                      |  
+ |                                                                                                |                                              |  
+ |>]         [+]         [G]                                                                      |>]         [+]         [G]                    |  
+ |erminal    Pakete      Spiele                                                                   |erminal    Pakete      Spiele                 |  
+ |                                                                                                |                                              |  
+ |#]         [D]         [A]                                                                      |#]         [D]         [A]                    |  
+ |ateien     Dev Tools   App-Manager                                                              |ateien     Dev Tools   App-Manager            |  
+ |                                                                                                |                                              |  
+ |*]         [N]                                                                                  |*]         [N]                                |  
+ |instellungeNotizen                                                                              |instellungeNotizen                            |  
+ |                                                                                                |                                              |  
+ |@]         [=]                                                                                  |@]         [=]                                |  
+ |hat        Rechner                                                                              |hat        Rechner                            |  
+ |                                                                                                |                                              |  
+ +----------------------------------------------+  
+ + Dev Tools                              ------+    + Dev Tools                              -^----+    + Dev Tools                              -^-_--+    + Dev Tools                              -^-_-x+  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |Dev Tools [status]                            |  
+ |ShadowOS: 0.1.1                               |  
+ |Computer-ID: 0                                |  
+ |Hostname: shadowos                            |  
+ |Uptime: 0.4s                                  |  
+ |Speicher frei: 808307011584                   |  
+ |Speicher gesamt: 999118860288                 |  
+ |Dev Mode: false                               |  
+ |Safe Mode: true                               |  
+ |Update-Kanal: stable                          |  
+ |Redraws: 0                                    |  
+ |Draw-Zeit: 0.0000                             |  
+ |Events: 1                                     |  
+ |D: Status  E: Events  P: Prozesse  B: Backups |  
+                                                   
+ 
+[Start]                                             [Start]  Dev Tools                                             [Start]  Dev Tools             --- 01.01.2000 6:00 
+                    
+ + Dev Tools        Package entfernt: notes_demo   
+ |Dev Tools [status Package installiert: notes_de~ 
+OK:hadowOS: 0.1.1                               |  OK: adowOS: 0.1.1                               |  OK: Phase-5-UI1.1                               |  OK: Phase-5-UI .1                               |  OK: Phase-5-UI renderbar                        |  
+PHASE5_SMOKE_OK0                                |  

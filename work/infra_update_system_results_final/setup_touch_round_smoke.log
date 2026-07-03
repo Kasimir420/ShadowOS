@@ -1,0 +1,488 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Bildschirmtastatur                             OK: Bildschirmtastatur                             OK: Bildschirmtastatur vorhanden                   
+OK:                                                OK:                                                OK: Bildschirmtastatur                             OK: Bildschirmtastatur                             OK: Bildschirmtastatur A-Mapping                   
+OK:                                                OK:                                                OK: Bildschirmtastatur                             OK: Bildschirmtastatur                             OK: Bildschirmtastatur S-Mapping                   
+OK:                                                OK:                                                OK: Bildschirmtastatur                             OK: Bildschirmtastatur                             OK: Bildschirmtastatur Eingabe                     
+OK:                                                OK:                                                OK: Bildschirmtastatur                             OK: Bildschirmtastatur                             OK: Bildschirmtastatur Enter                       
+    
+* TyMoveTest [move]am>" to see help for a specific 
+proga_m.                                           
+http1234567890aftos-pc.cc/docs/.                   
+* Reqwertyuiopto                                   
+httpasdfghjklraftos-pc.cc/bugreport.               
+    zxcvbnm.-_                                     
+OK: [spc]  [<-]  [ok]  [esc]ping                   OK: [spc]  [<-]  [ok]  [esc]OK:g                   OK: [spc]  [<-]  [ok]  [esc]OK:                    OK: [spc]  [<-]  [ok]  [esc]OK: Bildschirmtastatur OK: [spc]  [<-]  [ok]  [esc]OK: Bildschirmtastatur 
+ 
+verschiebbarrmtastatur S-Mapping                   
+OK: Bildschirmtastatur Eingabe                     OK: Bildschirmtastatur Eingabe                     OK: Screensaverastatur Eingabe                     OK: Screensaver statur Eingabe                     OK: Screensaver ManagerEingabe                     OK: Screensaver Manager ingabe                     OK: Screensaver Manager vorhanden                  
+OK: Bildschirmtastatur Enter                       OK: Bildschirmtastatur Enter                       OK: Dreischirmtastatur Enter                       OK: Drei chirmtastatur Enter                       OK: Drei Screensaverur Enter                       OK: Drei Screensaver r Enter                       OK: Drei Screensaver vorhanden                     
+OK:                                                OK:                                                OK: Matrix                                         OK: Matrix                                         OK: Matrix Screensaver                             OK: Matrix Screensaver                             OK: Matrix Screensaver setzbar                     
+OK:                                                OK:                                                OK: Starfield                                      OK: Starfield                                      OK: Starfield Screensaver                          OK: Starfield Screensaver                          OK: Starfield Screensaver setzbar                  
+OK:                                                OK:                                                OK: Logo                                           OK: Logo                                           OK: Logo Screensaver                               OK: Logo Screensaver                               OK: Logo Screensaver setzbar                       
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* TyMoveTest [move]am>" to see help for a specific 
+proga_m.                                           
+* Read the documentation at                        
+http1234567890aftos-pc.cc/docs/.                   
+* Reqwertyuiopto                                   
+httpasdfghjklraftos-pc.cc/bugreport.               
+    zxcvbnm.-_                                     
+OK: Bildschirmtastatur vorhanden                   
+OK: [spc]  [<-]  [ok]  [esc]OK: Bildschirmtastatur 
+verschiebbarrmtastatur S-Mapping                   
+OK: Screensaver Manager vorhanden                  
+OK: Drei Screensaver vorhanden                     
+OK: Matrix Screensaver setzbar                     
+OK: Starfield Screensaver setzbar                  
+OK: Logo Screensaver setzbar                       
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                                        
+                     ShadowOS                      
+                      locked                       
+          ##----------------------------           
+                       Test                                               TestOK:                                            TestOK:                                            TestOK: Screensaver                                TestOK: Screensaver         
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ##----------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                       TestOK: Screensaver         
+                                                   renderbar                                          
+                                                   
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ##----------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                       TestOK: Screensaver         
+renderbar                                          
+                                                   OK:                                                OK:                                                OK: PC                                             OK: PC                                             OK: PC sperren                                     
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ##----------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                       TestOK: Screensaver         
+renderbar                                          
+OK: PC sperren                                     
+                                                   OK:                                                OK:                                                OK: Lock-State                                     OK: Lock-State                                     OK: Lock-State gesetzt                             
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ##----------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                       TestOK: Screensaver         
+renderbar                                          
+OK: PC sperren                                     
+OK: Lock-State gesetzt                             
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                                        
+                     ShadowOS                      
+                      locked                       
+          ###---------------------------           
+    Klicken oder Taste druecken zum Entsperren         Klicken oder Taste druecken zum EntsperrenOK:      Klicken oder Taste druecken zum EntsperrenOK:  
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+                                                   Lockscreen                                         Lockscreen                                         Lockscreen renderbar                               
+                                                   
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+                                                   OK:                                                OK:                                                OK: Ohne                                           OK: Ohne                                           OK: Ohne Passwort                                  OK: Ohne Passwort                                  OK: Ohne Passwort entsperrbar                      
+                                                   
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager startet                            
+                                                   
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Klick                              OK: App-Manager Klick                              OK: App-Manager Klick startet                      OK: App-Manager Klick startet                      OK: App-Manager Klick startet Terminal             
+                                                   
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal durch                                 OK: Terminal durch                                 OK: Terminal durch App-Manager                     OK: Terminal durch App-Manager                     OK: Terminal durch App-Manager geoeffnet           
+                     ShadowOS                      
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager nicht                              OK: App-Manager nicht                              OK: App-Manager nicht doppelt                      OK: App-Manager nicht doppelt                      OK: App-Manager nicht doppelt geoeffnet            
+                                                   
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Checkbox                           OK: App-Manager Checkbox                           OK: App-Manager Checkbox Desktop                   OK: App-Manager Checkbox Desktop                   OK: App-Manager Checkbox Desktop an                
+                      locked                       
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+                                                   OK:                                                OK:                                                OK: Paint-Icon                                     OK: Paint-Icon                                     OK: Paint-Icon sichtbar                            
+                                                   
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Checkbox                           OK: App-Manager Checkbox                           OK: App-Manager Checkbox Desktop                   OK: App-Manager Checkbox Desktop                   OK: App-Manager Checkbox Desktop aus               
+          ###---------------------------           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+OK: App-Manager Checkbox Desktop aus               
+                                                   OK:                                                OK:                                                OK: Paint-Icon                                     OK: Paint-Icon                                     OK: Paint-Icon ausgeblendet                        
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+OK: App-Manager Checkbox Desktop aus               
+OK: Paint-Icon ausgeblendet                        
+                                                   OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop automatisch                            OK: Desktop automatisch                            OK: Desktop automatisch anordnen                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+OK: App-Manager Checkbox Desktop aus               
+OK: Paint-Icon ausgeblendet                        
+OK: Desktop automatisch anordnen                   
+                                                   OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop Icons                                  OK: Desktop Icons                                  OK: Desktop Icons eindeutig                        OK: Desktop Icons eindeutig                        OK: Desktop Icons eindeutig angeordnet             
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+OK: App-Manager Checkbox Desktop aus               
+OK: Paint-Icon ausgeblendet                        
+OK: Desktop automatisch anordnen                   
+OK: Desktop Icons eindeutig angeordnet             
+                                                   SETUP_TOUCH_ROUND_SMOKE_OK                         
+                                                   
+                                                   
+                                                   
+                                                   
+    Klicken oder Taste druecken zum EntsperrenOK:  
+Lockscreen renderbar                               
+OK: Ohne Passwort entsperrbar                      
+OK: App-Manager startet                            
+OK: App-Manager Klick startet Terminal             
+OK: Terminal durch App-Manager geoeffnet           
+OK: App-Manager nicht doppelt geoeffnet            
+OK: App-Manager Checkbox Desktop an                
+OK: Paint-Icon sichtbar                            
+OK: App-Manager Checkbox Desktop aus               
+OK: Paint-Icon ausgeblendet                        
+OK: Desktop automatisch anordnen                   
+OK: Desktop Icons eindeutig angeordnet             
+SETUP_TOUCH_ROUND_SMOKE_OK                         
+                                                   

@@ -1,0 +1,107 @@
+[2026-06-13 07:04:21] snapshot erstellt: snapshot_2026_06_13_070421_3.cfg (plugin_disable_example_tools)
+[2026-06-13 07:17:07] snapshot erstellt: snapshot_2026_06_13_071707.cfg (package_install_notes_demo)
+[2026-06-13 07:17:07] Benachrichtigung: Package installiert: notes_demo
+[2026-06-13 07:17:07] snapshot erstellt: snapshot_2026_06_13_071707_1.cfg (package_remove_notes_demo)
+[2026-06-13 07:17:07] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-13 07:17:07] snapshot erstellt: snapshot_2026_06_13_071707_2.cfg (plugin_enable_example_tools)
+[2026-06-13 07:17:08] snapshot erstellt: snapshot_2026_06_13_071707_3.cfg (plugin_disable_example_tools)
+[2026-06-13 07:17:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:17:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:17:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:17:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:23:45] snapshot erstellt: snapshot_2026_06_13_072345.cfg (package_install_notes_demo)
+[2026-06-13 07:23:45] Benachrichtigung: Package installiert: notes_demo
+[2026-06-13 07:23:45] snapshot erstellt: snapshot_2026_06_13_072345_1.cfg (package_remove_notes_demo)
+[2026-06-13 07:23:45] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-13 07:23:45] snapshot erstellt: snapshot_2026_06_13_072345_2.cfg (plugin_enable_example_tools)
+[2026-06-13 07:23:45] snapshot erstellt: snapshot_2026_06_13_072345_3.cfg (plugin_disable_example_tools)
+[2026-06-13 07:23:45] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:23:45] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:23:45] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:23:45] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 07:47:29] snapshot erstellt: snapshot_2026_06_13_074729.cfg (package_install_notes_demo)
+[2026-06-13 07:47:29] Benachrichtigung: Package installiert: notes_demo
+[2026-06-13 07:47:29] snapshot erstellt: snapshot_2026_06_13_074729_1.cfg (package_remove_notes_demo)
+[2026-06-13 07:47:29] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-13 07:47:29] snapshot erstellt: snapshot_2026_06_13_074729_2.cfg (plugin_enable_example_tools)
+[2026-06-13 07:47:29] snapshot erstellt: snapshot_2026_06_13_074729_3.cfg (plugin_disable_example_tools)
+[2026-06-13 17:02:32] snapshot erstellt: snapshot_2026_06_13_170232.cfg (package_install_notes_demo)
+[2026-06-13 17:02:32] Benachrichtigung: Package installiert: notes_demo
+[2026-06-13 17:02:32] snapshot erstellt: snapshot_2026_06_13_170232_1.cfg (package_remove_notes_demo)
+[2026-06-13 17:02:32] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-13 17:02:32] snapshot erstellt: snapshot_2026_06_13_170232_2.cfg (plugin_enable_example_tools)
+[2026-06-13 17:02:32] snapshot erstellt: snapshot_2026_06_13_170232_3.cfg (plugin_disable_example_tools)
+[2026-06-13 17:05:04] snapshot erstellt: snapshot_2026_06_13_170504.cfg (package_install_notes_demo)
+[2026-06-13 17:05:04] Benachrichtigung: Package installiert: notes_demo
+[2026-06-13 17:05:04] snapshot erstellt: snapshot_2026_06_13_170504_1.cfg (package_remove_notes_demo)
+[2026-06-13 17:05:04] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-13 17:05:04] snapshot erstellt: snapshot_2026_06_13_170504_2.cfg (plugin_enable_example_tools)
+[2026-06-13 17:05:04] snapshot erstellt: snapshot_2026_06_13_170504_3.cfg (plugin_disable_example_tools)
+[2026-06-13 19:19:49] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:19:49] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:19:49] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:19:49] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:20:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:20:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:20:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:20:08] Entsperren abgelehnt: falsches Passwort.
+[2026-06-13 19:57:25] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 19:57:57] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 22:32:44] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 22:36:21] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 22:37:28] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 22:40:11] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-13 23:10:22] Benachrichtigung: Datei angefordert: data/tmp/phase8_1_file_manager/alpha.txt
+[2026-06-13 23:10:22] Datei in Papierkorb verschoben: data/tmp/phase8_1_file_manager/beta.txt
+[2026-06-13 23:10:22] Datei aus Papierkorb wiederhergestellt: data/tmp/phase8_1_file_manager/beta.txt
+[2026-06-13 23:11:11] Benachrichtigung: Datei angefordert: data/tmp/phase8_1_file_manager/alpha.txt
+[2026-06-13 23:11:11] Datei in Papierkorb verschoben: data/tmp/phase8_1_file_manager/beta.txt
+[2026-06-13 23:11:11] Datei aus Papierkorb wiederhergestellt: data/tmp/phase8_1_file_manager/beta.txt
+[2026-06-13 23:12:11] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-06-14 21:17:21] Benachrichtigung: Nachricht lokal gesendet.
+[2026-06-14 21:17:21] Benachrichtigung: Entwurf gespeichert.
+[2026-06-14 21:17:21] Benachrichtigung: Entwurf gespeichert.
+[2026-06-14 21:17:21] Benachrichtigung: Nachricht lokal gesendet.
+[2026-06-14 21:18:17] Benachrichtigung: Nachricht lokal gesendet.
+[2026-06-14 21:18:17] Benachrichtigung: Entwurf gespeichert.
+[2026-06-14 21:18:17] Benachrichtigung: Entwurf gespeichert.
+[2026-06-14 21:18:17] Benachrichtigung: Nachricht lokal gesendet.
+[2026-06-14 21:19:26] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-07-02 07:07:50] Benachrichtigung: Firma erstellt: Ada Engines
+[2026-07-02 07:07:50] Benachrichtigung: Firma gespeichert: Ada Engines GmbH
+[2026-07-02 07:08:34] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 07:08:34] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 07:08:34] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 07:08:34] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 07:09:06] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-07-02 20:27:13] Benachrichtigung: Fraktion erstellt: Ada League
+[2026-07-02 20:27:13] Benachrichtigung: Fraktion gespeichert: Ada League Prime
+[2026-07-02 20:28:10] Benachrichtigung: Firma erstellt: Ada Engines
+[2026-07-02 20:28:10] Benachrichtigung: Firma gespeichert: Ada Engines GmbH
+[2026-07-02 20:28:59] Benachrichtigung: Kontakt erstellt: Grace Hopper
+[2026-07-02 20:29:53] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 20:29:53] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 20:29:53] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 20:29:53] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 21:18:14] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:18:14] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:19:23] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:19:23] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:20:36] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:20:36] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:22:15] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:22:15] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:23:13] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:23:13] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:23:13] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:23:13] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:23:36] Benachrichtigung: Fraktion erstellt: Ada League
+[2026-07-02 21:23:36] Benachrichtigung: Fraktion gespeichert: Ada League Prime
+[2026-07-02 21:24:09] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 21:24:09] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 21:24:09] Benachrichtigung: Entwurf gespeichert.
+[2026-07-02 21:24:09] Benachrichtigung: Nachricht lokal gesendet.
+[2026-07-02 21:28:00] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:28:00] Benachrichtigung: App nicht verfuegbar: devtools
+[2026-07-02 21:28:00] App im aktuellen Modus verborgen: devtools
+[2026-07-02 21:28:00] Benachrichtigung: App nicht verfuegbar: devtools

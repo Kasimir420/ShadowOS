@@ -1,0 +1,1138 @@
+﻿{
+    "phase":  "8.1",
+    "name":  "file_manager",
+    "createdAt":  "2026-06-13T23:02:30.8281521+02:00",
+    "fileCount":  226,
+    "files":  [
+                  {
+                      "path":  "boot.lua",
+                      "length":  984,
+                      "lastWriteTime":  "2026-06-08T00:33:18.4520408+02:00"
+                  },
+                  {
+                      "path":  "README.md",
+                      "length":  7396,
+                      "lastWriteTime":  "2026-06-11T09:12:27.6472370+02:00"
+                  },
+                  {
+                      "path":  "ShadowOS_ProjectAnalysis_And_Roadmap.md",
+                      "length":  12313,
+                      "lastWriteTime":  "2026-06-11T09:14:35.5948594+02:00"
+                  },
+                  {
+                      "path":  "shadowos_update.lua",
+                      "length":  432058,
+                      "lastWriteTime":  "2026-06-13T22:39:22.2545151+02:00"
+                  },
+                  {
+                      "path":  "startup.lua",
+                      "length":  83,
+                      "lastWriteTime":  "2026-06-08T00:33:18.4525416+02:00"
+                  },
+                  {
+                      "path":  "apps/appmanager.app",
+                      "length":  344,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1701906+02:00"
+                  },
+                  {
+                      "path":  "apps/app_manager.lua",
+                      "length":  9287,
+                      "lastWriteTime":  "2026-06-13T19:15:40.0894745+02:00"
+                  },
+                  {
+                      "path":  "apps/browser.app",
+                      "length":  274,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1741911+02:00"
+                  },
+                  {
+                      "path":  "apps/browser.lua",
+                      "length":  804,
+                      "lastWriteTime":  "2026-06-09T01:21:34.6567483+02:00"
+                  },
+                  {
+                      "path":  "apps/calculator.app",
+                      "length":  247,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1626824+02:00"
+                  },
+                  {
+                      "path":  "apps/calculator.lua",
+                      "length":  5476,
+                      "lastWriteTime":  "2026-06-10T02:34:43.7355036+02:00"
+                  },
+                  {
+                      "path":  "apps/changelog.app",
+                      "length":  324,
+                      "lastWriteTime":  "2026-06-13T16:55:52.4223887+02:00"
+                  },
+                  {
+                      "path":  "apps/changelog.lua",
+                      "length":  6161,
+                      "lastWriteTime":  "2026-06-13T16:55:42.6448231+02:00"
+                  },
+                  {
+                      "path":  "apps/chat.app",
+                      "length":  274,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1631828+02:00"
+                  },
+                  {
+                      "path":  "apps/chat.lua",
+                      "length":  5484,
+                      "lastWriteTime":  "2026-06-10T02:34:43.3801551+02:00"
+                  },
+                  {
+                      "path":  "apps/contacts.app",
+                      "length":  349,
+                      "lastWriteTime":  "2026-06-13T19:52:52.1566820+02:00"
+                  },
+                  {
+                      "path":  "apps/contacts.lua",
+                      "length":  16064,
+                      "lastWriteTime":  "2026-06-13T19:52:42.3898246+02:00"
+                  },
+                  {
+                      "path":  "apps/devtools.app",
+                      "length":  325,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1646910+02:00"
+                  },
+                  {
+                      "path":  "apps/dev_tools.lua",
+                      "length":  4453,
+                      "lastWriteTime":  "2026-06-09T00:09:59.8186124+02:00"
+                  },
+                  {
+                      "path":  "apps/files.app",
+                      "length":  257,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1651905+02:00"
+                  },
+                  {
+                      "path":  "apps/file_manager.lua",
+                      "length":  6249,
+                      "lastWriteTime":  "2026-06-09T01:23:11.5072221+02:00"
+                  },
+                  {
+                      "path":  "apps/games.app",
+                      "length":  257,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1661912+02:00"
+                  },
+                  {
+                      "path":  "apps/games.lua",
+                      "length":  2032,
+                      "lastWriteTime":  "2026-06-09T01:19:03.5477829+02:00"
+                  },
+                  {
+                      "path":  "apps/notes.app",
+                      "length":  254,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1666906+02:00"
+                  },
+                  {
+                      "path":  "apps/notes.lua",
+                      "length":  7462,
+                      "lastWriteTime":  "2026-06-10T02:34:43.4994505+02:00"
+                  },
+                  {
+                      "path":  "apps/packages.app",
+                      "length":  311,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1676907+02:00"
+                  },
+                  {
+                      "path":  "apps/package_manager.lua",
+                      "length":  3798,
+                      "lastWriteTime":  "2026-06-08T01:17:33.0718431+02:00"
+                  },
+                  {
+                      "path":  "apps/paint.app",
+                      "length":  330,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1726911+02:00"
+                  },
+                  {
+                      "path":  "apps/paint.lua",
+                      "length":  6723,
+                      "lastWriteTime":  "2026-06-09T01:32:06.7787757+02:00"
+                  },
+                  {
+                      "path":  "apps/printer.app",
+                      "length":  349,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1731909+02:00"
+                  },
+                  {
+                      "path":  "apps/printer.lua",
+                      "length":  5822,
+                      "lastWriteTime":  "2026-06-10T02:34:43.6162123+02:00"
+                  },
+                  {
+                      "path":  "apps/settings.app",
+                      "length":  300,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1681908+02:00"
+                  },
+                  {
+                      "path":  "apps/settings.lua",
+                      "length":  23704,
+                      "lastWriteTime":  "2026-06-13T06:58:54.7358447+02:00"
+                  },
+                  {
+                      "path":  "apps/shadowpaint_pro.app",
+                      "length":  292,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1746910+02:00"
+                  },
+                  {
+                      "path":  "apps/shadowpaint_pro.lua",
+                      "length":  835,
+                      "lastWriteTime":  "2026-06-09T01:21:34.6577486+02:00"
+                  },
+                  {
+                      "path":  "apps/snake.app",
+                      "length":  270,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1706905+02:00"
+                  },
+                  {
+                      "path":  "apps/statistics.app",
+                      "length":  323,
+                      "lastWriteTime":  "2026-06-13T06:59:35.5823115+02:00"
+                  },
+                  {
+                      "path":  "apps/statistics.lua",
+                      "length":  8272,
+                      "lastWriteTime":  "2026-06-13T22:27:50.3183683+02:00"
+                  },
+                  {
+                      "path":  "apps/terminal.app",
+                      "length":  296,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1691928+02:00"
+                  },
+                  {
+                      "path":  "apps/terminal.lua",
+                      "length":  13195,
+                      "lastWriteTime":  "2026-06-11T05:59:46.5719671+02:00"
+                  },
+                  {
+                      "path":  "apps/wallpaper_platform.app",
+                      "length":  295,
+                      "lastWriteTime":  "2026-06-09T01:22:05.1751922+02:00"
+                  },
+                  {
+                      "path":  "apps/wallpaper_platform.lua",
+                      "length":  862,
+                      "lastWriteTime":  "2026-06-09T01:21:34.6582493+02:00"
+                  },
+                  {
+                      "path":  "apps/games/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-09T00:13:59.7119208+02:00"
+                  },
+                  {
+                      "path":  "apps/games/snake.lua",
+                      "length":  4363,
+                      "lastWriteTime":  "2026-06-09T01:19:03.5487830+02:00"
+                  },
+                  {
+                      "path":  "config/0.json",
+                      "length":  128,
+                      "lastWriteTime":  "2026-06-08T23:14:22.9498359+02:00"
+                  },
+                  {
+                      "path":  "config/global.json",
+                      "length":  1751,
+                      "lastWriteTime":  "2026-06-11T06:00:44.7352659+02:00"
+                  },
+                  {
+                      "path":  "data/app_state.cfg",
+                      "length":  1165,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6616277+02:00"
+                  },
+                  {
+                      "path":  "data/app_store.cfg",
+                      "length":  528,
+                      "lastWriteTime":  "2026-06-09T01:23:43.0135315+02:00"
+                  },
+                  {
+                      "path":  "data/changelog.cfg",
+                      "length":  312,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6826898+02:00"
+                  },
+                  {
+                      "path":  "data/chat_history.cfg",
+                      "length":  40,
+                      "lastWriteTime":  "2026-06-09T01:36:33.8734937+02:00"
+                  },
+                  {
+                      "path":  "data/contacts.cfg",
+                      "length":  4,
+                      "lastWriteTime":  "2026-06-13T22:40:11.4992932+02:00"
+                  },
+                  {
+                      "path":  "data/desktop_icons.cfg",
+                      "length":  1403,
+                      "lastWriteTime":  "2026-06-13T22:41:03.7528696+02:00"
+                  },
+                  {
+                      "path":  "data/desktop_layout.cfg",
+                      "length":  1229,
+                      "lastWriteTime":  "2026-06-13T07:17:08.9372715+02:00"
+                  },
+                  {
+                      "path":  "data/installed_packages.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-13T17:05:04.5888474+02:00"
+                  },
+                  {
+                      "path":  "data/monitor_layout.cfg",
+                      "length":  47,
+                      "lastWriteTime":  "2026-06-13T22:41:03.4436982+02:00"
+                  },
+                  {
+                      "path":  "data/plugin_state.cfg",
+                      "length":  48,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6686525+02:00"
+                  },
+                  {
+                      "path":  "data/recovery_state.cfg",
+                      "length":  50,
+                      "lastWriteTime":  "2026-06-09T01:36:34.7937137+02:00"
+                  },
+                  {
+                      "path":  "data/settings.cfg",
+                      "length":  874,
+                      "lastWriteTime":  "2026-06-13T22:41:03.7433435+02:00"
+                  },
+                  {
+                      "path":  "data/statistics.cfg",
+                      "length":  198,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6912115+02:00"
+                  },
+                  {
+                      "path":  "data/changelog/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-13T16:57:13.1107969+02:00"
+                  },
+                  {
+                      "path":  "data/games/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-09T00:13:59.7129212+02:00"
+                  },
+                  {
+                      "path":  "data/lang/de.lua",
+                      "length":  3872,
+                      "lastWriteTime":  "2026-06-13T19:53:28.2061399+02:00"
+                  },
+                  {
+                      "path":  "data/lang/en.lua",
+                      "length":  3767,
+                      "lastWriteTime":  "2026-06-13T19:53:32.8882405+02:00"
+                  },
+                  {
+                      "path":  "data/logs/apps.log",
+                      "length":  2764,
+                      "lastWriteTime":  "2026-06-13T22:41:03.7268084+02:00"
+                  },
+                  {
+                      "path":  "data/logs/apps.log.1",
+                      "length":  8214,
+                      "lastWriteTime":  "2026-06-13T19:58:14.3995698+02:00"
+                  },
+                  {
+                      "path":  "data/logs/boot.log",
+                      "length":  1708,
+                      "lastWriteTime":  "2026-06-13T22:41:03.7172905+02:00"
+                  },
+                  {
+                      "path":  "data/logs/boot.log.1",
+                      "length":  8216,
+                      "lastWriteTime":  "2026-06-13T22:39:47.1997086+02:00"
+                  },
+                  {
+                      "path":  "data/logs/errors.log",
+                      "length":  1452,
+                      "lastWriteTime":  "2026-06-11T17:24:48.5969989+02:00"
+                  },
+                  {
+                      "path":  "data/logs/network.log",
+                      "length":  3809,
+                      "lastWriteTime":  "2026-06-09T01:36:33.8699840+02:00"
+                  },
+                  {
+                      "path":  "data/logs/system.log",
+                      "length":  4304,
+                      "lastWriteTime":  "2026-06-13T22:40:11.4176392+02:00"
+                  },
+                  {
+                      "path":  "data/logs/system.log.1",
+                      "length":  8205,
+                      "lastWriteTime":  "2026-06-13T07:04:21.4002691+02:00"
+                  },
+                  {
+                      "path":  "data/notes/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-09T00:13:59.7144389+02:00"
+                  },
+                  {
+                      "path":  "data/paint/.keep",
+                      "length":  5,
+                      "lastWriteTime":  "2026-06-09T01:19:58.3559846+02:00"
+                  },
+                  {
+                      "path":  "data/paint/paint_1.nfp",
+                      "length":  250,
+                      "lastWriteTime":  "2026-06-09T01:35:52.9642882+02:00"
+                  },
+                  {
+                      "path":  "data/paint/paint_2.nfp",
+                      "length":  250,
+                      "lastWriteTime":  "2026-06-09T01:36:36.8467849+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-13T22:28:03.3384367+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/companies.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-13T22:39:59.5037317+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/factions.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-13T22:39:59.5122458+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/messages.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-13T22:39:59.5012317+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/metadata.cfg",
+                      "length":  69,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6355807+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/permissions.cfg",
+                      "length":  412,
+                      "lastWriteTime":  "2026-06-13T22:41:03.6415775+02:00"
+                  },
+                  {
+                      "path":  "data/shadownet/profiles.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-13T22:39:59.4982283+02:00"
+                  },
+                  {
+                      "path":  "data/themes/kali_inspired.cfg",
+                      "length":  389,
+                      "lastWriteTime":  "2026-06-08T00:43:30.5684769+02:00"
+                  },
+                  {
+                      "path":  "data/themes/matrix.cfg",
+                      "length":  379,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7452391+02:00"
+                  },
+                  {
+                      "path":  "data/themes/retro.cfg",
+                      "length":  366,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7462401+02:00"
+                  },
+                  {
+                      "path":  "data/themes/shadow_dark.cfg",
+                      "length":  393,
+                      "lastWriteTime":  "2026-06-08T00:43:22.5415817+02:00"
+                  },
+                  {
+                      "path":  "data/trash/.keep",
+                      "length":  1,
+                      "lastWriteTime":  "2026-06-09T00:13:59.7159386+02:00"
+                  },
+                  {
+                      "path":  "data/trash/index.cfg",
+                      "length":  2,
+                      "lastWriteTime":  "2026-06-09T15:27:20.6997738+02:00"
+                  },
+                  {
+                      "path":  "data/wallpapers/shadowos.nfp",
+                      "length":  407,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7432287+02:00"
+                  },
+                  {
+                      "path":  "data/wallpapers/smoke_wallpaper.nfp",
+                      "length":  250,
+                      "lastWriteTime":  "2026-06-09T01:35:52.9768044+02:00"
+                  },
+                  {
+                      "path":  "data/wallpapers/smoke_wallpaper_1.nfp",
+                      "length":  250,
+                      "lastWriteTime":  "2026-06-09T01:36:36.8703242+02:00"
+                  },
+                  {
+                      "path":  "dist/shadowos_startup_installer.lua",
+                      "length":  461140,
+                      "lastWriteTime":  "2026-06-13T22:35:40.5801010+02:00"
+                  },
+                  {
+                      "path":  "dist/shadowos_update.lua",
+                      "length":  432058,
+                      "lastWriteTime":  "2026-06-13T22:39:22.2525055+02:00"
+                  },
+                  {
+                      "path":  "docs/changelog_system.md",
+                      "length":  1365,
+                      "lastWriteTime":  "2026-06-13T16:57:23.5542439+02:00"
+                  },
+                  {
+                      "path":  "docs/contacts_system.md",
+                      "length":  774,
+                      "lastWriteTime":  "2026-06-13T19:54:06.6788142+02:00"
+                  },
+                  {
+                      "path":  "docs/desktop_editor.md",
+                      "length":  1688,
+                      "lastWriteTime":  "2026-06-11T08:50:47.8275440+02:00"
+                  },
+                  {
+                      "path":  "docs/future_projects.md",
+                      "length":  805,
+                      "lastWriteTime":  "2026-06-09T01:21:34.6592486+02:00"
+                  },
+                  {
+                      "path":  "docs/lock_screensaver.md",
+                      "length":  1373,
+                      "lastWriteTime":  "2026-06-11T09:11:56.7389475+02:00"
+                  },
+                  {
+                      "path":  "docs/shadownet_architecture.md",
+                      "length":  3802,
+                      "lastWriteTime":  "2026-06-13T22:28:28.1603014+02:00"
+                  },
+                  {
+                      "path":  "docs/update_package.md",
+                      "length":  1664,
+                      "lastWriteTime":  "2026-06-11T08:08:44.3566791+02:00"
+                  },
+                  {
+                      "path":  "docs/update_system.md",
+                      "length":  1937,
+                      "lastWriteTime":  "2026-06-11T08:09:36.1590537+02:00"
+                  },
+                  {
+                      "path":  "lib/shadow_api.lua",
+                      "length":  19445,
+                      "lastWriteTime":  "2026-06-13T22:27:33.9987583+02:00"
+                  },
+                  {
+                      "path":  "outputs/alpha11_language_apps_test_report.md",
+                      "length":  675,
+                      "lastWriteTime":  "2026-06-09T01:44:55.6149884+02:00"
+                  },
+                  {
+                      "path":  "outputs/feature_round_test_report.md",
+                      "length":  3194,
+                      "lastWriteTime":  "2026-06-09T00:27:21.4150643+02:00"
+                  },
+                  {
+                      "path":  "outputs/full_installer_test_report.md",
+                      "length":  1922,
+                      "lastWriteTime":  "2026-06-09T00:27:21.4170639+02:00"
+                  },
+                  {
+                      "path":  "outputs/peripheral_settings_test_report.md",
+                      "length":  2365,
+                      "lastWriteTime":  "2026-06-08T07:19:34.2853115+02:00"
+                  },
+                  {
+                      "path":  "outputs/shadowos_startup_installer.lua",
+                      "length":  461140,
+                      "lastWriteTime":  "2026-06-13T22:35:40.5821130+02:00"
+                  },
+                  {
+                      "path":  "outputs/shadowos_update.lua",
+                      "length":  432058,
+                      "lastWriteTime":  "2026-06-13T22:39:22.2535062+02:00"
+                  },
+                  {
+                      "path":  "outputs/storage_resilience_test_report.md",
+                      "length":  806,
+                      "lastWriteTime":  "2026-06-09T15:28:52.1620948+02:00"
+                  },
+                  {
+                      "path":  "plugins/example_tools.cfg",
+                      "length":  426,
+                      "lastWriteTime":  "2026-06-08T01:16:14.1392329+02:00"
+                  },
+                  {
+                      "path":  "system/animation_manager.lua",
+                      "length":  1839,
+                      "lastWriteTime":  "2026-06-09T00:08:52.2709345+02:00"
+                  },
+                  {
+                      "path":  "system/app_manager.lua",
+                      "length":  6383,
+                      "lastWriteTime":  "2026-06-09T01:14:18.6170130+02:00"
+                  },
+                  {
+                      "path":  "system/app_store.lua",
+                      "length":  2169,
+                      "lastWriteTime":  "2026-06-09T01:23:43.0130319+02:00"
+                  },
+                  {
+                      "path":  "system/backup_manager.lua",
+                      "length":  9025,
+                      "lastWriteTime":  "2026-06-13T22:27:58.5048158+02:00"
+                  },
+                  {
+                      "path":  "system/changelog_manager.lua",
+                      "length":  9265,
+                      "lastWriteTime":  "2026-06-13T17:01:03.1284331+02:00"
+                  },
+                  {
+                      "path":  "system/chat_history.lua",
+                      "length":  2757,
+                      "lastWriteTime":  "2026-06-08T01:02:46.6525755+02:00"
+                  },
+                  {
+                      "path":  "system/contact_manager.lua",
+                      "length":  9821,
+                      "lastWriteTime":  "2026-06-13T19:50:57.7186751+02:00"
+                  },
+                  {
+                      "path":  "system/crash_reporter.lua",
+                      "length":  2548,
+                      "lastWriteTime":  "2026-06-08T01:28:41.1668319+02:00"
+                  },
+                  {
+                      "path":  "system/desktop.lua",
+                      "length":  10408,
+                      "lastWriteTime":  "2026-06-13T06:58:14.5040016+02:00"
+                  },
+                  {
+                      "path":  "system/desktop_icons.lua",
+                      "length":  7978,
+                      "lastWriteTime":  "2026-06-13T19:53:02.1842834+02:00"
+                  },
+                  {
+                      "path":  "system/developer_tools.lua",
+                      "length":  1121,
+                      "lastWriteTime":  "2026-06-09T00:09:59.8181127+02:00"
+                  },
+                  {
+                      "path":  "system/display_manager.lua",
+                      "length":  4654,
+                      "lastWriteTime":  "2026-06-08T23:04:28.1258925+02:00"
+                  },
+                  {
+                      "path":  "system/kernel.lua",
+                      "length":  28136,
+                      "lastWriteTime":  "2026-06-13T22:27:19.7230986+02:00"
+                  },
+                  {
+                      "path":  "system/language_manager.lua",
+                      "length":  2757,
+                      "lastWriteTime":  "2026-06-10T02:17:27.1461891+02:00"
+                  },
+                  {
+                      "path":  "system/logger.lua",
+                      "length":  6488,
+                      "lastWriteTime":  "2026-06-09T15:17:34.5329701+02:00"
+                  },
+                  {
+                      "path":  "system/message_bus.lua",
+                      "length":  1458,
+                      "lastWriteTime":  "2026-06-08T00:33:18.4550527+02:00"
+                  },
+                  {
+                      "path":  "system/minecraft_date.lua",
+                      "length":  1714,
+                      "lastWriteTime":  "2026-06-09T01:12:33.1842051+02:00"
+                  },
+                  {
+                      "path":  "system/monitor_manager.lua",
+                      "length":  6348,
+                      "lastWriteTime":  "2026-06-08T23:04:28.1273970+02:00"
+                  },
+                  {
+                      "path":  "system/network_manager.lua",
+                      "length":  8835,
+                      "lastWriteTime":  "2026-06-08T01:02:46.6525755+02:00"
+                  },
+                  {
+                      "path":  "system/notification_center.lua",
+                      "length":  1035,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7427293+02:00"
+                  },
+                  {
+                      "path":  "system/on_screen_keyboard.lua",
+                      "length":  4126,
+                      "lastWriteTime":  "2026-06-11T01:19:04.2653668+02:00"
+                  },
+                  {
+                      "path":  "system/package_manager.lua",
+                      "length":  3573,
+                      "lastWriteTime":  "2026-06-08T01:19:40.1366738+02:00"
+                  },
+                  {
+                      "path":  "system/performance_manager.lua",
+                      "length":  2037,
+                      "lastWriteTime":  "2026-06-08T01:49:50.0062346+02:00"
+                  },
+                  {
+                      "path":  "system/peripheral_manager.lua",
+                      "length":  2803,
+                      "lastWriteTime":  "2026-06-08T07:09:54.4459453+02:00"
+                  },
+                  {
+                      "path":  "system/permission_manager.lua",
+                      "length":  1254,
+                      "lastWriteTime":  "2026-06-08T01:14:53.2378054+02:00"
+                  },
+                  {
+                      "path":  "system/plugin_manager.lua",
+                      "length":  5063,
+                      "lastWriteTime":  "2026-06-08T01:25:55.1294582+02:00"
+                  },
+                  {
+                      "path":  "system/printer_manager.lua",
+                      "length":  5590,
+                      "lastWriteTime":  "2026-06-09T01:12:33.1852082+02:00"
+                  },
+                  {
+                      "path":  "system/process_manager.lua",
+                      "length":  1616,
+                      "lastWriteTime":  "2026-06-08T01:50:16.8166548+02:00"
+                  },
+                  {
+                      "path":  "system/recovery_manager.lua",
+                      "length":  2409,
+                      "lastWriteTime":  "2026-06-08T01:25:10.0226596+02:00"
+                  },
+                  {
+                      "path":  "system/redraw_manager.lua",
+                      "length":  971,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7432287+02:00"
+                  },
+                  {
+                      "path":  "system/screensaver_manager.lua",
+                      "length":  4008,
+                      "lastWriteTime":  "2026-06-11T09:09:14.9037394+02:00"
+                  },
+                  {
+                      "path":  "system/settings.lua",
+                      "length":  3093,
+                      "lastWriteTime":  "2026-06-13T06:58:20.9709945+02:00"
+                  },
+                  {
+                      "path":  "system/shadownet_manager.lua",
+                      "length":  14533,
+                      "lastWriteTime":  "2026-06-13T22:27:10.9947468+02:00"
+                  },
+                  {
+                      "path":  "system/sound_manager.lua",
+                      "length":  4422,
+                      "lastWriteTime":  "2026-06-11T09:09:05.3991557+02:00"
+                  },
+                  {
+                      "path":  "system/statistics_manager.lua",
+                      "length":  13156,
+                      "lastWriteTime":  "2026-06-13T22:27:44.8976533+02:00"
+                  },
+                  {
+                      "path":  "system/theme_manager.lua",
+                      "length":  5420,
+                      "lastWriteTime":  "2026-06-08T00:43:00.7407314+02:00"
+                  },
+                  {
+                      "path":  "system/trash_manager.lua",
+                      "length":  5398,
+                      "lastWriteTime":  "2026-06-09T00:06:22.5340119+02:00"
+                  },
+                  {
+                      "path":  "system/ui.lua",
+                      "length":  2445,
+                      "lastWriteTime":  "2026-06-08T00:44:41.5821851+02:00"
+                  },
+                  {
+                      "path":  "system/wallpaper_manager.lua",
+                      "length":  4158,
+                      "lastWriteTime":  "2026-06-09T01:27:50.6391723+02:00"
+                  },
+                  {
+                      "path":  "system/window_manager.lua",
+                      "length":  8823,
+                      "lastWriteTime":  "2026-06-13T07:13:44.7877847+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/display_animation_smoke.lua",
+                      "length":  6091,
+                      "lastWriteTime":  "2026-06-09T01:26:29.4005208+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/feature_round_smoke.lua",
+                      "length":  4088,
+                      "lastWriteTime":  "2026-06-09T01:26:13.5345661+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_computer_setup_smoke.lua",
+                      "length":  5645,
+                      "lastWriteTime":  "2026-06-13T17:03:02.6311126+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_monitor_choice_smoke.lua",
+                      "length":  6460,
+                      "lastWriteTime":  "2026-06-11T06:25:44.0203860+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_reboot_button_startup.lua",
+                      "length":  720,
+                      "lastWriteTime":  "2026-06-08T23:23:28.1993691+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_touch_controls_smoke.lua",
+                      "length":  5007,
+                      "lastWriteTime":  "2026-06-11T06:25:52.8500929+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/installer_update_repair_smoke.lua",
+                      "length":  9813,
+                      "lastWriteTime":  "2026-06-13T22:31:00.9851779+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/language_apps_smoke.lua",
+                      "length":  2013,
+                      "lastWriteTime":  "2026-06-11T06:02:59.5518160+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/manual_acceptance.lua",
+                      "length":  5468,
+                      "lastWriteTime":  "2026-06-08T05:59:14.9773813+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/peripheral_settings_smoke.lua",
+                      "length":  5428,
+                      "lastWriteTime":  "2026-06-09T01:27:12.8901953+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase1_smoke.lua",
+                      "length":  2722,
+                      "lastWriteTime":  "2026-06-09T01:26:48.9852603+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase2_desktop_editor_smoke.lua",
+                      "length":  9718,
+                      "lastWriteTime":  "2026-06-11T08:52:29.8524509+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase2_smoke.lua",
+                      "length":  3070,
+                      "lastWriteTime":  "2026-06-08T00:47:20.4301982+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase3_smoke.lua",
+                      "length":  16945,
+                      "lastWriteTime":  "2026-06-11T17:52:44.8554216+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase4_smoke.lua",
+                      "length":  3342,
+                      "lastWriteTime":  "2026-06-09T00:17:39.9993272+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase4_statistics_smoke.lua",
+                      "length":  11239,
+                      "lastWriteTime":  "2026-06-13T22:34:20.5652777+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase4_statistics_uptime_live_smoke.lua",
+                      "length":  5851,
+                      "lastWriteTime":  "2026-06-13T07:39:13.6609612+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase5_appmanager_scroll_smoke.lua",
+                      "length":  7023,
+                      "lastWriteTime":  "2026-06-13T19:19:20.1118505+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase5_smoke.lua",
+                      "length":  7488,
+                      "lastWriteTime":  "2026-06-13T17:00:08.7456074+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase6_smoke.lua",
+                      "length":  9440,
+                      "lastWriteTime":  "2026-06-13T19:55:47.4445288+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/phase7_smoke.lua",
+                      "length":  7042,
+                      "lastWriteTime":  "2026-06-13T22:30:15.6555695+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/setup_touch_round_smoke.lua",
+                      "length":  4260,
+                      "lastWriteTime":  "2026-06-11T09:11:39.2127028+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/storage_resilience_smoke.lua",
+                      "length":  4653,
+                      "lastWriteTime":  "2026-06-09T15:20:56.7576654+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/update_package_smoke.lua",
+                      "length":  9113,
+                      "lastWriteTime":  "2026-06-13T22:30:45.4414520+02:00"
+                  },
+                  {
+                      "path":  "tests/craftos/update_phase3_appmanager_smoke.lua",
+                      "length":  3519,
+                      "lastWriteTime":  "2026-06-11T18:40:18.5612596+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/installer_update_repair.log",
+                      "length":  200960,
+                      "lastWriteTime":  "2026-06-13T22:37:31.0830125+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/phase4_statistics.log",
+                      "length":  52651,
+                      "lastWriteTime":  "2026-06-13T22:38:06.9930048+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/phase5_appmanager_scroll.log",
+                      "length":  18360,
+                      "lastWriteTime":  "2026-06-13T22:38:19.9430766+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/phase5_changelog.log",
+                      "length":  25555,
+                      "lastWriteTime":  "2026-06-13T22:38:19.5806191+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/phase6_contacts.log",
+                      "length":  36854,
+                      "lastWriteTime":  "2026-06-13T22:37:28.5181194+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/phase7_shadownet.log",
+                      "length":  39040,
+                      "lastWriteTime":  "2026-06-13T22:37:16.6528163+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/setup_touch_round.log",
+                      "length":  39705,
+                      "lastWriteTime":  "2026-06-13T22:38:20.4297937+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final/update_package.log",
+                      "length":  100915,
+                      "lastWriteTime":  "2026-06-13T22:37:29.2821305+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/installer_update_repair.log",
+                      "length":  200960,
+                      "lastWriteTime":  "2026-06-13T22:40:13.9784302+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/phase4_statistics.log",
+                      "length":  52651,
+                      "lastWriteTime":  "2026-06-13T22:40:50.4409343+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/phase5_appmanager_scroll.log",
+                      "length":  18360,
+                      "lastWriteTime":  "2026-06-13T22:41:03.4928276+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/phase5_changelog.log",
+                      "length":  25555,
+                      "lastWriteTime":  "2026-06-13T22:41:03.0987569+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/phase6_contacts.log",
+                      "length":  36854,
+                      "lastWriteTime":  "2026-06-13T22:40:11.5558967+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/phase7_shadownet.log",
+                      "length":  39040,
+                      "lastWriteTime":  "2026-06-13T22:39:59.5693834+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/setup_touch_round.log",
+                      "length":  39705,
+                      "lastWriteTime":  "2026-06-13T22:41:03.8051702+02:00"
+                  },
+                  {
+                      "path":  "tests/logs/phase7_shadownet_final_after_sync/update_package.log",
+                      "length":  100915,
+                      "lastWriteTime":  "2026-06-13T22:40:12.3633182+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/feature_round_test_report.md",
+                      "length":  3194,
+                      "lastWriteTime":  "2026-06-09T00:27:21.4150643+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/full_installer_test_report.md",
+                      "length":  1922,
+                      "lastWriteTime":  "2026-06-09T00:27:21.4170639+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/infra_update_system_report.md",
+                      "length":  4972,
+                      "lastWriteTime":  "2026-06-11T06:32:52.8724849+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/keyboard_setup_fix_report.md",
+                      "length":  3032,
+                      "lastWriteTime":  "2026-06-11T01:25:04.8997985+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/manual_acceptance_report.md",
+                      "length":  4892,
+                      "lastWriteTime":  "2026-06-11T17:53:35.8962541+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/peripheral_settings_test_report.md",
+                      "length":  2365,
+                      "lastWriteTime":  "2026-06-08T07:19:34.2853115+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase1_cleanup_report.md",
+                      "length":  3498,
+                      "lastWriteTime":  "2026-06-11T06:05:23.7350404+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase1_test_report.md",
+                      "length":  1268,
+                      "lastWriteTime":  "2026-06-08T00:38:08.7801399+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase2_desktop_editor_report.md",
+                      "length":  3984,
+                      "lastWriteTime":  "2026-06-11T08:39:09.4108323+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase2_layout_spacing_bugfix_report.md",
+                      "length":  4748,
+                      "lastWriteTime":  "2026-06-11T08:57:27.7841327+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase2_test_report.md",
+                      "length":  2422,
+                      "lastWriteTime":  "2026-06-08T00:48:55.0829045+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_appmanager_unlock_cleanup_report.md",
+                      "length":  3771,
+                      "lastWriteTime":  "2026-06-11T17:56:32.5038789+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_lock_screensaver_report.md",
+                      "length":  5730,
+                      "lastWriteTime":  "2026-06-11T09:17:53.5480895+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_red_flash_bugfix_report.md",
+                      "length":  2250,
+                      "lastWriteTime":  "2026-06-11T17:40:34.3442194+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_test_report.md",
+                      "length":  2311,
+                      "lastWriteTime":  "2026-06-08T01:07:46.3210313+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_unlock_feedback_bugfix_report.md",
+                      "length":  4912,
+                      "lastWriteTime":  "2026-06-11T17:27:13.3668109+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase3_update_package_followup_report.md",
+                      "length":  4168,
+                      "lastWriteTime":  "2026-06-11T18:43:20.1030387+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_statistics_bugfix_report.md",
+                      "length":  5251,
+                      "lastWriteTime":  "2026-06-13T07:18:13.1037274+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_statistics_opaque_window_bugfix_report.md",
+                      "length":  3618,
+                      "lastWriteTime":  "2026-06-13T07:24:24.1245346+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_statistics_report.md",
+                      "length":  7385,
+                      "lastWriteTime":  "2026-06-13T07:06:14.5139043+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_statistics_uptime_live_bugfix_report.md",
+                      "length":  3252,
+                      "lastWriteTime":  "2026-06-13T07:48:46.5309557+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase4_test_report.md",
+                      "length":  2302,
+                      "lastWriteTime":  "2026-06-08T01:21:19.0530581+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase5_appmanager_scroll_bugfix_report.md",
+                      "length":  3349,
+                      "lastWriteTime":  "2026-06-13T19:21:35.1289120+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase5_changelog_report.md",
+                      "length":  4766,
+                      "lastWriteTime":  "2026-06-13T17:05:57.6657687+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase5_test_report.md",
+                      "length":  4177,
+                      "lastWriteTime":  "2026-06-08T01:34:41.7598782+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase6_contacts_report.md",
+                      "length":  3508,
+                      "lastWriteTime":  "2026-06-13T19:59:43.1063501+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase6_test_report.md",
+                      "length":  3918,
+                      "lastWriteTime":  "2026-06-08T01:52:58.7593902+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/phase7_shadownet_report.md",
+                      "length":  7065,
+                      "lastWriteTime":  "2026-06-13T22:42:23.7233218+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/setup_touch_language_desktop_test_report.md",
+                      "length":  6967,
+                      "lastWriteTime":  "2026-06-11T06:02:32.3338782+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/storage_resilience_test_report.md",
+                      "length":  4155,
+                      "lastWriteTime":  "2026-06-09T15:28:52.1610907+02:00"
+                  },
+                  {
+                      "path":  "tests/reports/update_package_report.md",
+                      "length":  3766,
+                      "lastWriteTime":  "2026-06-11T08:13:06.3743352+02:00"
+                  },
+                  {
+                      "path":  "tools/build_full_installer.py",
+                      "length":  50358,
+                      "lastWriteTime":  "2026-06-13T22:28:55.2500527+02:00"
+                  },
+                  {
+                      "path":  "tools/build_update_package.py",
+                      "length":  22929,
+                      "lastWriteTime":  "2026-06-13T22:39:11.8378963+02:00"
+                  },
+                  {
+                      "path":  "tools/project_validator.py",
+                      "length":  6667,
+                      "lastWriteTime":  "2026-06-13T22:30:21.6974294+02:00"
+                  },
+                  {
+                      "path":  "tools/__pycache__/build_full_installer.cpython-314.pyc",
+                      "length":  53818,
+                      "lastWriteTime":  "2026-06-13T22:31:55.3125185+02:00"
+                  }
+              ]
+}

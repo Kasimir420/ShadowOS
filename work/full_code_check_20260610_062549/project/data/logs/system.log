@@ -1,0 +1,37 @@
+[2026-06-09 15:24:17] Theme gesetzt: shadow_dark
+[2026-06-09 15:24:59] snapshot erstellt: snapshot_2026_06_09_152459.cfg (theme_change)
+[2026-06-09 15:24:59] Theme gesetzt: matrix
+[2026-06-09 15:24:59] snapshot erstellt: snapshot_2026_06_09_152459_1.cfg (wallpaper_change)
+[2026-06-09 15:24:59] Benachrichtigung: Phase-2-Test
+[2026-06-09 15:25:00] snapshot erstellt: snapshot_2026_06_09_152500.cfg (theme_change)
+[2026-06-09 15:25:00] Theme gesetzt: shadow_dark
+[2026-06-09 15:25:00] snapshot erstellt: snapshot_2026_06_09_152500_1.cfg (wallpaper_change)
+[2026-06-09 15:27:20] Benachrichtigung: Notiz gespeichert.
+[2026-06-09 15:27:20] Datei in Papierkorb verschoben: data/trash_feature_round.txt
+[2026-06-09 15:27:20] Datei aus Papierkorb wiederhergestellt: data/trash_feature_round.txt
+[2026-06-09 15:27:20] Datei in Papierkorb verschoben: data/trash_feature_round.txt
+[2026-06-09 15:27:20] Papierkorb geleert.
+[2026-06-10 02:32:40] Theme gesetzt: shadow_dark
+[2026-06-10 06:26:33] Phase-1-Smoke-Test System-Log.
+[2026-06-10 06:26:33] snapshot erstellt: snapshot_2026_06_10_062633.cfg (theme_change)
+[2026-06-10 06:26:33] Theme gesetzt: matrix
+[2026-06-10 06:26:33] snapshot erstellt: snapshot_2026_06_10_062633_1.cfg (wallpaper_change)
+[2026-06-10 06:26:33] Benachrichtigung: Phase-2-Test
+[2026-06-10 06:26:33] snapshot erstellt: snapshot_2026_06_10_062633_2.cfg (theme_change)
+[2026-06-10 06:26:33] Theme gesetzt: shadow_dark
+[2026-06-10 06:26:33] snapshot erstellt: snapshot_2026_06_10_062633_3.cfg (wallpaper_change)
+[2026-06-10 06:26:33] Benachrichtigung: Neue Nachricht von Kasi
+[2026-06-10 06:26:33] Benachrichtigung: Neue Nachricht von Node43
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634.cfg (package_install_notes_demo)
+[2026-06-10 06:26:34] Benachrichtigung: Package installiert: notes_demo
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_1.cfg (package_remove_notes_demo)
+[2026-06-10 06:26:34] Benachrichtigung: Package entfernt: notes_demo
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_2.cfg (plugin_enable_example_tools)
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_3.cfg (plugin_disable_example_tools)
+[2026-06-10 06:26:34] backup erstellt: backup_2026_06_10_062634.cfg (phase5_restore)
+[2026-06-10 06:26:34] Backup wiederhergestellt: shadowos/data/backups/backup_2026_06_10_062634.cfg
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_4.cfg (phase5_manual)
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_5.cfg (package_install_notes_demo)
+[2026-06-10 06:26:34] Benachrichtigung: Package installiert: notes_demo
+[2026-06-10 06:26:34] snapshot erstellt: snapshot_2026_06_10_062634_6.cfg (package_remove_notes_demo)
+[2026-06-10 06:26:34] Benachrichtigung: Package entfernt: notes_demo

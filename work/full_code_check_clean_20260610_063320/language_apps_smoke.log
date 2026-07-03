@@ -1,0 +1,202 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Nur                                            OK: Nur                                            OK: Nur zwei                                       OK: Nur zwei                                       OK: Nur zwei Sprachen                              OK: Nur zwei Sprachen                              OK: Nur zwei Sprachen vorhanden                    
+OK:                                                OK:                                                OK: Deutsch                                        OK: Deutsch                                        OK: Deutsch vorhanden                              
+OK:                                                OK:                                                OK: Englisch                                       OK: Englisch                                       OK: Englisch vorhanden                             
+OK:                                                OK:                                                OK: Deutsch                                        OK: Deutsch                                        OK: Deutsch speicherbar                            
+OK:                                                OK:                                                OK: Deutsch                                        OK: Deutsch                                        OK: Deutsch Fallback                               
+OK:                                                OK:                                                OK: Englisch                                       OK: Englisch                                       OK: Englisch speicherbar                           
+OK:                                                OK:                                                OK: Englische                                      OK: Englische                                      OK: Englische Uebersetzung                         
+OK:                                                OK:                                                OK: Settings-Titel                                 OK: Settings-Titel                                 OK: Settings-Titel lokalisiert                     
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+                                                   OK:                                                OK:                                                OK: Keine                                          OK: Keine                                          OK: Keine deaktivierte                             OK: Keine deaktivierte                             OK: Keine deaktivierte Schrift-Hinweiszeile        OK: Keine deaktivierte Schrift-Hinweiszeile        OK: Keine deaktivierte Schrift-Hinweiszeile in     OK: Keine deaktivierte Schrift-Hinweiszeile in     
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+                                                   Settings                                           
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+Settings                                           
+                                                   OK:                                                OK:                                                OK: UI-Skalierung                                  OK: UI-Skalierung                                  OK: UI-Skalierung vergroessert                     OK: UI-Skalierung vergroessert                     OK: UI-Skalierung vergroessert Fenster             
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+Settings                                           
+OK: UI-Skalierung vergroessert Fenster             
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Suche                              OK: App-Manager Suche                              OK: App-Manager Suche findet                       OK: App-Manager Suche findet                       OK: App-Manager Suche findet Paint                 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+Settings                                           
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+                                                   OK:                                                OK:                                                OK: App-Kategorien                                 OK: App-Kategorien                                 OK: App-Kategorien vorhanden                       
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+Settings                                           
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+                                                   LANGUAGE_APPS_SMOKE_OK                             
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Nur zwei Sprachen vorhanden                    
+OK: Deutsch vorhanden                              
+OK: Englisch vorhanden                             
+OK: Deutsch speicherbar                            
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Keine deaktivierte Schrift-Hinweiszeile in     
+Settings                                           
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+LANGUAGE_APPS_SMOKE_OK                             
+                                                   

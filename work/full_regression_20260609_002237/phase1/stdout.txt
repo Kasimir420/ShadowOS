@@ -1,0 +1,687 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Kernel                                         OK: Kernel                                         OK: Kernel geladen                                 
+OK:                                                OK:                                                OK: Version                                        OK: Version                                        OK: Version gesetzt                                
+OK:                                                OK:                                                OK: Logger                                         OK: Logger                                         OK: Logger vorhanden                               
+OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings vorhanden                             
+OK:                                                OK:                                                OK: Message                                        OK: Message                                        OK: Message Bus                                    OK: Message Bus                                    OK: Message Bus vorhanden                          
+OK:                                                OK:                                                OK: Process                                        OK: Process                                        OK: Process Manager                                OK: Process Manager                                OK: Process Manager vorhanden                      
+OK:                                                OK:                                                OK: Window                                         OK: Window                                         OK: Window Manager                                 OK: Window Manager                                 OK: Window Manager vorhanden                       
+OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop vorhanden                              
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+                                                   OK:                                                OK:                                                OK: Shadow                                         OK: Shadow                                         OK: Shadow API                                     OK: Shadow API                                     OK: Shadow API global                              
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+                                                   OK:                                                OK:                                                OK: App-Registry                                   OK: App-Registry                                   OK: App-Registry enthaelt                          OK: App-Registry enthaelt                          OK: App-Registry enthaelt MVP-Apps                 
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal registriert                           
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+                                                   OK:                                                OK:                                                OK: Dateimanager                                   OK: Dateimanager                                   OK: Dateimanager registriert                       
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+                                                   OK:                                                OK:                                                OK: Einstellungen                                  OK: Einstellungen                                  OK: Einstellungen registriert                      
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+                                                   OK:                                                OK:                                                OK: Chat                                           OK: Chat                                           OK: Chat registriert                               
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal startet                               
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+                                                   OK:                                                OK:                                                OK: Dateimanager                                   OK: Dateimanager                                   OK: Dateimanager startet                           
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+                                                   OK:                                                OK:                                                OK: Einstellungen                                  OK: Einstellungen                                  OK: Einstellungen starten                          
+                                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+                                                   OK:                                                OK:                                                OK: Chat                                           OK: Chat                                           OK: Chat startet                                   
+OK: Kernel geladen                                 
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+                                                   OK:                                                OK:                                                OK: Prozesse                                       OK: Prozesse                                       OK: Prozesse angelegt                              
+OK: Version gesetzt                                
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+                                                   OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings schreiben/lesen                       
+OK: Logger vorhanden                               
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+OK: Settings schreiben/lesen                       
+                                                   OK:                                                OK:                                                OK: Message                                        OK: Message                                        OK: Message Bus                                    OK: Message Bus                                    OK: Message Bus broadcast                          
+OK: Settings vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+OK: Settings schreiben/lesen                       
+OK: Message Bus broadcast                          
+                                                   OK:                                                OK:                                                OK: Boot-Log                                       OK: Boot-Log                                       OK: Boot-Log vorhanden                             
+OK: Message Bus vorhanden                          
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+OK: Settings schreiben/lesen                       
+OK: Message Bus broadcast                          
+OK: Boot-Log vorhanden                             
+                                                   OK:                                                OK:                                                OK: System-Log                                     OK: System-Log                                     OK: System-Log vorhanden                           
+OK: Process Manager vorhanden                      
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+OK: Settings schreiben/lesen                       
+OK: Message Bus broadcast                          
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+                                                   OK:                                                OK:                                                OK: App-Log                                        OK: App-Log                                        OK: App-Log vorhanden                              
+OK: Window Manager vorhanden                       
+OK: Desktop vorhanden                              
+OK: Shadow API global                              
+OK: App-Registry enthaelt MVP-Apps                 
+OK: Terminal registriert                           
+OK: Dateimanager registriert                       
+OK: Einstellungen registriert                      
+OK: Chat registriert                               
+OK: Terminal startet                               
+OK: Dateimanager startet                           
+OK: Einstellungen starten                          
+OK: Chat startet                                   
+OK: Prozesse angelegt                              
+OK: Settings schreiben/lesen                       
+OK: Message Bus broadcast                          
+OK: Boot-Log vorhanden                             
+OK: System-Log vorhanden                           
+OK: App-Log vorhanden                              
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                       
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+ +----------------------------------------------+  
+ |hase 6 Polish                                                                                   |hase 6 Polish                                 |  
+ |                                                                                                |                                              |  
+ |>]         [@]         [N]                                                                      |>]         [@]         [N]                    |  
+ |erminal    Chat        Notizen                                                                  |erminal    Chat        Notizen                |  
+ |                                                                                                |                                              |  
+ |#]         [+]         [=]                                                                      |#]         [+]         [=]                    |  
+ |ateien     Pakete      Rechner                                                                  |ateien     Pakete      Rechner                |  
+ |                                                                                                |                                              |  
+ |*]         [D]         [G]                                                                      |*]         [D]         [G]                    |  
+ |etup       Dev         Spiele                                                                   |etup       Dev         Spiele                 |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ +----------------------------------------------+  
+ + Terminal                               ------+    + Terminal                               -^----+    + Terminal                               -^-_--+    + Terminal                               -^-_-x+  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |ShadowOS Terminal                             |  
+ |Tippe 'help' fuer Befehle.                    |  
+ |/>                                            |  
+ |T+----------------------------------------------+
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ |/|                                            |                                                 |/|                                            | |
+    
+ +-|--------------------------------------------+                                                 +-|--------------------------------------------+ |
+    
+   |                                                                                                |                                              |
+    
+   +----------------------------------------------+
+     
+ |T+ Dateien                                ------+  |T+ Dateien                                -^----+  |T+ Dateien                                -^-_--+  |T+ Dateien                                -^-_-x+
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ |/|                                              |
+ +-|                                              |
+   |                                              |
+ | |Pfad: /                                       |
+ | |>[D] rom                                      |
+ | | [D] shadowos                                 |
+ +-|Enter Oeffnen  D Loeschen  T Papierkorb  R Res|
+   |Enter oeffnet, D loescht, T Papierkorb.       |
+ | |>+--------------------------------------------~
+      
+ | | |D] shadowos                                 |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ | | |                                            |
+ |/| |                                            |
+ +-|E|ter Oeffnen  D Loeschen  T Papierkorb  R Res|
+   |E|ter oeffnet, D loescht, T Papierkorb.       |
+   +-|--------------------------------------------+
+ | |>+ Einstellungen                          ----~  | |>+ Einstellungen                          -^--~  | |>+ Einstellungen                          -^-_~
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ | | |                                             
+       
+ |/| |                                             
+       
+ +-|E|                                             
+       
+   |E|                                             
+       
+   +-|                                             
+       
+ | | |Benutzer: user                               
+ | | |Hostname: shadowos                           
+ | | |Nickname: Shadow                             
+ | | |Theme: ShadowOS Dark                         
+ | | |Wallpaper: data/wallpapers/shadowos.nfp      
+ | | |Sprache: de                                  
+ | | |Netzwerk-Autostart: false                    
+ | | |Modem:                                       
+ | | |Entwickler-Modus: false                      
+ |/| |Boot-Animation: true                         
+ +-|E|Boot-Dauer: 1s                               
+   |E|Boot-Vorschau anzeigen                       
+   +-|Shutdown-Animation: true                     
+        
+ | | |H+------------------------------------------~
+        
+ | | |N|ckname: Shadow                             
+ | | |T|eme: ShadowOS Dark                         
+ | | |W|llpaper: data/wallpapers/shadowos.nfp      
+ | | |S|rache: de                                  
+ | | |N|tzwerk-Autostart: false                    
+ | | |M|dem:                                       
+ | | |E|twickler-Modus: false                      
+ |/| |B|ot-Animation: true                         
+ +-|E|B|ot-Dauer: 1s                               
+   |E|B|ot-Vorschau anzeigen                       
+   +-|S|utdown-Animation: true                     
+ | | |H+ Chat                                   --~  | | |H+ Chat                                   -^~
+ | | |N|                                           
+         
+ | | |T|                                           
+         
+ | | |W|                                           
+         
+ | | |S|                                           
+         
+ | | |N|                                           
+         
+ | | |M|                                           
+         
+ | | |E|                                           
+         
+ |/| |B|                                           
+         
+ +-|E|B|                                           
+         
+   |E|B|                                           
+         
+   +-|S|                                           
+         
+ | | |N|Raum #global | offline                     
+ | | |T|Kontakte: 0                                
+ | | |W|------------------------                   
+ 
+                                                   
+ 
+[Start]                                             [Start]  Terminal                                   [Start]  Terminal   Dateien                         [Start]  Terminal   Dateien   Chat                  [Start]  Terminal   Dateien   Chat  --- Tag 1 6:00 
+ 
+
+ + Terminal                               -^-_-x+  
+ |ShadowOS Terminal                             |  
+ |T+ Dateien                                -^-_-x+
+ | |Pfad: /                                       |
+ | |>+ Einstellungen                          -^-_~
+ | | |Benutzer: user                               
+ | | |H+ Chat                                   -^~
+ | | |N|Raum #global | offline                     
+ | | |T|Kontakte: 0                                
+ | | |W|------------------------                   
+ | | |S|                                           
+ | | |N|                                           
+ | | |M|                                           
+ | | |E|                                           
+ |/| |B|                                           
+ +-|E|B|                                           
+   |E|B|                                           
+[Start]  Terminal   Dateien   Chat  --- Tag 1 6:00 
+                                                   OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop und                                    OK: Desktop und                                    OK: Desktop und Fenster                            OK: Desktop und Fenster                            OK: Desktop und Fenster rendern                    
+ |ShadowOS Terminal                             |  
+ |T+ Dateien                                -^-_-x+
+ | |Pfad: /                                       |
+ | |>+ Einstellungen                          -^-_~
+ | | |Benutzer: user                               
+ | | |H+ Chat                                   -^~
+ | | |N|Raum #global | offline                     
+ | | |T|Kontakte: 0                                
+ | | |W|------------------------                   
+ | | |S|                                           
+ | | |N|                                           
+ | | |M|                                           
+ | | |E|                                           
+ |/| |B|                                           
+ +-|E|B|                                           
+   |E|B|                                           
+[Start]  Terminal   Dateien   Chat  --- Tag 1 6:00 
+OK: Desktop und Fenster rendern                    
+                                                   PHASE1_SMOKE_OK                                    
+ |T+ Dateien                                -^-_-x+
+ | |Pfad: /                                       |
+ | |>+ Einstellungen                          -^-_~
+ | | |Benutzer: user                               
+ | | |H+ Chat                                   -^~
+ | | |N|Raum #global | offline                     
+ | | |T|Kontakte: 0                                
+ | | |W|------------------------                   
+ | | |S|                                           
+ | | |N|                                           
+ | | |M|                                           
+ | | |E|                                           
+ |/| |B|                                           
+ +-|E|B|                                           
+   |E|B|                                           
+[Start]  Terminal   Dateien   Chat  --- Tag 1 6:00 
+OK: Desktop und Fenster rendern                    
+PHASE1_SMOKE_OK                                    
+                                                   

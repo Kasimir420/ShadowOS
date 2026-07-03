@@ -1,0 +1,15 @@
+﻿{
+    "name":  "phase5_changelog_20260613_165134",
+    "created_at":  "2026-06-13 16:51:35 +02:00",
+    "phase":  "Phase 5 - Changelog-System",
+    "copied_items":  [
+                         "apps",
+                         "lib",
+                         "system",
+                         "tests",
+                         "tools",
+                         "dist",
+                         "data_without_backups_and_snapshots"
+                     ],
+    "workspace":  "C:\\Users\\tobia\\Documents\\Codex\\2026-06-08\\files-mentioned-by-the-user-shadowos-2"
+}

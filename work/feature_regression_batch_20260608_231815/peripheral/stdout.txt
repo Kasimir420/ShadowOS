@@ -1,0 +1,239 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Peripheral                                     OK: Peripheral                                     OK: Peripheral Manager                             OK: Peripheral Manager                             OK: Peripheral Manager vorhanden                   
+OK:                                                OK:                                                OK: Peripherals                                    OK: Peripherals                                    OK: Peripherals automatisch                        OK: Peripherals automatisch                        OK: Peripherals automatisch erkannt                
+OK:                                                OK:                                                OK: Drucker                                        OK: Drucker                                        OK: Drucker automatisch                            OK: Drucker automatisch                            OK: Drucker automatisch erkannt                    
+OK:                                                OK:                                                OK: Monitor                                        OK: Monitor                                        OK: Monitor automatisch                            OK: Monitor automatisch                            OK: Monitor automatisch erkannt                    
+OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings startet                               
+OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings oeffnet                               OK: Settings oeffnet                               OK: Settings oeffnet Geraeteansicht                
+OK:                                                OK:                                                OK: Geraeteansicht                                 OK: Geraeteansicht                                 OK: Geraeteansicht aktiv                           
+OK:                                                OK:                                                OK: Monitor                                        OK: Monitor                                        OK: Monitor in                                     OK: Monitor in                                     OK: Monitor in Settings                            OK: Monitor in Settings                            OK: Monitor in Settings sichtbar                   
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Peripheral Manager vorhanden                   
+OK: Peripherals automatisch erkannt                
+OK: Drucker automatisch erkannt                    
+OK: Monitor automatisch erkannt                    
+OK: Settings startet                               
+OK: Settings oeffnet Geraeteansicht                
+OK: Geraeteansicht aktiv                           
+OK: Monitor in Settings sichtbar                   
+                                                   OK:                                                OK:                                                OK: Monitorrolle                                   OK: Monitorrolle                                   OK: Monitorrolle per                               OK: Monitorrolle per                               OK: Monitorrolle per Settings                      OK: Monitorrolle per Settings                      OK: Monitorrolle per Settings klickbar             
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Peripheral Manager vorhanden                   
+OK: Peripherals automatisch erkannt                
+OK: Drucker automatisch erkannt                    
+OK: Monitor automatisch erkannt                    
+OK: Settings startet                               
+OK: Settings oeffnet Geraeteansicht                
+OK: Geraeteansicht aktiv                           
+OK: Monitor in Settings sichtbar                   
+OK: Monitorrolle per Settings klickbar             
+                                                   OK:                                                OK:                                                OK: Monitorrolle                                   OK: Monitorrolle                                   OK: Monitorrolle gespeichert                       
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Peripheral Manager vorhanden                   
+OK: Peripherals automatisch erkannt                
+OK: Drucker automatisch erkannt                    
+OK: Monitor automatisch erkannt                    
+OK: Settings startet                               
+OK: Settings oeffnet Geraeteansicht                
+OK: Geraeteansicht aktiv                           
+OK: Monitor in Settings sichtbar                   
+OK: Monitorrolle per Settings klickbar             
+OK: Monitorrolle gespeichert                       
+                                                   OK:                                                OK:                                                OK: Peripheral                                     OK: Peripheral                                     OK: Peripheral Refresh                             OK: Peripheral Refresh                             OK: Peripheral Refresh moeglich                    
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Peripheral Manager vorhanden                   
+OK: Peripherals automatisch erkannt                
+OK: Drucker automatisch erkannt                    
+OK: Monitor automatisch erkannt                    
+OK: Settings startet                               
+OK: Settings oeffnet Geraeteansicht                
+OK: Geraeteansicht aktiv                           
+OK: Monitor in Settings sichtbar                   
+OK: Monitorrolle per Settings klickbar             
+OK: Monitorrolle gespeichert                       
+OK: Peripheral Refresh moeglich                    
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                   
+ +----------------------------------------------+  
+ |hase 6 Polish                                                                                   |hase 6 Polish                                 |  
+ |                                                                                                |                                              |  
+ |>]         [@]                                                                                  |>]         [@]                                |  
+ |erminal    Chat                                                                                 |erminal    Chat                               |  
+ |                                                                                                |                                              |  
+ |#]         [+]                                                                                  |#]         [+]                                |  
+ |ateien     Pakete                                                                               |ateien     Pakete                             |  
+ |                                                                                                |                                              |  
+ |*]         [D]                                                                                  |*]         [D]                                |  
+ |etup       Dev                                                                                  |etup       Dev                                |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ +----------------------------------------------+  
+ + Einstellungen                          ------+    + Einstellungen                          -^----+    + Einstellungen                          -^-_--+    + Einstellungen                          -^-_-x+  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |Geraete (R: zurueck, Klick Monitor: Rolle)    |  
+ |Monitore:                                     |  
+ |M terminal -> desktop 51x19                   |  
+ |M left -> desktop 20x8                        |  
+ |Drucker:                                      |  
+ |P right                                       |  
+ |Alle Peripherals: 3                           |  
+ |left [monitor]                                |  
+ |right [printer]                               |  
+ |top [speaker]                                 |  
+ |Monitor left: desktop                         |  
+                                                   
+ 
+[Start]                                             [Start]  Einstellungen                                          [Start]  Einstellungen              --- Tag 1 6:00 
+                    
+ + Einstellungen    Monitorrolle gespeichert.      
+OK:eraete (R: zurueck, Klick Monitor: Rolle)    |  OK: raete (R: zurueck, Klick Monitor: Rolle)    |  OK: Settings: zurueck, Klick Monitor: Rolle)    |  OK: Settings  zurueck, Klick Monitor: Rolle)    |  OK: Settings PeripheralKlick Monitor: Rolle)    |  OK: Settings Peripheral lick Monitor: Rolle)    |  OK: Settings Peripheral UIck Monitor: Rolle)    |  OK: Settings Peripheral UI k Monitor: Rolle)    |  OK: Settings Peripheral UI renderbar: Rolle)    |  
+PERIPHERAL_SETTINGS_SMOKE_OK                    |  

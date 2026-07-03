@@ -1,0 +1,411 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Desktop-Icons                                  OK: Desktop-Icons                                  OK: Desktop-Icons vorhanden                        
+OK:                                                OK:                                                OK: Erstes                                         OK: Erstes                                         OK: Erstes Icon                                    OK: Erstes Icon                                    OK: Erstes Icon vorhanden                          
+OK:                                                OK:                                                OK: Computer-Icon                                  OK: Computer-Icon                                  OK: Computer-Icon aufnehmen                        
+OK:                                                OK:                                                OK: Computer-Icon                                  OK: Computer-Icon                                  OK: Computer-Icon ziehen                           
+OK:                                                OK:                                                OK: Computer-Icon                                  OK: Computer-Icon                                  OK: Computer-Icon frei                             OK: Computer-Icon frei                             OK: Computer-Icon frei verschoben                  
+OK:                                                OK:                                                OK: Positionen                                     OK: Positionen                                     OK: Positionen speichern                           
+OK:                                                OK:                                                OK: Icon                                           OK: Icon                                           OK: Icon erneut                                    OK: Icon erneut                                    OK: Icon erneut verschieben                        
+OK:                                                OK:                                                OK: Layout                                         OK: Layout                                         OK: Layout laden                                   
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+                                                   OK:                                                OK:                                                OK: Layout-Position                                OK: Layout-Position                                OK: Layout-Position wiederhergestellt              
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+                                                   OK:                                                OK:                                                OK: Settings                                       OK: Settings                                       OK: Settings startet                               
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+                                                   OK:                                                OK:                                                OK: Desktop-Einstellungen                          OK: Desktop-Einstellungen                          OK: Desktop-Einstellungen Bearbeitungsmodus        OK: Desktop-Einstellungen Bearbeitungsmodus        
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+                                                   vorhanden                                          
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+                                                   OK:                                                OK:                                                OK: Layout                                         OK: Layout                                         OK: Layout speichern                               OK: Layout speichern                               OK: Layout speichern vorhanden                     
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+                                                   OK:                                                OK:                                                OK: Layout                                         OK: Layout                                         OK: Layout laden                                   OK: Layout laden                                   OK: Layout laden vorhanden                         
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+                                                   OK:                                                OK:                                                OK: Reset                                          OK: Reset                                          OK: Reset braucht                                  OK: Reset braucht                                  OK: Reset braucht erste                            OK: Reset braucht erste                            OK: Reset braucht erste Bestaetigung               
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+                                                   OK:                                                OK:                                                OK: Reset                                          OK: Reset                                          OK: Reset nach                                     OK: Reset nach                                     OK: Reset nach erster                              OK: Reset nach erster                              OK: Reset nach erster Bestaetigung                 OK: Reset nach erster Bestaetigung                 OK: Reset nach erster Bestaetigung noch            OK: Reset nach erster Bestaetigung noch            OK: Reset nach erster Bestaetigung noch nicht      OK: Reset nach erster Bestaetigung noch nicht      
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+                                                   ausgefuehrt                                        
+                                                   
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+                                                   OK:                                                OK:                                                OK: Reset                                          OK: Reset                                          OK: Reset zweite                                   OK: Reset zweite                                   OK: Reset zweite Bestaetigung                      
+OK: Desktop-Icons vorhanden                        
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+                                                   OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop zurueckgesetzt                         
+OK: Erstes Icon vorhanden                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+                                                   OK:                                                OK:                                                OK: Auto-Sortierung                                OK: Auto-Sortierung                                OK: Auto-Sortierung klein                          
+OK: Computer-Icon aufnehmen                        
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+                                                   OK:                                                OK:                                                OK: Auto-Sortierung                                OK: Auto-Sortierung                                OK: Auto-Sortierung eindeutige                     OK: Auto-Sortierung eindeutige                     OK: Auto-Sortierung eindeutige Positionen          
+OK: Computer-Icon ziehen                           
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+OK: Auto-Sortierung eindeutige Positionen          
+                                                   OK:                                                OK:                                                OK: Auto-Sortierung                                OK: Auto-Sortierung                                OK: Auto-Sortierung gross                          
+OK: Computer-Icon frei verschoben                  
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+OK: Auto-Sortierung eindeutige Positionen          
+OK: Auto-Sortierung gross                          
+                                                   OK:                                                OK:                                                OK: Icon-Abstand                                   OK: Icon-Abstand                                   OK: Icon-Abstand gross                             OK: Icon-Abstand gross                             OK: Icon-Abstand gross gespeichert                 
+OK: Positionen speichern                           
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+OK: Auto-Sortierung eindeutige Positionen          
+OK: Auto-Sortierung gross                          
+OK: Icon-Abstand gross gespeichert                 
+                                                   OK:                                                OK:                                                OK: Layout                                         OK: Layout                                         OK: Layout ueber                                   OK: Layout ueber                                   OK: Layout ueber Neustart                          OK: Layout ueber Neustart                          OK: Layout ueber Neustart geladen                  
+OK: Icon erneut verschieben                        
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+OK: Auto-Sortierung eindeutige Positionen          
+OK: Auto-Sortierung gross                          
+OK: Icon-Abstand gross gespeichert                 
+OK: Layout ueber Neustart geladen                  
+                                                   PHASE2_DESKTOP_EDITOR_OK                           
+OK: Layout laden                                   
+OK: Layout-Position wiederhergestellt              
+OK: Settings startet                               
+OK: Desktop-Einstellungen Bearbeitungsmodus        
+vorhanden                                          
+OK: Layout speichern vorhanden                     
+OK: Layout laden vorhanden                         
+OK: Reset braucht erste Bestaetigung               
+OK: Reset nach erster Bestaetigung noch nicht      
+ausgefuehrt                                        
+OK: Reset zweite Bestaetigung                      
+OK: Desktop zurueckgesetzt                         
+OK: Auto-Sortierung klein                          
+OK: Auto-Sortierung eindeutige Positionen          
+OK: Auto-Sortierung gross                          
+OK: Icon-Abstand gross gespeichert                 
+OK: Layout ueber Neustart geladen                  
+PHASE2_DESKTOP_EDITOR_OK                           
+                                                   

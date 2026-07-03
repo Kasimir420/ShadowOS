@@ -1,0 +1,563 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Version                                        OK: Version                                        OK: Version Alpha                                  OK: Version Alpha                                  OK: Version Alpha 1.1                              
+OK:                                                OK:                                                OK: Display-Version                                OK: Display-Version                                OK: Display-Version vorhanden                      
+OK:                                                OK:                                                OK: Drei                                           OK: Drei                                           OK: Drei Sprachen                                  OK: Drei Sprachen                                  OK: Drei Sprachen vorhanden                        
+OK:                                                OK:                                                OK: Deutsch                                        OK: Deutsch                                        OK: Deutsch Fallback                               
+OK:                                                OK:                                                OK: Englisch                                       OK: Englisch                                       OK: Englisch speicherbar                           
+OK:                                                OK:                                                OK: Englische                                      OK: Englische                                      OK: Englische Uebersetzung                         
+OK:                                                OK:                                                OK: Settings-Titel                                 OK: Settings-Titel                                 OK: Settings-Titel lokalisiert                     
+OK:                                                OK:                                                OK: Russisch                                       OK: Russisch                                       OK: Russisch speicherbar                           
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+                                                   OK:                                                OK:                                                OK: Russischer                                     OK: Russischer                                     OK: Russischer App-Name                            
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+                                                   OK:                                                OK:                                                OK: Font-Auswahl                                   OK: Font-Auswahl                                   OK: Font-Auswahl bei                               OK: Font-Auswahl bei                               OK: Font-Auswahl bei Russisch                      OK: Font-Auswahl bei Russisch                      OK: Font-Auswahl bei Russisch deaktiviert          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+                                                   OK:                                                OK:                                                OK: Deutsch                                        OK: Deutsch                                        OK: Deutsch wiederherstellbar                      
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+                                                   OK:                                                OK:                                                OK: UI-Skalierung                                  OK: UI-Skalierung                                  OK: UI-Skalierung vergroessert                     OK: UI-Skalierung vergroessert                     OK: UI-Skalierung vergroessert Fenster             
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Suche                              OK: App-Manager Suche                              OK: App-Manager Suche findet                       OK: App-Manager Suche findet                       OK: App-Manager Suche findet Paint                 
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+                                                   OK:                                                OK:                                                OK: App-Kategorien                                 OK: App-Kategorien                                 OK: App-Kategorien vorhanden                       
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+                                                   OK:                                                OK:                                                OK: Desktop-Icon                                   OK: Desktop-Icon                                   OK: Desktop-Icon Paint                             OK: Desktop-Icon Paint                             OK: Desktop-Icon Paint aus                         
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+                                                   OK:                                                OK:                                                OK: Desktop-Icon                                   OK: Desktop-Icon                                   OK: Desktop-Icon Paint                             OK: Desktop-Icon Paint                             OK: Desktop-Icon Paint an                          
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+                                                   OK:                                                OK:                                                OK: Minecraft-Datum                                OK: Minecraft-Datum                                OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet Jahr                 
+                                                   
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+                                                   OK:                                                OK:                                                OK: Minecraft-Datum                                OK: Minecraft-Datum                                OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet Monat                
+OK: Version Alpha 1.1                              
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+                                                   OK:                                                OK:                                                OK: Minecraft-Datum                                OK: Minecraft-Datum                                OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet                      OK: Minecraft-Datum berechnet Tag                  
+OK: Display-Version vorhanden                      
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+                                                   OK:                                                OK:                                                OK: Snake                                          OK: Snake                                          OK: Snake startet                                  
+OK: Drei Sprachen vorhanden                        
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+                                                   OK:                                                OK:                                                OK: Snake                                          OK: Snake                                          OK: Snake hat                                      OK: Snake hat                                      OK: Snake hat Body                                 
+OK: Deutsch Fallback                               
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+                                                   OK:                                                OK:                                                OK: Snake                                          OK: Snake                                          OK: Snake Tick                                     OK: Snake Tick                                     OK: Snake Tick stabil                              
+OK: Englisch speicherbar                           
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+                                                   OK:                                                OK:                                                OK: Paint                                          OK: Paint                                          OK: Paint startet                                  
+OK: Englische Uebersetzung                         
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+                                                   OK:                                                OK:                                                OK: Paint                                          OK: Paint                                          OK: Paint speichert                                
+OK: Settings-Titel lokalisiert                     
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+                                                   OK:                                                OK:                                                OK: Paint-Datei                                    OK: Paint-Datei                                    OK: Paint-Datei angelegt                           
+OK: Russisch speicherbar                           
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+                                                   OK:                                                OK:                                                OK: Paint                                          OK: Paint                                          OK: Paint als                                      OK: Paint als                                      OK: Paint als Wallpaper                            
+OK: Russischer App-Name                            
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper auf                                  OK: Wallpaper auf                                  OK: Wallpaper auf Paint-Datei                      OK: Wallpaper auf Paint-Datei                      OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Font-Auswahl bei Russisch deaktiviert          
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+                                                   OK:                                                OK:                                                OK: Aktuelles                                      OK: Aktuelles                                      OK: Aktuelles Wallpaper                            OK: Aktuelles Wallpaper                            OK: Aktuelles Wallpaper speicherbar                
+OK: Deutsch wiederherstellbar                      
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+                                                   OK:                                                OK:                                                OK: Druckerstatus                                  OK: Druckerstatus                                  OK: Druckerstatus Tabelle                          
+OK: UI-Skalierung vergroessert Fenster             
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+OK: Druckerstatus Tabelle                          
+                                                   OK:                                                OK:                                                OK: Drucker-App                                    OK: Drucker-App                                    OK: Drucker-App startet                            
+OK: App-Manager Suche findet Paint                 
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+OK: Druckerstatus Tabelle                          
+OK: Drucker-App startet                            
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager startet                            
+OK: App-Kategorien vorhanden                       
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+OK: Druckerstatus Tabelle                          
+OK: Drucker-App startet                            
+OK: App-Manager startet                            
+                                                   OK:                                                OK:                                                OK: App-Manager                                    OK: App-Manager                                    OK: App-Manager Suchtext                           
+OK: Desktop-Icon Paint aus                         
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+OK: Druckerstatus Tabelle                          
+OK: Drucker-App startet                            
+OK: App-Manager startet                            
+OK: App-Manager Suchtext                           
+                                                   LANGUAGE_APPS_SMOKE_OK                             
+OK: Desktop-Icon Paint an                          
+OK: Minecraft-Datum berechnet Jahr                 
+OK: Minecraft-Datum berechnet Monat                
+OK: Minecraft-Datum berechnet Tag                  
+OK: Snake startet                                  
+OK: Snake hat Body                                 
+OK: Snake Tick stabil                              
+OK: Paint startet                                  
+OK: Paint speichert                                
+OK: Paint-Datei angelegt                           
+OK: Paint als Wallpaper                            
+OK: Wallpaper auf Paint-Datei gesetzt              
+OK: Aktuelles Wallpaper speicherbar                
+OK: Druckerstatus Tabelle                          
+OK: Drucker-App startet                            
+OK: App-Manager startet                            
+OK: App-Manager Suchtext                           
+LANGUAGE_APPS_SMOKE_OK                             
+                                                   

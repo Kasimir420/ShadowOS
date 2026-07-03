@@ -1,0 +1,12 @@
+﻿{
+    "name":  "phase7_shadownet_infra_20260613_222428",
+    "created_at":  "2026-06-13T22:24:31",
+    "phase":  "Phase 7 ShadowNet Analyse und Infrastruktur",
+    "file_count":  190,
+    "backup_dir":  "C:\\Users\\tobia\\Documents\\Codex\\2026-06-08\\files-mentioned-by-the-user-shadowos-2\\data\\backups\\phase7_shadownet_infra_20260613_222428",
+    "excluded":  [
+                     "work",
+                     "data/backups",
+                     "data/snapshots"
+                 ]
+}

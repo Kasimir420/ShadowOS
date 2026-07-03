@@ -1,0 +1,745 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / "dist" / "shadowos_startup_installer.lua"
+
+RUNTIME_FILES = [
+    "boot.lua",
+    "startup.lua",
+    "README.md",
+    "system/kernel.lua",
+    "system/logger.lua",
+    "system/crash_reporter.lua",
+    "system/backup_manager.lua",
+    "system/recovery_manager.lua",
+    "system/developer_tools.lua",
+    "system/performance_manager.lua",
+    "system/peripheral_manager.lua",
+    "system/sound_manager.lua",
+    "system/trash_manager.lua",
+    "system/display_manager.lua",
+    "system/animation_manager.lua",
+    "system/monitor_manager.lua",
+    "system/settings.lua",
+    "system/message_bus.lua",
+    "system/process_manager.lua",
+    "system/window_manager.lua",
+    "system/permission_manager.lua",
+    "system/app_manager.lua",
+    "system/app_store.lua",
+    "system/package_manager.lua",
+    "system/plugin_manager.lua",
+    "system/contact_manager.lua",
+    "system/chat_history.lua",
+    "system/network_manager.lua",
+    "system/theme_manager.lua",
+    "system/wallpaper_manager.lua",
+    "system/desktop_icons.lua",
+    "system/notification_center.lua",
+    "system/redraw_manager.lua",
+    "system/desktop.lua",
+    "system/ui.lua",
+    "lib/shadow_api.lua",
+    "apps/terminal.lua",
+    "apps/file_manager.lua",
+    "apps/settings.lua",
+    "apps/chat.lua",
+    "apps/package_manager.lua",
+    "apps/notes.lua",
+    "apps/calculator.lua",
+    "apps/games.lua",
+    "apps/dev_tools.lua",
+    "apps/terminal.app",
+    "apps/files.app",
+    "apps/settings.app",
+    "apps/chat.app",
+    "apps/packages.app",
+    "apps/notes.app",
+    "apps/calculator.app",
+    "apps/games.app",
+    "apps/devtools.app",
+    "apps/games/.keep",
+    "plugins/example_tools.cfg",
+    "data/app_state.cfg",
+    "data/app_store.cfg",
+    "data/desktop_icons.cfg",
+    "data/installed_packages.cfg",
+    "data/plugin_state.cfg",
+    "data/recovery_state.cfg",
+    "data/monitor_layout.cfg",
+    "data/settings.cfg",
+    "data/contacts.cfg",
+    "data/chat_history.cfg",
+    "data/themes/shadow_dark.cfg",
+    "data/themes/kali_inspired.cfg",
+    "data/themes/matrix.cfg",
+    "data/themes/retro.cfg",
+    "data/wallpapers/shadowos.nfp",
+    "data/notes/.keep",
+    "data/trash/.keep",
+    "data/games/.keep",
+]
+
+RUNTIME_DIRS = [
+    "system",
+    "lib",
+    "apps",
+    "plugins",
+    "data",
+    "data/logs",
+    "data/crashes",
+    "data/backups",
+    "data/snapshots",
+    "data/games",
+    "data/notes",
+    "data/trash",
+    "data/themes",
+    "data/wallpapers",
+]
+
+CLEAN_OVERRIDES = {
+    "data/settings.cfg": """{
+  language = "de",
+  username = "user",
+  version = "0.1.0",
+  developer_mode = false,
+  wallpaper = "data/wallpapers/shadowos.nfp",
+  network_autostart = false,
+  nickname = "Shadow",
+  network_status = "offline",
+  login_enabled = false,
+  hostname = "shadowos",
+  theme = "shadow_dark",
+  modem_side = "",
+  boot_animation = true,
+  boot_animation_duration = 1,
+  shutdown_animation = true,
+  boot_sound = true,
+  shutdown_sound = true,
+  system_sound_volume = 1,
+  auto_redraw_interval = 1,
+  update_channel = "stable",
+  auto_login = true,
+}
+""",
+    "data/installed_packages.cfg": "{}\n",
+    "data/plugin_state.cfg": """{
+  example_tools = {
+    active = false,
+  },
+}
+""",
+    "data/recovery_state.cfg": """{
+  last_action = "normal",
+  safe_mode = false,
+}
+""",
+    "data/contacts.cfg": "{}\n",
+    "data/chat_history.cfg": "{}\n",
+}
+
+INSTALLER_HEADER = """-- ShadowOS Vollinstaller
+-- Pastebin-Nutzung: pastebin get <code> startup ; reboot
+-- Erzeugt ein vollstaendiges lokales ShadowOS und ersetzt sich danach durch den normalen Autostart.
+
+local VERSION = "0.1.0"
+local INSTALL_LOG = "data/logs/install.log"
+
+local function println(text)
+  print("[ShadowOS Installer] " .. tostring(text))
+end
+
+local function dirname(path)
+  local dir = fs.getDir(path)
+  if dir == "." then
+    return ""
+  end
+  return dir
+end
+
+local function ensure_dir(path)
+  if path == nil or path == "" then
+    return true
+  end
+  if fs.exists(path) then
+    return fs.isDir(path)
+  end
+  local parent = dirname(path)
+  if parent ~= "" then
+    ensure_dir(parent)
+  end
+  fs.makeDir(path)
+  return fs.exists(path) and fs.isDir(path)
+end
+
+local function write_file(path, content)
+  local dir = dirname(path)
+  if dir ~= "" then
+    ensure_dir(dir)
+  end
+  local handle = fs.open(path, "w")
+  if not handle then
+    error("Datei konnte nicht geschrieben werden: " .. path, 0)
+  end
+  handle.write(content or "")
+  handle.close()
+end
+
+local function append_log(text)
+  ensure_dir("data/logs")
+  local handle = fs.open(INSTALL_LOG, "a")
+  if handle then
+    handle.writeLine("[" .. textutils.formatTime(os.time(), true) .. "] " .. tostring(text))
+    handle.close()
+  end
+end
+
+local function copy_file(source, target)
+  local handle = fs.open(source, "r")
+  if not handle then
+    return false
+  end
+  local content = handle.readAll() or ""
+  handle.close()
+  write_file(target, content)
+  return true
+end
+
+local function copy_tree(source, target)
+  if not fs.exists(source) then
+    return
+  end
+  if fs.isDir(source) then
+    ensure_dir(target)
+    for _, child in ipairs(fs.list(source)) do
+      copy_tree(fs.combine(source, child), fs.combine(target, child))
+    end
+  else
+    copy_file(source, target)
+  end
+end
+
+local function unique_backup_dir()
+  local stamp = "install_" .. tostring(os.epoch and os.epoch("utc") or math.floor(os.clock() * 100000))
+  local base = fs.combine("data/backups", stamp)
+  local candidate = base
+  local index = 1
+  while fs.exists(candidate) do
+    candidate = base .. "_" .. tostring(index)
+    index = index + 1
+  end
+  return candidate
+end
+
+local function backup_existing()
+  if not fs.exists("system/kernel.lua") then
+    return nil
+  end
+
+  local backup_dir = unique_backup_dir()
+  ensure_dir(backup_dir)
+  local paths = {
+    "boot.lua",
+    "startup",
+    "startup.lua",
+    "system",
+    "lib",
+    "apps",
+    "plugins",
+    "data/settings.cfg",
+    "data/app_state.cfg",
+    "data/app_store.cfg",
+    "data/desktop_icons.cfg",
+    "data/installed_packages.cfg",
+    "data/plugin_state.cfg",
+    "data/recovery_state.cfg",
+    "data/monitor_layout.cfg",
+    "data/contacts.cfg",
+    "data/chat_history.cfg",
+    "data/themes",
+    "data/wallpapers",
+  }
+  for _, path in ipairs(paths) do
+    if fs.exists(path) then
+      copy_tree(path, fs.combine(backup_dir, path))
+    end
+  end
+  append_log("Bestehende Installation gesichert: " .. backup_dir)
+  return backup_dir
+end
+
+local function clean_runtime_paths()
+  local paths = {
+    "system",
+    "lib",
+    "apps",
+    "plugins",
+    "data/themes",
+    "data/wallpapers",
+    "boot.lua",
+    "startup.lua",
+  }
+  for _, path in ipairs(paths) do
+    if fs.exists(path) then
+      fs.delete(path)
+    end
+  end
+end
+
+local function final_startup()
+  return [[if shell and shell.run then
+  shell.run("/boot.lua")
+else
+  dofile("boot.lua")
+end
+]]
+end
+
+local function running_from_root_startup()
+  if not shell or not shell.getRunningProgram then
+    return false
+  end
+  local running = shell.getRunningProgram() or ""
+  local name = fs.getName(running)
+  local dir = fs.getDir(running)
+  return (name == "startup" or name == "startup.lua") and (dir == "" or dir == ".")
+end
+
+local function has_monitor_type(kind)
+  if type(kind) == "string" then
+    return kind == "monitor"
+  end
+  if type(kind) == "table" then
+    for _, item in ipairs(kind) do
+      if item == "monitor" then
+        return true
+      end
+    end
+  end
+  return false
+end
+
+local function list_monitors()
+  local result = {}
+  if peripheral and peripheral.getNames and peripheral.getType then
+    for _, name in ipairs(peripheral.getNames()) do
+      local ok, kind = pcall(peripheral.getType, name)
+      if ok and has_monitor_type(kind) then
+        local width, height = nil, nil
+        local monitor = peripheral.wrap(name)
+        if monitor and monitor.getSize then
+          local ok_size, w, h = pcall(monitor.getSize)
+          if ok_size then
+            width = w
+            height = h
+          end
+        end
+        table.insert(result, {
+          id = name,
+          width = width,
+          height = height,
+        })
+      end
+    end
+  end
+  table.sort(result, function(a, b)
+    return a.id < b.id
+  end)
+  return result
+end
+
+local function choose_monitors()
+  local monitors = list_monitors()
+  if #monitors == 0 then
+    return {}
+  end
+
+  println("Angeschlossene Monitore erkannt:")
+  for index, monitor in ipairs(monitors) do
+    local size = ""
+    if monitor.width and monitor.height then
+      size = " " .. tostring(monitor.width) .. "x" .. tostring(monitor.height)
+    end
+    println(tostring(index) .. ": " .. monitor.id .. size)
+  end
+  println("Setup auf Monitor ausgeben?")
+  println("0 = Computer, A = alle, Nummer = Monitor")
+  write("> ")
+  local choice = string.lower(read() or "")
+  if choice == "0" or choice == "n" or choice == "nein" or choice == "" then
+    return {}
+  end
+  if choice == "a" or choice == "alle" then
+    local all = {}
+    for _, monitor in ipairs(monitors) do
+      table.insert(all, monitor.id)
+    end
+    return all
+  end
+  local index = tonumber(choice)
+  if index and monitors[index] then
+    return { monitors[index].id }
+  end
+  println("Ungueltige Auswahl, Computer-Terminal wird genutzt.")
+  return {}
+end
+
+local function call_all(targets, method, ...)
+  for _, target in ipairs(targets) do
+    local fn = target[method]
+    if fn then
+      pcall(fn, ...)
+    end
+  end
+end
+
+local function make_mirror_terminal(targets)
+  local primary = targets[1]
+  local proxy = {}
+  local text_color = colors.white
+  local background_color = colors.black
+  local cursor_x, cursor_y = 1, 1
+
+  function proxy.write(text)
+    call_all(targets, "write", tostring(text or ""))
+  end
+
+  function proxy.blit(text, fg, bg)
+    for _, target in ipairs(targets) do
+      if target.blit then
+        pcall(target.blit, text, fg, bg)
+      elseif target.write then
+        pcall(target.write, text)
+      end
+    end
+  end
+
+  function proxy.clear()
+    call_all(targets, "clear")
+  end
+
+  function proxy.clearLine()
+    call_all(targets, "clearLine")
+  end
+
+  function proxy.getCursorPos()
+    return cursor_x, cursor_y
+  end
+
+  function proxy.setCursorPos(x, y)
+    cursor_x = x
+    cursor_y = y
+    call_all(targets, "setCursorPos", x, y)
+  end
+
+  function proxy.setCursorBlink(blink)
+    call_all(targets, "setCursorBlink", blink)
+  end
+
+  function proxy.isColor()
+    return true
+  end
+
+  proxy.isColour = proxy.isColor
+
+  function proxy.getSize()
+    if primary and primary.getSize then
+      local ok, width, height = pcall(primary.getSize)
+      if ok then
+        return width, height
+      end
+    end
+    return term.getSize()
+  end
+
+  function proxy.scroll(lines)
+    call_all(targets, "scroll", lines)
+  end
+
+  function proxy.setTextColor(color)
+    text_color = color
+    call_all(targets, "setTextColor", color)
+  end
+
+  proxy.setTextColour = proxy.setTextColor
+
+  function proxy.getTextColor()
+    return text_color
+  end
+
+  proxy.getTextColour = proxy.getTextColor
+
+  function proxy.setBackgroundColor(color)
+    background_color = color
+    call_all(targets, "setBackgroundColor", color)
+  end
+
+  proxy.setBackgroundColour = proxy.setBackgroundColor
+
+  function proxy.getBackgroundColor()
+    return background_color
+  end
+
+  proxy.getBackgroundColour = proxy.getBackgroundColor
+
+  return proxy
+end
+
+local function apply_installer_display(selected)
+  if not selected or #selected == 0 then
+    return false
+  end
+  local targets = {}
+  for _, id in ipairs(selected) do
+    local monitor = peripheral.wrap(id)
+    if monitor then
+      if monitor.setTextScale then
+        pcall(monitor.setTextScale, 0.5)
+      end
+      table.insert(targets, monitor)
+    end
+  end
+  if #targets == 0 then
+    return false
+  end
+  if #targets == 1 then
+    term.redirect(targets[1])
+  else
+    term.redirect(make_mirror_terminal(targets))
+  end
+  term.setBackgroundColor(colors.black)
+  term.setTextColor(colors.white)
+  term.clear()
+  term.setCursorPos(1, 1)
+  return true
+end
+
+local function monitor_layout_content(selected)
+  local lines = {
+    "{",
+    "  roles = {",
+  }
+  if selected and #selected > 0 then
+    table.insert(lines, '    terminal = "unassigned",')
+    for _, id in ipairs(selected) do
+      table.insert(lines, '    ' .. id .. ' = "desktop",')
+    end
+  else
+    table.insert(lines, '    terminal = "desktop",')
+  end
+  table.insert(lines, "  },")
+  table.insert(lines, "}")
+  table.insert(lines, "")
+  return table.concat(lines, "\\n")
+end
+
+local function draw_reboot_button()
+  local width, height = term.getSize()
+  local button = {
+    text = " Neustart ",
+    w = 11,
+    h = 3,
+  }
+  button.x = math.max(1, math.floor((width - button.w) / 2) + 1)
+  button.y = math.max(1, height - 5)
+
+  term.setBackgroundColor(colors.black)
+  term.setTextColor(colors.lime)
+  term.clear()
+  term.setCursorPos(math.max(1, math.floor((width - 25) / 2) + 1), math.max(2, math.floor(height / 2) - 3))
+  term.write("ShadowOS installiert.")
+  term.setTextColor(colors.white)
+  term.setCursorPos(math.max(1, math.floor((width - 30) / 2) + 1), math.max(3, math.floor(height / 2) - 2))
+  term.write("Klicke zum Neustart.")
+
+  term.setBackgroundColor(colors.green)
+  term.setTextColor(colors.black)
+  for row = 0, button.h - 1 do
+    term.setCursorPos(button.x, button.y + row)
+    term.write(string.rep(" ", button.w))
+  end
+  term.setCursorPos(button.x + 1, button.y + 1)
+  term.write(button.text)
+  term.setBackgroundColor(colors.black)
+  term.setTextColor(colors.white)
+  return button
+end
+
+local function wait_for_reboot_button()
+  local button = draw_reboot_button()
+  while true do
+    local event = { os.pullEvent() }
+    if event[1] == "key" and event[2] == keys.enter then
+      os.reboot()
+    elseif event[1] == "mouse_click" then
+      local x = event[3]
+      local y = event[4]
+      if x >= button.x and x < button.x + button.w and y >= button.y and y < button.y + button.h then
+        os.reboot()
+      end
+    elseif event[1] == "monitor_touch" then
+      local x = event[3]
+      local y = event[4]
+      if x >= button.x and x < button.x + button.w and y >= button.y and y < button.y + button.h then
+        os.reboot()
+      end
+    end
+  end
+end
+"""
+
+
+INSTALLER_FOOTER = """
+local function install()
+  local selected_monitors = choose_monitors()
+  local installer_on_monitor = apply_installer_display(selected_monitors)
+
+  term.setTextColor(colors.cyan)
+  println("ShadowOS Vollinstallation startet.")
+  term.setTextColor(colors.white)
+  println("Version: " .. VERSION)
+  if installer_on_monitor then
+    println("Setup-Ausgabe auf Monitor: " .. table.concat(selected_monitors, ","))
+  end
+
+  ensure_dir("data/logs")
+  local backup_dir = backup_existing()
+  if backup_dir then
+    println("Backup erstellt: /" .. backup_dir)
+  end
+
+  clean_runtime_paths()
+  for _, dir in ipairs(DIRS) do
+    ensure_dir(dir)
+  end
+
+  for index, file in ipairs(FILES) do
+    write_file(file.path, file.content)
+    if index % 10 == 0 then
+      println("Dateien geschrieben: " .. tostring(index) .. "/" .. tostring(#FILES))
+    end
+  end
+
+  if selected_monitors and #selected_monitors > 0 then
+    write_file("data/monitor_layout.cfg", monitor_layout_content(selected_monitors))
+  end
+
+  local startup_content = final_startup()
+  write_file("startup", startup_content)
+  write_file("startup.lua", startup_content)
+  append_log("ShadowOS installiert. Dateien: " .. tostring(#FILES))
+
+  local missing = {}
+  for _, path in ipairs(REQUIRED) do
+    if not fs.exists(path) then
+      table.insert(missing, path)
+    end
+  end
+  if #missing > 0 then
+    term.setTextColor(colors.red)
+    println("Installation unvollstaendig.")
+    for _, path in ipairs(missing) do
+      println("Fehlt: " .. path)
+    end
+    term.setTextColor(colors.white)
+    return false
+  end
+
+  term.setTextColor(colors.lime)
+  println("Installation erfolgreich.")
+  term.setTextColor(colors.white)
+  println("ShadowOS ist jetzt lokal installiert.")
+  return true
+end
+
+local ok, err = xpcall(install, debug.traceback)
+if not ok then
+  term.setTextColor(colors.red)
+  println("FEHLER:")
+  print(err)
+  term.setTextColor(colors.white)
+  pcall(append_log, "Installationsfehler: " .. tostring(err))
+  return
+end
+
+if running_from_root_startup() then
+  wait_for_reboot_button()
+else
+  println("Zum Starten bitte reboot ausfuehren.")
+  if os.shutdown then
+    os.shutdown()
+  end
+end
+"""
+
+
+def long_bracket(text: str) -> str:
+    for level in range(0, 20):
+        eq = "=" * level
+        close = f"]{eq}]"
+        if close not in text:
+            return f"[{eq}[\n{text}]{eq}]"
+    raise ValueError("No Lua long-bracket delimiter available")
+
+
+def read_file(path: str) -> str:
+    if path in CLEAN_OVERRIDES:
+        return CLEAN_OVERRIDES[path]
+    content = (ROOT / path).read_text(encoding="utf-8")
+    return content.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def lua_string(value: str) -> str:
+    return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def build() -> None:
+    missing = [path for path in RUNTIME_FILES if path not in CLEAN_OVERRIDES and not (ROOT / path).is_file()]
+    if missing:
+        raise SystemExit("Missing runtime files: " + ", ".join(missing))
+
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+
+    lines: list[str] = [INSTALLER_HEADER]
+    lines.append("local DIRS = {")
+    for directory in RUNTIME_DIRS:
+        lines.append(f"  {lua_string(directory)},")
+    lines.append("}\n")
+
+    lines.append("local REQUIRED = {")
+    for path in [
+        "boot.lua",
+        "startup",
+        "startup.lua",
+        "system/kernel.lua",
+        "lib/shadow_api.lua",
+        "apps/terminal.lua",
+        "apps/files.app",
+        "data/themes/shadow_dark.cfg",
+        "data/wallpapers/shadowos.nfp",
+    ]:
+        lines.append(f"  {lua_string(path)},")
+    lines.append("}\n")
+
+    lines.append("local FILES = {")
+    for path in RUNTIME_FILES:
+        content = read_file(path)
+        lines.append("  {")
+        lines.append(f"    path = {lua_string(path)},")
+        lines.append(f"    content = {long_bracket(content)},")
+        lines.append("  },")
+    lines.append("}\n")
+    lines.append(INSTALLER_FOOTER)
+
+    OUTPUT.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+
+    print(f"Wrote {OUTPUT}")
+    print(f"Runtime files: {len(RUNTIME_FILES)}")
+    print(f"Installer bytes: {OUTPUT.stat().st_size}")
+
+
+if __name__ == "__main__":
+    build()

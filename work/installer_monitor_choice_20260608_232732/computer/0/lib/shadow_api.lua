@@ -1,0 +1,382 @@
+local shadow_api = {}
+
+function shadow_api.create(kernel)
+  local api = {}
+
+  function api.log(message)
+    kernel.logger:info(message)
+  end
+
+  function api.notify(message)
+    kernel.notifications:add(message)
+    kernel.redraw:mark("notification")
+    kernel.bus:broadcast("notification:new", {
+      message = message,
+    })
+  end
+
+  function api.openWindow(app_id)
+    return kernel:launch_app(app_id)
+  end
+
+  function api.closeWindow(window_id)
+    return kernel.window_manager:close(window_id)
+  end
+
+  function api.getTheme()
+    return kernel.theme:current()
+  end
+
+  function api.getThemeId()
+    return kernel.settings:get("theme")
+  end
+
+  function api.listThemes()
+    return kernel.theme:list()
+  end
+
+  function api.setTheme(theme_id)
+    kernel.backups:snapshot("theme_change")
+    local ok, err = kernel.theme:set(theme_id)
+    if ok then
+      kernel.redraw:mark("theme")
+    end
+    return ok, err
+  end
+
+  function api.nextTheme()
+    return api.setTheme(kernel.theme:next_id())
+  end
+
+  function api.getWallpaper()
+    return kernel.settings:get("wallpaper")
+  end
+
+  function api.listWallpapers()
+    return kernel.wallpaper:list()
+  end
+
+  function api.setWallpaper(path)
+    kernel.backups:snapshot("wallpaper_change")
+    local ok, err = kernel.wallpaper:set(path)
+    if ok then
+      kernel.redraw:mark("wallpaper")
+    end
+    return ok, err
+  end
+
+  function api.listDesktopIcons()
+    return kernel.desktop_icons:list()
+  end
+
+  function api.moveDesktopIcon(id, x, y)
+    local ok = kernel.desktop_icons:move(id, x, y)
+    if ok then
+      kernel.redraw:mark("desktop_icon")
+    end
+    return ok
+  end
+
+  function api.listNotifications()
+    return kernel.notifications:list_history()
+  end
+
+  function api.getRedrawStats()
+    return kernel.redraw:stats()
+  end
+
+  function api.getPerformanceStats()
+    return kernel.performance:stats()
+  end
+
+  function api.listMonitors()
+    return kernel.monitors:list()
+  end
+
+  function api.listPeripherals(kind)
+    return kernel.peripherals:list(kind)
+  end
+
+  function api.listPrinters()
+    return kernel.peripherals:list("printer")
+  end
+
+  function api.refreshPeripherals()
+    kernel.peripherals:refresh()
+    kernel.monitors:refresh()
+    return kernel.peripherals:list()
+  end
+
+  function api.getPeripheralSummary()
+    return kernel.peripherals:summary()
+  end
+
+  function api.refreshMonitors()
+    return kernel.monitors:refresh()
+  end
+
+  function api.assignMonitor(display_id, role)
+    return kernel.monitors:assign(display_id, role)
+  end
+
+  function api.nextMonitorRole(display_id)
+    return kernel.monitors:next_role(display_id)
+  end
+
+  function api.getMonitorLayout()
+    return kernel.monitors:layout()
+  end
+
+  function api.getSettings()
+    return kernel.settings:all()
+  end
+
+  function api.getSetting(key)
+    return kernel.settings:get(key)
+  end
+
+  function api.setSetting(key, value)
+    kernel.settings:set(key, value)
+    kernel.redraw:mark("settings")
+  end
+
+  function api.sendNetwork(target, payload)
+    return kernel.network:send(target, "direct_message", payload)
+  end
+
+  function api.getNetworkStatus()
+    return kernel.network:status()
+  end
+
+  function api.startNetwork(side)
+    local ok, err = kernel.network:start(side)
+    kernel.redraw:mark("network_start")
+    return ok, err
+  end
+
+  function api.stopNetwork()
+    kernel.network:stop()
+    kernel.redraw:mark("network_stop")
+  end
+
+  function api.discoverNetwork()
+    return kernel.network:discover()
+  end
+
+  function api.pingContact(contact_id)
+    return kernel.network:ping(tonumber(contact_id))
+  end
+
+  function api.listContacts()
+    return kernel.contacts:list()
+  end
+
+  function api.getContact(contact_id)
+    return kernel.contacts:get(contact_id)
+  end
+
+  function api.sendDirectMessage(contact_id, text)
+    local ok, err = kernel.network:send_direct(tonumber(contact_id), text)
+    kernel.redraw:mark("chat_send")
+    return ok, err
+  end
+
+  function api.sendGroupMessage(room, text)
+    local ok, err = kernel.network:send_group(room, text)
+    kernel.redraw:mark("chat_send")
+    return ok, err
+  end
+
+  function api.getDirectChatHistory(contact_id)
+    return kernel.chat_history:list_direct(contact_id)
+  end
+
+  function api.getGroupChatHistory(room)
+    return kernel.chat_history:list_group(room)
+  end
+
+  function api.getAllChatHistory()
+    return kernel.chat_history:all()
+  end
+
+  function api.listInstalledApps()
+    return kernel.app_manager:list(true)
+  end
+
+  function api.getAppMetadata(app_id)
+    return kernel.app_manager:get(app_id)
+  end
+
+  function api.enableApp(app_id)
+    local ok, err = kernel.app_manager:enable(app_id)
+    kernel.redraw:mark("app_state")
+    return ok, err
+  end
+
+  function api.disableApp(app_id)
+    local ok, err = kernel.app_manager:disable(app_id)
+    kernel.redraw:mark("app_state")
+    return ok, err
+  end
+
+  function api.hasPermission(app_id, permission)
+    return kernel.app_manager:has_permission(app_id, permission)
+  end
+
+  function api.listKnownPermissions()
+    return kernel.permissions:list_known()
+  end
+
+  function api.listStorePackages()
+    return kernel.package_manager:list_store()
+  end
+
+  function api.listInstalledPackages()
+    return kernel.package_manager:list_installed()
+  end
+
+  function api.installPackage(package_id)
+    kernel.backups:snapshot("package_install_" .. tostring(package_id))
+    local ok, err = kernel.package_manager:install(package_id)
+    kernel.redraw:mark("package_install")
+    if ok then
+      api.notify("Package installiert: " .. tostring(package_id))
+    end
+    return ok, err
+  end
+
+  function api.removePackage(package_id)
+    kernel.backups:snapshot("package_remove_" .. tostring(package_id))
+    local ok, err = kernel.package_manager:remove(package_id)
+    kernel.redraw:mark("package_remove")
+    if ok then
+      api.notify("Package entfernt: " .. tostring(package_id))
+    end
+    return ok, err
+  end
+
+  function api.listPlugins()
+    return kernel.plugins:list()
+  end
+
+  function api.enablePlugin(plugin_id)
+    kernel.backups:snapshot("plugin_enable_" .. tostring(plugin_id))
+    local ok, err = kernel.plugins:enable(plugin_id)
+    kernel.redraw:mark("plugin_enable")
+    return ok, err
+  end
+
+  function api.disablePlugin(plugin_id)
+    kernel.backups:snapshot("plugin_disable_" .. tostring(plugin_id))
+    local ok, err = kernel.plugins:disable(plugin_id)
+    kernel.redraw:mark("plugin_disable")
+    return ok, err
+  end
+
+  function api.listPluginCommands()
+    return kernel.plugins:list_commands()
+  end
+
+  function api.listPluginWidgets()
+    return kernel.plugins:list_widgets()
+  end
+
+  function api.createBackup(reason)
+    return kernel.backups:create("backup", reason or "manuell")
+  end
+
+  function api.createSnapshot(reason)
+    return kernel.backups:snapshot(reason or "manuell")
+  end
+
+  function api.listBackups()
+    return kernel.backups:list()
+  end
+
+  function api.restoreBackup(path)
+    return kernel.backups:restore(path)
+  end
+
+  function api.deleteBackup(path)
+    return kernel.backups:delete(path)
+  end
+
+  function api.listCrashReports()
+    return kernel.crashes:list()
+  end
+
+  function api.createCrashReport(context)
+    return kernel.crashes:create(context)
+  end
+
+  function api.deleteCrashReport(path)
+    return kernel.crashes:delete(path)
+  end
+
+  function api.enterSafeMode(reason)
+    return kernel.recovery:enter_safe_mode(reason)
+  end
+
+  function api.exitSafeMode()
+    return kernel.recovery:exit_safe_mode()
+  end
+
+  function api.isSafeMode()
+    return kernel.safe_mode == true or kernel.recovery:is_safe_mode()
+  end
+
+  function api.listRecoveryOptions()
+    return kernel.recovery:options()
+  end
+
+  function api.resetSettingsForRecovery()
+    return kernel.recovery:reset_settings()
+  end
+
+  function api.getDeveloperStatus()
+    return kernel.developer:status()
+  end
+
+  function api.listRecentEvents()
+    return kernel.developer:list_events()
+  end
+
+  function api.openFile(path)
+    kernel.bus:broadcast("file:open", {
+      path = path,
+    })
+    api.notify("Datei angefordert: " .. tostring(path))
+  end
+
+  function api.launchApp(app_id)
+    return kernel:launch_app(app_id)
+  end
+
+  function api.listApps()
+    return kernel:list_apps()
+  end
+
+  function api.listProcesses()
+    return kernel.process_manager:list()
+  end
+
+  function api.getRoot()
+    return kernel.root
+  end
+
+  function api.path(path)
+    return kernel:path(path)
+  end
+
+  function api.shutdown()
+    kernel:request_shutdown()
+  end
+
+  function api.reboot()
+    kernel:request_reboot()
+  end
+
+  return api
+end
+
+return shadow_api

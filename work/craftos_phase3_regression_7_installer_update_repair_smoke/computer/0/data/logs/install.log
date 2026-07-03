@@ -1,0 +1,10 @@
+[6:00] Snapshot erstellt: data/snapshots/update_1781191486004.cfg
+[6:00] Bestehende Installation gesichert: data/backups/install_1781191486009
+[6:00] Update-Bericht: alt=0.1.0 neu=0.1.1 geaendert=4 neu=83 entfernt=0
+[6:00] Einstellungen migriert: 0.1.0 -> 0.1.1
+[6:00] ShadowOS aktualisiert. Dateien: 100
+[6:00] Snapshot erstellt: data/snapshots/repair_1781191486384.cfg
+[6:01] Bestehende Installation gesichert: data/backups/install_1781191486389
+[6:01] Update-Bericht: alt=0.1.1 neu=0.1.1 geaendert=1 neu=1 entfernt=0
+[6:01] Einstellungen migriert: 0.1.1 -> 0.1.1
+[6:01] ShadowOS repariert. Dateien: 100

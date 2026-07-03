@@ -1,0 +1,279 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Tmp-Ordner                                     OK: Tmp-Ordner                                     OK: Tmp-Ordner vorhanden                           
+OK:                                                OK:                                                OK: Tmp-Altdatei                                   OK: Tmp-Altdatei                                   OK: Tmp-Altdatei beim                              OK: Tmp-Altdatei beim                              OK: Tmp-Altdatei beim Boot                         OK: Tmp-Altdatei beim Boot                         OK: Tmp-Altdatei beim Boot geloescht               
+OK:                                                OK:                                                OK: Speicherstatus                                 OK: Speicherstatus                                 OK: Speicherstatus vorhanden                       
+OK:                                                OK:                                                OK: Logger-Status                                  OK: Logger-Status                                  OK: Logger-Status vorhanden                        
+OK:                                                OK:                                                OK: Logrotation                                    OK: Logrotation                                    OK: Logrotation erzeugt                            OK: Logrotation erzeugt                            OK: Logrotation erzeugt aktuelle                   OK: Logrotation erzeugt aktuelle                   OK: Logrotation erzeugt aktuelle oder              OK: Logrotation erzeugt aktuelle oder              OK: Logrotation erzeugt aktuelle oder rotierte     OK: Logrotation erzeugt aktuelle oder rotierte     OK: Logrotation erzeugt aktuelle oder rotierte Logs
+ 
+OK:                                                OK:                                                OK: Logrotation                                    OK: Logrotation                                    OK: Logrotation begrenzt                           OK: Logrotation begrenzt                           OK: Logrotation begrenzt Dateien                   
+OK:                                                OK:                                                OK: Logger                                         OK: Logger                                         OK: Logger bleibt                                  OK: Logger bleibt                                  OK: Logger bleibt nach                             OK: Logger bleibt nach                             OK: Logger bleibt nach Rotation                    OK: Logger bleibt nach Rotation                    OK: Logger bleibt nach Rotation aktiv              
+OK:                                                OK:                                                OK: Logger                                         OK: Logger                                         OK: Logger crasht                                  OK: Logger crasht                                  OK: Logger crasht bei                              OK: Logger crasht bei                              OK: Logger crasht bei Out                          OK: Logger crasht bei Out                          OK: Logger crasht bei Out of                       OK: Logger crasht bei Out of                       OK: Logger crasht bei Out of space                 OK: Logger crasht bei Out of space                 OK: Logger crasht bei Out of space nicht           
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+                                                   OK:                                                OK:                                                OK: Logger                                         OK: Logger                                         OK: Logger deaktiviert                             OK: Logger deaktiviert                             OK: Logger deaktiviert sich                        OK: Logger deaktiviert sich                        OK: Logger deaktiviert sich bei                    OK: Logger deaktiviert sich bei                    OK: Logger deaktiviert sich bei Out                OK: Logger deaktiviert sich bei Out                OK: Logger deaktiviert sich bei Out of             OK: Logger deaktiviert sich bei Out of             OK: Logger deaktiviert sich bei Out of space       
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot 1                                     OK: Snapshot 1                                     OK: Snapshot 1 sicher                              OK: Snapshot 1 sicher                              OK: Snapshot 1 sicher erstellt                     
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot 2                                     OK: Snapshot 2                                     OK: Snapshot 2 sicher                              OK: Snapshot 2 sicher                              OK: Snapshot 2 sicher erstellt                     
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot 3                                     OK: Snapshot 3                                     OK: Snapshot 3 sicher                              OK: Snapshot 3 sicher                              OK: Snapshot 3 sicher erstellt                     
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot 4                                     OK: Snapshot 4                                     OK: Snapshot 4 sicher                              OK: Snapshot 4 sicher                              OK: Snapshot 4 sicher erstellt                     
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot 5                                     OK: Snapshot 5                                     OK: Snapshot 5 sicher                              OK: Snapshot 5 sicher                              OK: Snapshot 5 sicher erstellt                     
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+OK: Snapshot 5 sicher erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot-Limit                                 OK: Snapshot-Limit                                 OK: Snapshot-Limit greift                          
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+OK: Snapshot 5 sicher erstellt                     
+OK: Snapshot-Limit greift                          
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot wird                                  OK: Snapshot wird                                  OK: Snapshot wird bei                              OK: Snapshot wird bei                              OK: Snapshot wird bei vollem                       OK: Snapshot wird bei vollem                       OK: Snapshot wird bei vollem Speicher              OK: Snapshot wird bei vollem Speicher              OK: Snapshot wird bei vollem Speicher ausgelassen  
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+OK: Snapshot 5 sicher erstellt                     
+OK: Snapshot-Limit greift                          
+OK: Snapshot wird bei vollem Speicher ausgelassen  
+                                                   OK:                                                OK:                                                OK: Themewechsel                                   OK: Themewechsel                                   OK: Themewechsel ignoriert                         OK: Themewechsel ignoriert                         OK: Themewechsel ignoriert defekte                 OK: Themewechsel ignoriert defekte                 OK: Themewechsel ignoriert defekte Snapshots       
+                                                   
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+OK: Snapshot 5 sicher erstellt                     
+OK: Snapshot-Limit greift                          
+OK: Snapshot wird bei vollem Speicher ausgelassen  
+OK: Themewechsel ignoriert defekte Snapshots       
+                                                   STORAGE_RESILIENCE_SMOKE_OK                        
+OK: Tmp-Ordner vorhanden                           
+OK: Tmp-Altdatei beim Boot geloescht               
+OK: Speicherstatus vorhanden                       
+OK: Logger-Status vorhanden                        
+OK: Logrotation erzeugt aktuelle oder rotierte Logs
+OK: Logrotation begrenzt Dateien                   
+OK: Logger bleibt nach Rotation aktiv              
+OK: Logger crasht bei Out of space nicht           
+OK: Logger deaktiviert sich bei Out of space       
+OK: Snapshot 1 sicher erstellt                     
+OK: Snapshot 2 sicher erstellt                     
+OK: Snapshot 3 sicher erstellt                     
+OK: Snapshot 4 sicher erstellt                     
+OK: Snapshot 5 sicher erstellt                     
+OK: Snapshot-Limit greift                          
+OK: Snapshot wird bei vollem Speicher ausgelassen  
+OK: Themewechsel ignoriert defekte Snapshots       
+STORAGE_RESILIENCE_SMOKE_OK                        
+                                                   

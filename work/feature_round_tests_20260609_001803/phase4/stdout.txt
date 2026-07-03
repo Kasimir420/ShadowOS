@@ -1,0 +1,518 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Permission                                     OK: Permission                                     OK: Permission Manager                             OK: Permission Manager                             OK: Permission Manager vorhanden                   
+OK:                                                OK:                                                OK: App                                            OK: App                                            OK: App Manager                                    OK: App Manager                                    OK: App Manager vorhanden                          
+OK:                                                OK:                                                OK: App                                            OK: App                                            OK: App Store                                      OK: App Store                                      OK: App Store vorhanden                            
+OK:                                                OK:                                                OK: Package                                        OK: Package                                        OK: Package Manager                                OK: Package Manager                                OK: Package Manager vorhanden                      
+OK:                                                OK:                                                OK: Plugin                                         OK: Plugin                                         OK: Plugin Manager                                 OK: Plugin Manager                                 OK: Plugin Manager vorhanden                       
+OK:                                                OK:                                                OK: Rechte-Liste                                   OK: Rechte-Liste                                   OK: Rechte-Liste vorhanden                         
+OK:                                                OK:                                                OK: Terminal-Recht                                 OK: Terminal-Recht                                 OK: Terminal-Recht shell                           
+OK:                                                OK:                                                OK: Terminal-Metadaten                             OK: Terminal-Metadaten                             OK: Terminal-Metadaten geladen                     
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+                                                   OK:                                                OK:                                                OK: Package-App                                    OK: Package-App                                    OK: Package-App geladen                            
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+                                                   OK:                                                OK:                                                OK: Startmenue                                     OK: Startmenue                                     OK: Startmenue nutzt                               OK: Startmenue nutzt                               OK: Startmenue nutzt aktive                        OK: Startmenue nutzt aktive                        OK: Startmenue nutzt aktive Apps                   
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+                                                   OK:                                                OK:                                                OK: Package-App                                    OK: Package-App                                    OK: Package-App startet                            
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+                                                   OK:                                                OK:                                                OK: Lokaler                                        OK: Lokaler                                        OK: Lokaler Store                                  OK: Lokaler Store                                  OK: Lokaler Store enthaelt                         OK: Lokaler Store enthaelt                         OK: Lokaler Store enthaelt Notes-Demo              
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+                                                   OK:                                                OK:                                                OK: Notes-Demo                                     OK: Notes-Demo                                     OK: Notes-Demo installierbar                       
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+                                                   OK:                                                OK:                                                OK: Notes-Demo-Metadaten                           OK: Notes-Demo-Metadaten                           OK: Notes-Demo-Metadaten vorhanden                 
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+                                                   OK:                                                OK:                                                OK: Notes-Demo                                     OK: Notes-Demo                                     OK: Notes-Demo aktiv                               
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+                                                   OK:                                                OK:                                                OK: Installierte                                   OK: Installierte                                   OK: Installierte Notes-Demo                        OK: Installierte Notes-Demo                        OK: Installierte Notes-Demo startet                
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+                                                   OK:                                                OK:                                                OK: Notes-Demo                                     OK: Notes-Demo                                     OK: Notes-Demo entfernbar                          
+                                                   
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+                                                   OK:                                                OK:                                                OK: Notes-Demo                                     OK: Notes-Demo                                     OK: Notes-Demo entfernt                            
+OK: Permission Manager vorhanden                   
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+                                                   OK:                                                OK:                                                OK: Beispielplugin                                 OK: Beispielplugin                                 OK: Beispielplugin gefunden                        
+OK: App Manager vorhanden                          
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+OK: Beispielplugin gefunden                        
+                                                   OK:                                                OK:                                                OK: Plugin                                         OK: Plugin                                         OK: Plugin aktivierbar                             
+OK: App Store vorhanden                            
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+OK: Beispielplugin gefunden                        
+OK: Plugin aktivierbar                             
+                                                   OK:                                                OK:                                                OK: Plugin-Kommandos                               OK: Plugin-Kommandos                               OK: Plugin-Kommandos registriert                   
+OK: Package Manager vorhanden                      
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+OK: Beispielplugin gefunden                        
+OK: Plugin aktivierbar                             
+OK: Plugin-Kommandos registriert                   
+                                                   OK:                                                OK:                                                OK: Plugin-Widgets                                 OK: Plugin-Widgets                                 OK: Plugin-Widgets registriert                     
+OK: Plugin Manager vorhanden                       
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+OK: Beispielplugin gefunden                        
+OK: Plugin aktivierbar                             
+OK: Plugin-Kommandos registriert                   
+OK: Plugin-Widgets registriert                     
+                                                   OK:                                                OK:                                                OK: Plugin                                         OK: Plugin                                         OK: Plugin deaktivierbar                           
+OK: Rechte-Liste vorhanden                         
+OK: Terminal-Recht shell                           
+OK: Terminal-Metadaten geladen                     
+OK: Package-App geladen                            
+OK: Startmenue nutzt aktive Apps                   
+OK: Package-App startet                            
+OK: Lokaler Store enthaelt Notes-Demo              
+OK: Notes-Demo installierbar                       
+OK: Notes-Demo-Metadaten vorhanden                 
+OK: Notes-Demo aktiv                               
+OK: Installierte Notes-Demo startet                
+OK: Notes-Demo entfernbar                          
+OK: Notes-Demo entfernt                            
+OK: Beispielplugin gefunden                        
+OK: Plugin aktivierbar                             
+OK: Plugin-Kommandos registriert                   
+OK: Plugin-Widgets registriert                     
+OK: Plugin deaktivierbar                           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                       
+ [>]         [@]         [N]                       
+ Terminal    Chat        Notizen                   
+ [#]         [+]         [=]                       
+ Dateien     Pakete      Rechner                   
+ [*]         [D]         [G]                       
+ Setup       Dev         Spiele                    
+ +----------------------------------------------+  
+ |hase 6 Polish                                                                                   |hase 6 Polish                                 |  
+ |                                                                                                |                                              |  
+ |>]         [@]         [N]                                                                      |>]         [@]         [N]                    |  
+ |erminal    Chat        Notizen                                                                  |erminal    Chat        Notizen                |  
+ |                                                                                                |                                              |  
+ |#]         [+]         [=]                                                                      |#]         [+]         [=]                    |  
+ |ateien     Pakete      Rechner                                                                  |ateien     Pakete      Rechner                |  
+ |                                                                                                |                                              |  
+ |*]         [D]         [G]                                                                      |*]         [D]         [G]                    |  
+ |etup       Dev         Spiele                                                                   |etup       Dev         Spiele                 |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ +----------------------------------------------+  
+ + Pakete                                 ------+    + Pakete                                 -^----+    + Pakete                                 -^-_--+    + Pakete                                 -^-_-x+  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |Pakete  [S] Store  [A] Apps  [P] Plugins      |  
+ |> notes_demo - Notizen Demo [verfuegbar]      |  
+ |Enter Aktion, hoch/runter Auswahl             |  
+ |Paketmanager bereit.                          |  
+ |>+----------------------------------------------+
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ |E|ter Aktion, hoch/runter Auswahl             |                                                 |E|ter Aktion, hoch/runter Auswahl             | |
+    
+ |P|ketmanager bereit.                          |                                                 |P|ketmanager bereit.                          | |
+    
+ +-|--------------------------------------------+                                                 +-|--------------------------------------------+ |
+    
+   |                                                                                                |                                              |
+    
+   +----------------------------------------------+
+     
+ |>+ Notizen Demo                           ------+  |>+ Notizen Demo                           -^----+  |>+ Notizen Demo                           -^-_--+  |>+ Notizen Demo                           -^-_-x+
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ |E|                                              |
+ |P|                                              |
+ +-|                                              |
+   |                                              |
+ | |Notizen                                       |
+ | |(keine Notizen)                               |
+ +-|N Neu  Enter Oeffnen  D Loeschen              |
+   |N neue Notiz, Enter bearbeiten, D loeschen.   |
+                                                   
+ 
+[Start]                                             [Start]  Pakete                                     [Start]  Pakete   Notizen Demo                          [Start]  Pakete   Notizen Demo      --- Tag 1 6:00 
+                    
+ + Pakete           Package entfernt: notes_demo   
+ |Pakete  [S] Store Package installiert: notes_de~ 
+OK:+ Notizen Demo                           -^-_-x+OK:  Notizen Demo                           -^-_-x+OK: Phase-4-UIemo                           -^-_-x+OK: Phase-4-UI mo                           -^-_-x+OK: Phase-4-UI renderbar                    -^-_-x+
+PHASE4_SMOKE_OK                                   |

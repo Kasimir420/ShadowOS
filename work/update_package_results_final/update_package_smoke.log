@@ -1,0 +1,1057 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Update-Paket                                   OK: Update-Paket                                   OK: Update-Paket vorhanden                         
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Eigenstaendiges                  [ShadowOS Update] Eigenstaendiges                  [ShadowOS Update] Eigenstaendiges Update-Paket     [ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Alte                             [ShadowOS Update] Alte                             [ShadowOS Update] Alte Version:                    [ShadowOS Update] Alte Version:                    [ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Neue                             [ShadowOS Update] Neue                             [ShadowOS Update] Neue Version:                    [ShadowOS Update] Neue Version:                    [ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Geaenderte                       [ShadowOS Update] Geaenderte                       [ShadowOS Update] Geaenderte Dateien:              [ShadowOS Update] Geaenderte Dateien:              [ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/terminal.lua              
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   boot.lua                       
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   startup.lua                    
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   system/kernel.lua              
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Neue                             [ShadowOS Update] Neue                             [ShadowOS Update] Neue Dateien:                    [ShadowOS Update] Neue Dateien:                    [ShadowOS Update] Neue Dateien: 81                 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   README.md                      
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/app_manager.lua           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/appmanager.app            
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/browser.app               
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/browser.lua               
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/calculator.app            
+                                                   
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/calculator.lua            
+OK: Update-Paket vorhanden                         
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update] Eigenstaendiges Update-Paket     
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/chat.lua                  
+startet.                                           
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update] Alte Version: 0.1.0              
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update]   ...                            
+[ShadowOS Update] Neue Version: 0.1.1              
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Entfernte                        [ShadowOS Update] Entfernte                        [ShadowOS Update] Entfernte Dateien:               [ShadowOS Update] Entfernte Dateien:               [ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Geaenderte Dateien: 4            
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update]   apps/terminal.lua              
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update]   boot.lua                       
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update]   startup.lua                    
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update]   system/kernel.lua              
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Neue Dateien: 81                 
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update]   README.md                      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien                          [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert:            [ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update]   apps/app_manager.lua           
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Update                           [ShadowOS Update] Update                           [ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update]   apps/appmanager.app            
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Report:                          [ShadowOS Update] Report:                          
+[ShadowOS Update]   apps/browser.app               
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+                                                   /data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update]   apps/browser.lua               
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Update]                                  [ShadowOS Update]                                  [ShadowOS Update] Backup:                          [ShadowOS Update] Backup:                          
+[ShadowOS Update]   apps/calculator.app            
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+                                                   /data/backups/update_1781158323544                 
+[ShadowOS Update]   apps/calculator.lua            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+                                                   OK:                                                OK:                                                OK: Update-Paket                                   OK: Update-Paket                                   OK: Update-Paket beendet                           OK: Update-Paket beendet                           OK: Update-Paket beendet ueber                     OK: Update-Paket beendet ueber                     OK: Update-Paket beendet ueber Shutdown            
+[ShadowOS Update]   apps/chat.app                  
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+                                                   OK:                                                OK:                                                OK: Kernel                                         OK: Kernel                                         OK: Kernel aktualisiert                            
+[ShadowOS Update]   apps/chat.lua                  
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal aktualisiert                          
+[ShadowOS Update]   apps/dev_tools.lua             
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+                                                   OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup erstellt                                
+[ShadowOS Update]   ...                            
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot erstellt                              
+[ShadowOS Update] Entfernte Dateien: 0             
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+                                                   OK:                                                OK:                                                OK: Update-Report                                  OK: Update-Report                                  OK: Update-Report geschrieben                      
+[ShadowOS Update] Dateien aktualisiert: 12/85      
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+                                                   OK:                                                OK:                                                OK: Update-Manifest                                OK: Update-Manifest                                OK: Update-Manifest geschrieben                    
+[ShadowOS Update] Dateien aktualisiert: 24/85      
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+                                                   OK:                                                OK:                                                OK: Sprache                                        OK: Sprache                                        OK: Sprache erhalten                               
+[ShadowOS Update] Dateien aktualisiert: 36/85      
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+                                                   OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme erhalten                                 
+[ShadowOS Update] Dateien aktualisiert: 48/85      
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper erhalten                             
+[ShadowOS Update] Dateien aktualisiert: 60/85      
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+                                                   OK:                                                OK:                                                OK: Hostname                                       OK: Hostname                                       OK: Hostname erhalten                              
+[ShadowOS Update] Dateien aktualisiert: 72/85      
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+                                                   OK:                                                OK:                                                OK: Benutzername                                   OK: Benutzername                                   OK: Benutzername erhalten                          
+[ShadowOS Update] Dateien aktualisiert: 84/85      
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+                                                   OK:                                                OK:                                                OK: Passwort                                       OK: Passwort                                       OK: Passwort erhalten                              
+[ShadowOS Update] Update erfolgreich.              
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+                                                   OK:                                                OK:                                                OK: Version                                        OK: Version                                        OK: Version aktualisiert                           
+[ShadowOS Update] Report:                          
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+                                                   OK:                                                OK:                                                OK: Entfernte                                      OK: Entfernte                                      OK: Entfernte Settings                             OK: Entfernte Settings                             OK: Entfernte Settings bereinigt                   
+/data/logs/update_report_1781158323968.cfg         
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+                                                   OK:                                                OK:                                                OK: Desktop-Konfiguration                          OK: Desktop-Konfiguration                          OK: Desktop-Konfiguration erhalten                 
+[ShadowOS Update] Backup:                          
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+                                                   OK:                                                OK:                                                OK: Kontakte                                       OK: Kontakte                                       OK: Kontakte erhalten                              
+/data/backups/update_1781158323544                 
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+                                                   OK:                                                OK:                                                OK: Chatdaten                                      OK: Chatdaten                                      OK: Chatdaten erhalten                             
+OK: Update-Paket beendet ueber Shutdown            
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+                                                   OK:                                                OK:                                                OK: Notizen                                        OK: Notizen                                        OK: Notizen erhalten                               
+OK: Kernel aktualisiert                            
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+                                                   OK:                                                OK:                                                OK: Logs                                           OK: Logs                                           OK: Logs erhalten                                  
+OK: Terminal aktualisiert                          
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+                                                   OK:                                                OK:                                                OK: ShadowNet                                      OK: ShadowNet                                      OK: ShadowNet erhalten                             
+OK: Backup erstellt                                
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet erhalten                             
+                                                   OK:                                                OK:                                                OK: Statistik                                      OK: Statistik                                      OK: Statistik erhalten                             
+OK: Snapshot erstellt                              
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet erhalten                             
+OK: Statistik erhalten                             
+                                                   OK:                                                OK:                                                OK: Changelog                                      OK: Changelog                                      OK: Changelog erhalten                             
+OK: Update-Report geschrieben                      
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet erhalten                             
+OK: Statistik erhalten                             
+OK: Changelog erhalten                             
+                                                   UPDATE_PACKAGE_SMOKE_OK                            
+OK: Update-Manifest geschrieben                    
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version aktualisiert                           
+OK: Entfernte Settings bereinigt                   
+OK: Desktop-Konfiguration erhalten                 
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet erhalten                             
+OK: Statistik erhalten                             
+OK: Changelog erhalten                             
+UPDATE_PACKAGE_SMOKE_OK                            
+                                                   

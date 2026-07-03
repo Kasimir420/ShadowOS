@@ -1,0 +1,508 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Contact                                        OK: Contact                                        OK: Contact Manager                                OK: Contact Manager                                OK: Contact Manager vorhanden                      
+OK:                                                OK:                                                OK: Chat                                           OK: Chat                                           OK: Chat History                                   OK: Chat History                                   OK: Chat History vorhanden                         
+OK:                                                OK:                                                OK: Network                                        OK: Network                                        OK: Network Manager                                OK: Network Manager                                OK: Network Manager vorhanden                      
+OK:                                                OK:                                                OK: Netzwerkstatus                                 OK: Netzwerkstatus                                 OK: Netzwerkstatus lesbar                          
+OK:                                                OK:                                                OK: Modemscan                                      OK: Modemscan                                      OK: Modemscan liefert                              OK: Modemscan liefert                              OK: Modemscan liefert Tabelle                      
+OK:                                                OK:                                                OK: Netzwerkstart                                  OK: Netzwerkstart                                  OK: Netzwerkstart stuerzt                          OK: Netzwerkstart stuerzt                          OK: Netzwerkstart stuerzt nicht                    OK: Netzwerkstart stuerzt nicht                    OK: Netzwerkstart stuerzt nicht ab                 
+OK:                                                OK:                                                OK: Netzwerkstart                                  OK: Netzwerkstart                                  OK: Netzwerkstart meldet                           OK: Netzwerkstart meldet                           OK: Netzwerkstart meldet Grund                     
+OK:                                                OK:                                                OK: Valides                                        OK: Valides                                        OK: Valides Paket                                  OK: Valides Paket                                  OK: Valides Paket akzeptiert                       
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+                                                   OK:                                                OK:                                                OK: Direktnachricht                                OK: Direktnachricht                                OK: Direktnachricht verarbeitet                    
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+                                                   OK:                                                OK:                                                OK: Kontakt                                        OK: Kontakt                                        OK: Kontakt angelegt                               
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+                                                   OK:                                                OK:                                                OK: Kontaktname                                    OK: Kontaktname                                    OK: Kontaktname gespeichert                        
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+                                                   OK:                                                OK:                                                OK: Direktverlauf                                  OK: Direktverlauf                                  OK: Direktverlauf empfangen                        
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+                                                   OK:                                                OK:                                                OK: Unbekannter                                    OK: Unbekannter                                    OK: Unbekannter Pakettyp                           OK: Unbekannter Pakettyp                           OK: Unbekannter Pakettyp abgelehnt                 
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+                                                   OK:                                                OK:                                                OK: Gruppennachricht                               OK: Gruppennachricht                               OK: Gruppennachricht verarbeitet                   
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+                                                   OK:                                                OK:                                                OK: Gruppenverlauf                                 OK: Gruppenverlauf                                 OK: Gruppenverlauf empfangen                       
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+                                                   OK:                                                OK:                                                OK: Direktnachricht                                OK: Direktnachricht                                OK: Direktnachricht lokal                          OK: Direktnachricht lokal                          OK: Direktnachricht lokal speicherbar              
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+                                                   OK:                                                OK:                                                OK: Direktnachricht                                OK: Direktnachricht                                OK: Direktnachricht ohne                           OK: Direktnachricht ohne                           OK: Direktnachricht ohne Modem                     OK: Direktnachricht ohne Modem                     OK: Direktnachricht ohne Modem meldet              OK: Direktnachricht ohne Modem meldet              OK: Direktnachricht ohne Modem meldet Status       
+                                                   
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+                                                   OK:                                                OK:                                                OK: Gruppennachricht                               OK: Gruppennachricht                               OK: Gruppennachricht lokal                         OK: Gruppennachricht lokal                         OK: Gruppennachricht lokal speicherbar             
+OK: Contact Manager vorhanden                      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+OK: Gruppennachricht lokal speicherbar             
+                                                   OK:                                                OK:                                                OK: Gruppennachricht                               OK: Gruppennachricht                               OK: Gruppennachricht ohne                          OK: Gruppennachricht ohne                          OK: Gruppennachricht ohne Modem                    OK: Gruppennachricht ohne Modem                    OK: Gruppennachricht ohne Modem meldet             OK: Gruppennachricht ohne Modem meldet             OK: Gruppennachricht ohne Modem meldet Status      
+OK: Chat History vorhanden                         
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+OK: Gruppennachricht lokal speicherbar             
+OK: Gruppennachricht ohne Modem meldet Status      
+                                                   OK:                                                OK:                                                OK: Rednet-Event                                   OK: Rednet-Event                                   OK: Rednet-Event verarbeitet                       
+OK: Network Manager vorhanden                      
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+OK: Gruppennachricht lokal speicherbar             
+OK: Gruppennachricht ohne Modem meldet Status      
+OK: Rednet-Event verarbeitet                       
+                                                   OK:                                                OK:                                                OK: Chat-App                                       OK: Chat-App                                       OK: Chat-App startet                               
+OK: Netzwerkstatus lesbar                          
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+OK: Gruppennachricht lokal speicherbar             
+OK: Gruppennachricht ohne Modem meldet Status      
+OK: Rednet-Event verarbeitet                       
+OK: Chat-App startet                               
+                                                   OK:                                                OK:                                                OK: Settings-App                                   OK: Settings-App                                   OK: Settings-App startet                           
+OK: Modemscan liefert Tabelle                      
+OK: Netzwerkstart stuerzt nicht ab                 
+OK: Netzwerkstart meldet Grund                     
+OK: Valides Paket akzeptiert                       
+OK: Direktnachricht verarbeitet                    
+OK: Kontakt angelegt                               
+OK: Kontaktname gespeichert                        
+OK: Direktverlauf empfangen                        
+OK: Unbekannter Pakettyp abgelehnt                 
+OK: Gruppennachricht verarbeitet                   
+OK: Gruppenverlauf empfangen                       
+OK: Direktnachricht lokal speicherbar              
+OK: Direktnachricht ohne Modem meldet Status       
+OK: Gruppennachricht lokal speicherbar             
+OK: Gruppennachricht ohne Modem meldet Status      
+OK: Rednet-Event verarbeitet                       
+OK: Chat-App startet                               
+OK: Settings-App startet                           
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+ [>]                                               
+ Terminal                                          
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+ [>]         [@]                                   
+ Terminal    Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                   
+ +----------------------------------------------+  
+ |hase 6 Polish                                                                                   |hase 6 Polish                                 |  
+ |                                                                                                |                                              |  
+ |>]         [@]                                                                                  |>]         [@]                                |  
+ |erminal    Chat                                                                                 |erminal    Chat                               |  
+ |                                                                                                |                                              |  
+ |#]         [+]                                                                                  |#]         [+]                                |  
+ |ateien     Pakete                                                                               |ateien     Pakete                             |  
+ |                                                                                                |                                              |  
+ |*]         [D]                                                                                  |*]         [D]                                |  
+ |etup       Dev                                                                                  |etup       Dev                                |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ |                                                                                                |                                              |  
+ +----------------------------------------------+  
+ + Chat                                   ------+    + Chat                                   -^----+    + Chat                                   -^-_--+    + Chat                                   -^-_-x+  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |                                              |  
+ |Raum #global | offline                        |  
+ |Kontakte: 2                                   |  
+ |42 Kasi [online]                              |  
+ |43 Node43 [online]                            |  
+ |------------------------                      |  
+ |Node43: Gruppenmeldung                        |  
+ |Ich: Lokale Gruppe                            |  
+ |Chat bereit. /help fuer Befehle.              |  
+ |#global>                                      |  
+ |K+----------------------------------------------+
+    
+ |4| Kasi [online]                              |                                                 |4| Kasi [online]                              | |
+    
+ |4| Node43 [online]                            |                                                 |4| Node43 [online]                            | |
+    
+ |-|----------------------                      |                                                 |-|----------------------                      | |
+    
+ |N|de43: Gruppenmeldung                        |                                                 |N|de43: Gruppenmeldung                        | |
+    
+ |I|h: Lokale Gruppe                            |                                                 |I|h: Lokale Gruppe                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ | |                                            |                                                 | |                                            | |
+    
+ |C|at bereit. /help fuer Befehle.              |                                                 |C|at bereit. /help fuer Befehle.              | |
+    
+ |#|lobal>                                      |                                                 |#|lobal>                                      | |
+    
+ +-|--------------------------------------------+                                                 +-|--------------------------------------------+ |
+    
+   |                                                                                                |                                              |
+    
+   +----------------------------------------------+
+     
+ |K+ Einstellungen                          ------+  |K+ Einstellungen                          -^----+  |K+ Einstellungen                          -^-_--+  |K+ Einstellungen                          -^-_-x+
+ |4|                                              |
+ |4|                                              |
+ |-|                                              |
+ |N|                                              |
+ |I|                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ | |                                              |
+ |C|                                              |
+ |#|                                              |
+ +-|                                              |
+   |                                              |
+ |4|Benutzer: user                                |
+ |4|Hostname: shadowos                            |
+ |-|Nickname: Shadow                              |
+ |N|Theme: ShadowOS Dark                          |
+ |I|Wallpaper: data/wallpapers/shadowos.nfp       |
+ | |Sprache: de                                   |
+ | |Netzwerk-Autostart: false                     |
+ | |Modem:                                        |
+ | |Entwickler-Modus: false                       |
+ | |Boot-Animation: true                          |
+ |C|Shutdown-Animation: true                      |
+ |#|Auto-Redraw: 1s                               |
+ +-|Safe Mode: false                              |
+   |Klick auf Theme, Wallpaper oder Entwickler-Mod|
+                                                   
+ 
+[Start]                                             [Start]  Chat                                       [Start]  Chat   Einstellungen                            [Start]  Chat   Einstellungen       --- Tag 1 6:00 
+                    
+ + Chat             Neue Nachricht von Node43      
+ |Raum #global | of Neue Nachricht von Kasi        
+OK:+ Einstellungen                          -^-_-x+OK:  Einstellungen                          -^-_-x+OK: Phase-3-UIngen                          -^-_-x+OK: Phase-3-UI gen                          -^-_-x+OK: Phase-3-UI renderbar                    -^-_-x+
+PHASE3_SMOKE_OKser                                |

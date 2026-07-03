@@ -1,0 +1,409 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme Manager                                  OK: Theme Manager                                  OK: Theme Manager vorhanden                        
+OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper Manager                              OK: Wallpaper Manager                              OK: Wallpaper Manager vorhanden                    
+OK:                                                OK:                                                OK: Desktop                                        OK: Desktop                                        OK: Desktop Icons                                  OK: Desktop Icons                                  OK: Desktop Icons vorhanden                        
+OK:                                                OK:                                                OK: Notification                                   OK: Notification                                   OK: Notification Center                            OK: Notification Center                            OK: Notification Center vorhanden                  
+OK:                                                OK:                                                OK: Redraw                                         OK: Redraw                                         OK: Redraw Manager                                 OK: Redraw Manager                                 OK: Redraw Manager vorhanden                       
+OK:                                                OK:                                                OK: Vier                                           OK: Vier                                           OK: Vier Standard-Themes                           
+OK:                                                OK:                                                OK: Themewechsel                                   OK: Themewechsel                                   OK: Themewechsel Matrix                            
+OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme ID                                       OK: Theme ID                                       OK: Theme ID gespeichert                           
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+                                                   OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme Tabelle                                  OK: Theme Tabelle                                  OK: Theme Tabelle lesbar                           
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper vorhanden                            
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper setzen                               
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper gespeichert                          
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper Bild                                 OK: Wallpaper Bild                                 OK: Wallpaper Bild ladbar                          
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+                                                   OK:                                                OK:                                                OK: Desktop-Icons                                  OK: Desktop-Icons                                  OK: Desktop-Icons vorhanden                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+OK: Desktop-Icons vorhanden                        
+                                                   OK:                                                OK:                                                OK: Desktop-Icon                                   OK: Desktop-Icon                                   OK: Desktop-Icon verschieben                       
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+OK: Desktop-Icons vorhanden                        
+OK: Desktop-Icon verschieben                       
+                                                   OK:                                                OK:                                                OK: Desktop-Icon                                   OK: Desktop-Icon                                   OK: Desktop-Icon Treffer                           
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+OK: Desktop-Icons vorhanden                        
+OK: Desktop-Icon verschieben                       
+OK: Desktop-Icon Treffer                           
+                                                   OK:                                                OK:                                                OK: Notification                                   OK: Notification                                   OK: Notification History                           
+                                                   
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+OK: Desktop-Icons vorhanden                        
+OK: Desktop-Icon verschieben                       
+OK: Desktop-Icon Treffer                           
+OK: Notification History                           
+                                                   OK:                                                OK:                                                OK: Notification                                   OK: Notification                                   OK: Notification sichtbar                          
+OK: Theme Manager vorhanden                        
+OK: Wallpaper Manager vorhanden                    
+OK: Desktop Icons vorhanden                        
+OK: Notification Center vorhanden                  
+OK: Redraw Manager vorhanden                       
+OK: Vier Standard-Themes                           
+OK: Themewechsel Matrix                            
+OK: Theme ID gespeichert                           
+OK: Theme Tabelle lesbar                           
+OK: Wallpaper vorhanden                            
+OK: Wallpaper setzen                               
+OK: Wallpaper gespeichert                          
+OK: Wallpaper Bild ladbar                          
+OK: Desktop-Icons vorhanden                        
+OK: Desktop-Icon verschieben                       
+OK: Desktop-Icon Treffer                           
+OK: Notification History                           
+OK: Notification sichtbar                          
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                          
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+  [>]                                              
+  Terminal                                         
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+             [@]                                   
+  [>]        Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                   
+                                                   
+ 
+[Start]                                                                         [Start]                             --- Tag 1 6:00 
+                    
+ ShadowOS           Phase-2-Test                   
+OK:ase 6 Polish                                    OK: se 6 Polish                                    OK: Redrawolish                                    OK: Redraw lish                                    OK: Redraw zaehlt                                  OK: Redraw zaehlt                                  OK: Redraw zaehlt Zeichnungen                      
+OK:                                                OK:                                                OK: Fenster                                        OK: Fenster                                        OK: Fenster startet                                
+OK:          [@]                                   OK:          [@]                                   OK: Fenster  [@]                                   OK: Fenster  [@]                                   OK: Fenster maximieren                             
+OK:>]        Chat                                  OK: ]        Chat                                  OK: Fenster  Chat                                  OK: Fenster  Chat                                  OK: Fenster istat                                  OK: Fenster ist t                                  OK: Fenster ist maximiert                          
+OK:erminal                                         OK: rminal                                         OK: Fenster                                        OK: Fenster                                        OK: Fenster wiederherstellen                       
+OK:]         [+]                                   OK:          [+]                                   OK: Fenster  [+]                                   OK: Fenster  [+]                                   OK: Fenster minimieren                             
+OK:teien     Pakete                                OK: eien     Pakete                                OK: Fenster  Pakete                                OK: Fenster  Pakete                                OK: Fenster wiederherstellen                       
+OK:                                                OK:                                                OK: Fenster                                        OK: Fenster                                        OK: Fenster schliessen                             
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+       
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+ ShadowOS                                          
+ Phase 6 Polish                                    
+ Bereit                                            
+  [>]                                              
+  Terminal                                         
+ [#]                                               
+ Dateien                                           
+ [*]                                               
+ Setup                                                 
+             [@]                                   
+  [>]        Chat                                  
+ [#]         [+]                                   
+ Dateien     Pakete                                
+ [*]         [D]                                   
+ Setup       Dev                                   
+                                                   
+ 
+[Start]                                                                         [Start]                             --- Tag 1 6:00 
+ 
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+ ShadowOS Start                                    
+ 1. Chat                                           
+ 2. Dateien                                        
+ 3. Dev Tools                                      
+ 4. Einstellungen                                  
+ 5. Pakete                                         
+ 6. Terminal                                       
+ R. Neustart                                       
+ S. Herunterfahren                                 
+ ShadowOS           Phase-2-Test                   
+OK:ase 6 Polish                                    OK: se 6 Polish                                    OK: Startmenueh                                    OK: Startmenue                                     OK: Startmenue renderbar                           
+PHASE2_SMOKE_OK                                    

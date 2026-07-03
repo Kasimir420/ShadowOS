@@ -1,0 +1,2121 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Installer                                      OK: Installer                                      OK: Installer vorhanden                            
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS Update               [ShadowOS Installer] ShadowOS Update               [ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Aktuelle                      [ShadowOS Installer] Aktuelle                      [ShadowOS Installer] Aktuelle Version:             [ShadowOS Installer] Aktuelle Version:             [ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Installer-Version:            [ShadowOS Installer] Installer-Version:            [ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Snapshot                      [ShadowOS Installer] Snapshot                      [ShadowOS Installer] Snapshot erstellt:            [ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Backup                        [ShadowOS Installer] Backup                        [ShadowOS Installer] Backup erstellt:              [ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Alte                          [ShadowOS Installer] Alte                          [ShadowOS Installer] Alte Version:                 [ShadowOS Installer] Alte Version:                 [ShadowOS Installer] Alte Version: 0.1.0           
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue Version:                 [ShadowOS Installer] Neue Version:                 [ShadowOS Installer] Neue Version: 0.1.1           
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Geaenderte                    [ShadowOS Installer] Geaenderte                    [ShadowOS Installer] Geaenderte Dateien:           [ShadowOS Installer] Geaenderte Dateien:           [ShadowOS Installer] Geaenderte Dateien: 4         
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/terminal.lua           
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   boot.lua                    
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   startup.lua                 
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   system/kernel.lua           
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue Dateien:                 [ShadowOS Installer] Neue Dateien:                 [ShadowOS Installer] Neue Dateien: 81              
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   README.md                   
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/app_manager.lua        
+OK: Installer vorhanden                            
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer] ShadowOS Update startet.      
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer] Aktuelle Version: 0.1.0       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/calculator.lua         
+/data/snapshots/update_1781152215047.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/chat.lua               
+/data/backups/install_1781152215061                
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer] Alte Version: 0.1.0           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer] Geaenderte Dateien: 4         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   ...                         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Entfernte                     [ShadowOS Installer] Entfernte                     [ShadowOS Installer] Entfernte Dateien:            [ShadowOS Installer] Entfernte Dateien:            [ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer]   boot.lua                    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer]   startup.lua                 
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer]   system/kernel.lua           
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Neue Dateien: 81              
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer]   README.md                   
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer]   apps/app_manager.lua        
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer]   apps/appmanager.app         
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer]   apps/browser.app            
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer]   apps/browser.lua            
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer]   apps/calculator.app         
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Update                        [ShadowOS Installer] Update                        [ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer]   apps/calculator.lua         
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt lokal      [ShadowOS Installer] ShadowOS ist jetzt lokal      
+[ShadowOS Installer]   apps/chat.app               
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+                                                   bereit.                                            
+[ShadowOS Installer]   apps/chat.lua               
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte reboot      [ShadowOS Installer] Zum Starten bitte reboot      
+[ShadowOS Installer]   apps/dev_tools.lua          
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+                                                   ausfuehren.                                        
+[ShadowOS Installer]   apps/devtools.app           
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+                                                   OK:                                                OK:                                                OK: Installer                                      OK: Installer                                      OK: Installer beendet                              OK: Installer beendet                              OK: Installer beendet ueber                        OK: Installer beendet ueber                        OK: Installer beendet ueber Shutdown               OK: Installer beendet ueber Shutdown               OK: Installer beendet ueber Shutdown (update)      
+[ShadowOS Installer]   apps/file_manager.lua       
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+                                                   OK:                                                OK:                                                OK: Kernel                                         OK: Kernel                                         OK: Kernel aktualisiert                            
+[ShadowOS Installer]   ...                         
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+                                                   OK:                                                OK:                                                OK: Manifest                                       OK: Manifest                                       OK: Manifest geschrieben                           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+                                                   OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup vor                                     OK: Backup vor                                     OK: Backup vor Update                              OK: Backup vor Update                              OK: Backup vor Update erstellt                     
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot vor                                   OK: Snapshot vor                                   OK: Snapshot vor Update                            OK: Snapshot vor Update                            OK: Snapshot vor Update erstellt                   
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+                                                   OK:                                                OK:                                                OK: Sprache                                        OK: Sprache                                        OK: Sprache erhalten                               
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+                                                   OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme erhalten                                 
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper erhalten                             
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+                                                   OK:                                                OK:                                                OK: Hostname                                       OK: Hostname                                       OK: Hostname erhalten                              
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+                                                   OK:                                                OK:                                                OK: Benutzername                                   OK: Benutzername                                   OK: Benutzername erhalten                          
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+                                                   OK:                                                OK:                                                OK: Passwort                                       OK: Passwort                                       OK: Passwort erhalten                              
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+                                                   OK:                                                OK:                                                OK: Version                                        OK: Version                                        OK: Version migriert                               
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+                                                   OK:                                                OK:                                                OK: Legacy-Font                                    OK: Legacy-Font                                    OK: Legacy-Font entfernt                           
+[ShadowOS Installer] Update erfolgreich.           
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+                                                   OK:                                                OK:                                                OK: Desktop-Layout                                 OK: Desktop-Layout                                 OK: Desktop-Layout erhalten                        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+                                                   OK:                                                OK:                                                OK: Kontakte                                       OK: Kontakte                                       OK: Kontakte erhalten                              
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+                                                   OK:                                                OK:                                                OK: Chatdaten                                      OK: Chatdaten                                      OK: Chatdaten erhalten                             
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+                                                   OK:                                                OK:                                                OK: Notizen                                        OK: Notizen                                        OK: Notizen erhalten                               
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+                                                   OK:                                                OK:                                                OK: Logs                                           OK: Logs                                           OK: Logs erhalten                                  
+OK: Installer beendet ueber Shutdown (update)      
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+                                                   OK:                                                OK:                                                OK: ShadowNet-Daten                                OK: ShadowNet-Daten                                OK: ShadowNet-Daten erhalten                       
+OK: Kernel aktualisiert                            
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+                                                   OK:                                                OK:                                                OK: Statistik-Daten                                OK: Statistik-Daten                                OK: Statistik-Daten erhalten                       
+OK: Manifest geschrieben                           
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+                                                   OK:                                                OK:                                                OK: Changelog-Daten                                OK: Changelog-Daten                                OK: Changelog-Daten erhalten                       
+OK: Backup vor Update erstellt                     
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS Reparatur            [ShadowOS Installer] ShadowOS Reparatur            [ShadowOS Installer] ShadowOS Reparatur startet.   
+OK: Snapshot vor Update erstellt                   
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Aktuelle                      [ShadowOS Installer] Aktuelle                      [ShadowOS Installer] Aktuelle Version:             [ShadowOS Installer] Aktuelle Version:             [ShadowOS Installer] Aktuelle Version: 0.1.1       
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Installer-Version:            [ShadowOS Installer] Installer-Version:            [ShadowOS Installer] Installer-Version: 0.1.1      
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Snapshot                      [ShadowOS Installer] Snapshot                      [ShadowOS Installer] Snapshot erstellt:            [ShadowOS Installer] Snapshot erstellt:            
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+                                                   /data/snapshots/repair_1781152215818.cfg           
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Backup                        [ShadowOS Installer] Backup                        [ShadowOS Installer] Backup erstellt:              [ShadowOS Installer] Backup erstellt:              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+                                                   /data/backups/install_1781152215832                
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Alte                          [ShadowOS Installer] Alte                          [ShadowOS Installer] Alte Version:                 [ShadowOS Installer] Alte Version:                 [ShadowOS Installer] Alte Version: 0.1.1           
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue Version:                 [ShadowOS Installer] Neue Version:                 [ShadowOS Installer] Neue Version: 0.1.1           
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Geaenderte                    [ShadowOS Installer] Geaenderte                    [ShadowOS Installer] Geaenderte Dateien:           [ShadowOS Installer] Geaenderte Dateien:           [ShadowOS Installer] Geaenderte Dateien: 1         
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   apps/terminal.lua           
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue                          [ShadowOS Installer] Neue Dateien:                 [ShadowOS Installer] Neue Dateien:                 [ShadowOS Installer] Neue Dateien: 1               
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer]   system/logger.lua           
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Entfernte                     [ShadowOS Installer] Entfernte                     [ShadowOS Installer] Entfernte Dateien:            [ShadowOS Installer] Entfernte Dateien:            [ShadowOS Installer] Entfernte Dateien: 0          
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 10/98    
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 20/98    
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 30/98    
+OK: Changelog-Daten erhalten                       
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] ShadowOS Reparatur startet.   
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Aktuelle Version: 0.1.1       
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Installer-Version: 0.1.1      
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Snapshot erstellt:            
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 80/98    
+/data/snapshots/repair_1781152215818.cfg           
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien                       [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet:          [ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Backup erstellt:              
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Reparatur                     [ShadowOS Installer] Reparatur                     [ShadowOS Installer] Reparatur erfolgreich.        
+/data/backups/install_1781152215832                
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS                      [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist                  [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt            [ShadowOS Installer] ShadowOS ist jetzt lokal      [ShadowOS Installer] ShadowOS ist jetzt lokal      
+[ShadowOS Installer] Alte Version: 0.1.1           
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+                                                   bereit.                                            
+[ShadowOS Installer] Neue Version: 0.1.1           
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum                           [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten                   [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte             [ShadowOS Installer] Zum Starten bitte reboot      [ShadowOS Installer] Zum Starten bitte reboot      
+[ShadowOS Installer] Geaenderte Dateien: 1         
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+                                                   ausfuehren.                                        
+[ShadowOS Installer]   apps/terminal.lua           
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+                                                   OK:                                                OK:                                                OK: Installer                                      OK: Installer                                      OK: Installer beendet                              OK: Installer beendet                              OK: Installer beendet ueber                        OK: Installer beendet ueber                        OK: Installer beendet ueber Shutdown               OK: Installer beendet ueber Shutdown               OK: Installer beendet ueber Shutdown (repair)      
+[ShadowOS Installer] Neue Dateien: 1               
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+                                                   OK:                                                OK:                                                OK: Beschädigte                                   OK: Beschädigte                                   OK: Beschädigte App                               OK: Beschädigte App                               OK: Beschädigte App repariert                     
+[ShadowOS Installer]   system/logger.lua           
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+                                                   OK:                                                OK:                                                OK: Fehlende                                       OK: Fehlende                                       OK: Fehlende Datei                                 OK: Fehlende Datei                                 OK: Fehlende Datei wiederhergestellt               
+[ShadowOS Installer] Entfernte Dateien: 0          
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+                                                   OK:                                                OK:                                                OK: Backup                                         OK: Backup                                         OK: Backup vor                                     OK: Backup vor                                     OK: Backup vor Reparatur                           OK: Backup vor Reparatur                           OK: Backup vor Reparatur erstellt                  
+[ShadowOS Installer] Dateien verarbeitet: 10/98    
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+                                                   OK:                                                OK:                                                OK: Snapshot                                       OK: Snapshot                                       OK: Snapshot vor                                   OK: Snapshot vor                                   OK: Snapshot vor Reparatur                         OK: Snapshot vor Reparatur                         OK: Snapshot vor Reparatur erstellt                
+[ShadowOS Installer] Dateien verarbeitet: 20/98    
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+                                                   OK:                                                OK:                                                OK: Sprache                                        OK: Sprache                                        OK: Sprache erhalten                               
+[ShadowOS Installer] Dateien verarbeitet: 30/98    
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+                                                   OK:                                                OK:                                                OK: Theme                                          OK: Theme                                          OK: Theme erhalten                                 
+[ShadowOS Installer] Dateien verarbeitet: 40/98    
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+                                                   OK:                                                OK:                                                OK: Wallpaper                                      OK: Wallpaper                                      OK: Wallpaper erhalten                             
+[ShadowOS Installer] Dateien verarbeitet: 50/98    
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+                                                   OK:                                                OK:                                                OK: Hostname                                       OK: Hostname                                       OK: Hostname erhalten                              
+[ShadowOS Installer] Dateien verarbeitet: 60/98    
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+                                                   OK:                                                OK:                                                OK: Benutzername                                   OK: Benutzername                                   OK: Benutzername erhalten                          
+[ShadowOS Installer] Dateien verarbeitet: 70/98    
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+                                                   OK:                                                OK:                                                OK: Passwort                                       OK: Passwort                                       OK: Passwort erhalten                              
+[ShadowOS Installer] Dateien verarbeitet: 80/98    
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+                                                   OK:                                                OK:                                                OK: Version                                        OK: Version                                        OK: Version migriert                               
+[ShadowOS Installer] Dateien verarbeitet: 90/98    
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+                                                   OK:                                                OK:                                                OK: Legacy-Font                                    OK: Legacy-Font                                    OK: Legacy-Font entfernt                           
+[ShadowOS Installer] Reparatur erfolgreich.        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+                                                   OK:                                                OK:                                                OK: Desktop-Layout                                 OK: Desktop-Layout                                 OK: Desktop-Layout erhalten                        
+[ShadowOS Installer] ShadowOS ist jetzt lokal      
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+                                                   OK:                                                OK:                                                OK: Kontakte                                       OK: Kontakte                                       OK: Kontakte erhalten                              
+bereit.                                            
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+                                                   OK:                                                OK:                                                OK: Chatdaten                                      OK: Chatdaten                                      OK: Chatdaten erhalten                             
+[ShadowOS Installer] Zum Starten bitte reboot      
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+                                                   OK:                                                OK:                                                OK: Notizen                                        OK: Notizen                                        OK: Notizen erhalten                               
+ausfuehren.                                        
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+                                                   OK:                                                OK:                                                OK: Logs                                           OK: Logs                                           OK: Logs erhalten                                  
+OK: Installer beendet ueber Shutdown (repair)      
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+                                                   OK:                                                OK:                                                OK: ShadowNet-Daten                                OK: ShadowNet-Daten                                OK: ShadowNet-Daten erhalten                       
+OK: Beschädigte App repariert                     
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+                                                   OK:                                                OK:                                                OK: Statistik-Daten                                OK: Statistik-Daten                                OK: Statistik-Daten erhalten                       
+OK: Fehlende Datei wiederhergestellt               
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+                                                   OK:                                                OK:                                                OK: Changelog-Daten                                OK: Changelog-Daten                                OK: Changelog-Daten erhalten                       
+OK: Backup vor Reparatur erstellt                  
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+                                                   INSTALLER_UPDATE_REPAIR_OK                         
+OK: Snapshot vor Reparatur erstellt                
+OK: Sprache erhalten                               
+OK: Theme erhalten                                 
+OK: Wallpaper erhalten                             
+OK: Hostname erhalten                              
+OK: Benutzername erhalten                          
+OK: Passwort erhalten                              
+OK: Version migriert                               
+OK: Legacy-Font entfernt                           
+OK: Desktop-Layout erhalten                        
+OK: Kontakte erhalten                              
+OK: Chatdaten erhalten                             
+OK: Notizen erhalten                               
+OK: Logs erhalten                                  
+OK: ShadowNet-Daten erhalten                       
+OK: Statistik-Daten erhalten                       
+OK: Changelog-Daten erhalten                       
+INSTALLER_UPDATE_REPAIR_OK                         
+                                                   

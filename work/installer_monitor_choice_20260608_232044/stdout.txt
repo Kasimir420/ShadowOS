@@ -1,0 +1,528 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+                                                   
+CraftOS                                            CraftOS                                            CraftOS 1.9                                        
+Welcome                                            Welcome                                            Welcome to                                         Welcome to                                         Welcome to CraftOS-PC!                             Welcome to CraftOS-PC!                             Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This                        Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is                     Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the                 Welcome to CraftOS-PC! This is the ComputerCraft   Welcome to CraftOS-PC! This is the ComputerCraft   
+shell                                              shell                                              shell prompt,                                      shell prompt,                                      shell prompt, where                                shell prompt, where                                shell prompt, where you                            shell prompt, where you                            shell prompt, where you can                        shell prompt, where you can                        shell prompt, where you can run                    shell prompt, where you can run                    shell prompt, where you can run programs.          
+*                                                  *                                                  * Type                                             * Type                                             * Type "programs"                                  * Type "programs"                                  * Type "programs" to                               * Type "programs" to                               * Type "programs" to see                           * Type "programs" to see                           * Type "programs" to see the                       * Type "programs" to see the                       * Type "programs" to see the programs              * Type "programs" to see the programs              * Type "programs" to see the programs you          * Type "programs" to see the programs you          * Type "programs" to see the programs you can      * Type "programs" to see the programs you can      * Type "programs" to see the programs you can run. 
+*                                                  *                                                  * Type                                             * Type                                             * Type "help                                       * Type "help                                       * Type "help <program>"                            * Type "help <program>"                            * Type "help <program>" to                         * Type "help <program>" to                         * Type "help <program>" to see                     * Type "help <program>" to see                     * Type "help <program>" to see help                * Type "help <program>" to see help                * Type "help <program>" to see help for            * Type "help <program>" to see help for            * Type "help <program>" to see help for a          * Type "help <program>" to see help for a          * Type "help <program>" to see help for a specific * Type "help <program>" to see help for a specific 
+ 
+program.                                           
+*                                                  *                                                  * Read                                             * Read                                             * Read the                                         * Read the                                         * Read the documentation                           * Read the documentation                           * Read the documentation at                        * Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+*                                                  *                                                  * Report                                           * Report                                           * Report bugs                                      * Report bugs                                      * Report bugs to                                   * Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+
+OK:                                                OK:                                                OK: Installer                                      OK: Installer                                      OK: Installer vorhanden                            
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Angeschlossene                [ShadowOS Installer] Angeschlossene                [ShadowOS Installer] Angeschlossene Monitore       [ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] 1:                            [ShadowOS Installer] 1:                            [ShadowOS Installer] 1: left                       [ShadowOS Installer] 1: left                       [ShadowOS Installer] 1: left 30x12                 
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Setup                         [ShadowOS Installer] Setup                         [ShadowOS Installer] Setup auf                     [ShadowOS Installer] Setup auf                     [ShadowOS Installer] Setup auf Monitor             [ShadowOS Installer] Setup auf Monitor             [ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] 0                             [ShadowOS Installer] 0                             [ShadowOS Installer] 0 =                           [ShadowOS Installer] 0 =                           [ShadowOS Installer] 0 = Computer,                 [ShadowOS Installer] 0 = Computer,                 [ShadowOS Installer] 0 = Computer, A               [ShadowOS Installer] 0 = Computer, A               [ShadowOS Installer] 0 = Computer, A =             [ShadowOS Installer] 0 = Computer, A =             [ShadowOS Installer] 0 = Computer, A = alle,       [ShadowOS Installer] 0 = Computer, A = alle,       [ShadowOS Installer] 0 = Computer, A = alle, Nummer
+ 
+=                                                  =                                                  = Monitor                                          
+>                                                  >                                                  > OK:                                              > OK:                                              > OK: Installer                                    > OK: Installer                                    > OK: Installer beendet                            > OK: Installer beendet                            > OK: Installer beendet ueber                      > OK: Installer beendet ueber                      > OK: Installer beendet ueber Shutdown             
+Welcome to CraftOS-PC! This is the ComputerCraft   
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+                                                   OK:                                                OK:                                                OK: Kernel                                         OK: Kernel                                         OK: Kernel installiert                             
+shell prompt, where you can run programs.          
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+                                                   OK:                                                OK:                                                OK: Display                                        OK: Display                                        OK: Display Manager                                OK: Display Manager                                OK: Display Manager installiert                    
+* Type "programs" to see the programs you can run. 
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+                                                   OK:                                                OK:                                                OK: Animation                                      OK: Animation                                      OK: Animation Manager                              OK: Animation Manager                              OK: Animation Manager installiert                  
+* Type "help <program>" to see help for a specific 
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+                                                   OK:                                                OK:                                                OK: Terminal                                       OK: Terminal                                       OK: Terminal als                                   OK: Terminal als                                   OK: Terminal als Desktop                           OK: Terminal als Desktop                           OK: Terminal als Desktop deaktiviert               
+program.                                           
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+                                                   OK:                                                OK:                                                OK: Monitor                                        OK: Monitor                                        OK: Monitor als                                    OK: Monitor als                                    OK: Monitor als Desktop                            OK: Monitor als Desktop                            OK: Monitor als Desktop gespeichert                
+* Read the documentation at                        
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+                                                   OK:                                                OK:                                                OK: Boot-Animation                                 OK: Boot-Animation                                 OK: Boot-Animation Standard                        OK: Boot-Animation Standard                        OK: Boot-Animation Standard gespeichert            
+https://www.craftos-pc.cc/docs/.                   
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+                                                   OK:                                                OK:                                                OK: Shutdown-Animation                             OK: Shutdown-Animation                             OK: Shutdown-Animation Standard                    OK: Shutdown-Animation Standard                    OK: Shutdown-Animation Standard gespeichert        
+* Report bugs to                                   
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+                                                   OK:                                                OK:                                                OK: Auto-Redraw                                    OK: Auto-Redraw                                    OK: Auto-Redraw Standard                           OK: Auto-Redraw Standard                           OK: Auto-Redraw Standard gespeichert               
+https://www.craftos-pc.cc/bugreport.               
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Angeschlossene                [ShadowOS Installer] Angeschlossene                [ShadowOS Installer] Angeschlossene Monitore       [ShadowOS Installer] Angeschlossene Monitore       
+                                                   
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+                                                   erkannt:                                           
+OK: Installer vorhanden                            
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] 1:                            [ShadowOS Installer] 1:                            [ShadowOS Installer] 1: left                       [ShadowOS Installer] 1: left                       [ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] Setup                         [ShadowOS Installer] Setup                         [ShadowOS Installer] Setup auf                     [ShadowOS Installer] Setup auf                     [ShadowOS Installer] Setup auf Monitor             [ShadowOS Installer] Setup auf Monitor             [ShadowOS Installer] Setup auf Monitor ausgeben?   
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+                                                   [ShadowOS                                          [ShadowOS                                          [ShadowOS Installer]                               [ShadowOS Installer]                               [ShadowOS Installer] 0                             [ShadowOS Installer] 0                             [ShadowOS Installer] 0 =                           [ShadowOS Installer] 0 =                           [ShadowOS Installer] 0 = Computer,                 [ShadowOS Installer] 0 = Computer,                 [ShadowOS Installer] 0 = Computer, A               [ShadowOS Installer] 0 = Computer, A               [ShadowOS Installer] 0 = Computer, A =             [ShadowOS Installer] 0 = Computer, A =             [ShadowOS Installer] 0 = Computer, A = alle,       [ShadowOS Installer] 0 = Computer, A = alle,       [ShadowOS Installer] 0 = Computer, A = alle, Nummer
+ 
+
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+                                                   =                                                  =                                                  = Monitor                                          
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+                                                   >                                                  >                                                  > INSTALLER_MONITOR_CHOICE_FAIL                    
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+                                                   FEHLER:                                            FEHLER:                                            FEHLER: Neustart-Button                            FEHLER: Neustart-Button                            FEHLER: Neustart-Button triggert                   FEHLER: Neustart-Button triggert                   FEHLER: Neustart-Button triggert Reboot            
+= Monitor                                          
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+                                                   stack                                              stack                                              stack traceback:                                   
+> OK: Installer beendet ueber Shutdown             
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+                                                   	                                                  	[C]:                                              	[C]:                                              	[C]: in                                           	[C]: in                                           	[C]: in function                                  	[C]: in function                                  	[C]: in function 'error'                          
+OK: Kernel installiert                             
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+                                                   	                                                  	startup.lua:159:                                  	startup.lua:159:                                  	startup.lua:159: in                               	startup.lua:159: in                               	startup.lua:159: in function                      	startup.lua:159: in function                      	startup.lua:159: in function 'check'              
+OK: Display Manager installiert                    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+	startup.lua:159: in function 'check'              
+                                                   	                                                  	startup.lua:208:                                  	startup.lua:208:                                  	startup.lua:208: in                               	startup.lua:208: in                               	startup.lua:208: in function                      	startup.lua:208: in function                      	startup.lua:208: in function <startup.lua:164>    
+OK: Animation Manager installiert                  
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+	startup.lua:159: in function 'check'              
+	startup.lua:208: in function <startup.lua:164>    
+                                                   	                                                  	[C]:                                              	[C]:                                              	[C]: in                                           	[C]: in                                           	[C]: in function                                  	[C]: in function                                  	[C]: in function 'xpcall'                         
+OK: Terminal als Desktop deaktiviert               
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+	startup.lua:159: in function 'check'              
+	startup.lua:208: in function <startup.lua:164>    
+	[C]: in function 'xpcall'                         
+                                                   	                                                  	startup.lua:215:                                  	startup.lua:215:                                  	startup.lua:215: in                               	startup.lua:215: in                               	startup.lua:215: in function                      	startup.lua:215: in function                      	startup.lua:215: in function 'fn'                 
+OK: Monitor als Desktop gespeichert                
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+	startup.lua:159: in function 'check'              
+	startup.lua:208: in function <startup.lua:164>    
+	[C]: in function 'xpcall'                         
+	startup.lua:215: in function 'fn'                 
+                                                   	                                                  	/rom/startup.lua:250:                             	/rom/startup.lua:250:                             	/rom/startup.lua:250: in                          	/rom/startup.lua:250: in                          	/rom/startup.lua:250: in main                     	/rom/startup.lua:250: in main                     	/rom/startup.lua:250: in main chunk               
+OK: Boot-Animation Standard gespeichert            
+OK: Shutdown-Animation Standard gespeichert        
+OK: Auto-Redraw Standard gespeichert               
+[ShadowOS Installer] Angeschlossene Monitore       
+erkannt:                                           
+[ShadowOS Installer] 1: left 30x12                 
+[ShadowOS Installer] Setup auf Monitor ausgeben?   
+[ShadowOS Installer] 0 = Computer, A = alle, Nummer
+= Monitor                                          
+> INSTALLER_MONITOR_CHOICE_FAIL                    
+FEHLER: Neustart-Button triggert Reboot            
+stack traceback:                                   
+	[C]: in function 'error'                          
+	startup.lua:159: in function 'check'              
+	startup.lua:208: in function <startup.lua:164>    
+	[C]: in function 'xpcall'                         
+	startup.lua:215: in function 'fn'                 
+	/rom/startup.lua:250: in main chunk               
+                                                   

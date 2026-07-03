@@ -1,0 +1,78 @@
+[2026-06-13 07:03:41] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:03:53] Prozess gestartet: Einstellungen PID 101
+[2026-06-13 07:03:54] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:04:18] Prozess gestartet: Einstellungen PID 100
+[2026-06-13 07:04:18] Prozess gestartet: App-Manager PID 101
+[2026-06-13 07:04:18] Prozess gestartet: Terminal PID 102
+[2026-06-13 07:04:18] Prozess gestartet: Terminal PID 103
+[2026-06-13 07:04:19] Prozess gestartet: Einstellungen PID 100
+[2026-06-13 07:04:19] Prozess gestartet: Settings PID 100
+[2026-06-13 07:04:19] Prozess gestartet: Terminal PID 101
+[2026-06-13 07:04:19] Prozess gestoppt: PID 101
+[2026-06-13 07:04:19] Prozess gestartet: Terminal PID 102
+[2026-06-13 07:04:19] Prozess gestoppt: PID 102
+[2026-06-13 07:04:19] Prozess gestartet: App-Manager PID 100
+[2026-06-13 07:04:19] Prozess gestartet: Terminal PID 101
+[2026-06-13 07:04:21] Prozess gestartet: Pakete PID 100
+[2026-06-13 07:04:21] Package installiert: notes_demo
+[2026-06-13 07:04:21] Prozess gestartet: Notizen Demo PID 101
+[2026-06-13 07:04:21] Package entfernt: notes_demo
+[2026-06-13 07:16:42] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:16:48] Prozess gestartet: Einstellungen PID 101
+[2026-06-13 07:16:49] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:17:07] Prozess gestartet: Pakete PID 100
+[2026-06-13 07:17:07] Package installiert: notes_demo
+[2026-06-13 07:17:07] Prozess gestartet: Notizen Demo PID 101
+[2026-06-13 07:17:07] Package entfernt: notes_demo
+[2026-06-13 07:17:08] Prozess gestartet: Einstellungen PID 100
+[2026-06-13 07:17:08] Prozess gestartet: App-Manager PID 101
+[2026-06-13 07:17:08] Prozess gestartet: Terminal PID 102
+[2026-06-13 07:17:08] Prozess gestartet: Terminal PID 103
+[2026-06-13 07:17:08] Prozess gestartet: Einstellungen PID 100
+[2026-06-13 07:17:09] Prozess gestartet: App-Manager PID 100
+[2026-06-13 07:17:09] Prozess gestartet: Terminal PID 101
+[2026-06-13 07:22:39] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:22:46] Prozess gestartet: Einstellungen PID 101
+[2026-06-13 07:22:46] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:23:29] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:23:29] Prozess gestoppt: PID 100
+[2026-06-13 07:23:29] Prozess gestartet: ShadowOS Statistics PID 101
+[2026-06-13 07:23:36] Prozess gestartet: Einstellungen PID 102
+[2026-06-13 07:23:36] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:23:45] Prozess gestartet: Pakete PID 100
+[2026-06-13 07:23:45] Package installiert: notes_demo
+[2026-06-13 07:23:45] Prozess gestartet: Notizen Demo PID 101
+[2026-06-13 07:23:45] Package entfernt: notes_demo
+[2026-06-13 07:23:45] Prozess gestartet: Einstellungen PID 100
+[2026-06-13 07:23:45] Prozess gestartet: App-Manager PID 101
+[2026-06-13 07:23:45] Prozess gestartet: Terminal PID 102
+[2026-06-13 07:23:45] Prozess gestartet: Terminal PID 103
+[2026-06-13 07:23:46] Prozess gestartet: App-Manager PID 100
+[2026-06-13 07:23:46] Prozess gestartet: Terminal PID 101
+[2026-06-13 07:29:46] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:29:46] Prozess gestoppt: PID 100
+[2026-06-13 07:29:46] Prozess gestartet: ShadowOS Statistics PID 101
+[2026-06-13 07:29:54] Prozess gestartet: Einstellungen PID 102
+[2026-06-13 07:29:54] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:31:54] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:31:54] Prozess gestoppt: PID 100
+[2026-06-13 07:31:54] Prozess gestartet: ShadowOS Statistics PID 101
+[2026-06-13 07:32:01] Prozess gestartet: Einstellungen PID 102
+[2026-06-13 07:32:01] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:32:08] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:39:32] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:40:59] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:42:05] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:42:41] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:44:43] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:45:39] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:46:47] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:47:14] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:47:14] Prozess gestoppt: PID 100
+[2026-06-13 07:47:14] Prozess gestartet: ShadowOS Statistics PID 101
+[2026-06-13 07:47:21] Prozess gestartet: Einstellungen PID 102
+[2026-06-13 07:47:21] Prozess gestartet: ShadowOS Statistics PID 100
+[2026-06-13 07:47:29] Prozess gestartet: Pakete PID 100
+[2026-06-13 07:47:29] Package installiert: notes_demo
+[2026-06-13 07:47:29] Prozess gestartet: Notizen Demo PID 101
+[2026-06-13 07:47:29] Package entfernt: notes_demo

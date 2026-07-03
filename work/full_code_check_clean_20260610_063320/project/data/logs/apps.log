@@ -1,0 +1,42 @@
+[2026-06-10 06:33:47] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:33:47] Prozess gestartet: Dateien PID 101
+[2026-06-10 06:33:47] Prozess gestartet: Einstellungen PID 102
+[2026-06-10 06:33:47] Prozess gestartet: Chat PID 103
+[2026-06-10 06:33:47] Phase-1-Smoke-Test App-Log.
+[2026-06-10 06:33:48] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:33:48] Prozess gestoppt: PID 100
+[2026-06-10 06:33:48] Prozess gestartet: Chat PID 100
+[2026-06-10 06:33:48] Prozess gestartet: Einstellungen PID 101
+[2026-06-10 06:33:48] Prozess gestartet: Pakete PID 100
+[2026-06-10 06:33:49] Package installiert: notes_demo
+[2026-06-10 06:33:49] Prozess gestartet: Notizen Demo PID 101
+[2026-06-10 06:33:49] Package entfernt: notes_demo
+[2026-06-10 06:33:49] Package installiert: notes_demo
+[2026-06-10 06:33:49] Package entfernt: notes_demo
+[2026-06-10 06:33:49] Prozess gestartet: Dev Tools PID 100
+[2026-06-10 06:33:50] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:33:50] Prozess gestartet: Dev Tools PID 101
+[2026-06-10 06:33:50] Prozess gestartet: Einstellungen PID 100
+[2026-06-10 06:33:50] Prozess gestartet: Drag PID 100
+[2026-06-10 06:33:50] Prozess gestartet: Einstellungen PID 101
+[2026-06-10 06:33:51] Prozess gestartet: Rechner PID 100
+[2026-06-10 06:33:51] Prozess gestartet: Spiele PID 101
+[2026-06-10 06:33:51] Prozess gestartet: Notizen PID 102
+[2026-06-10 06:33:51] Prozess gestoppt: PID 102
+[2026-06-10 06:33:51] Prozess gestoppt: PID 101
+[2026-06-10 06:33:51] Prozess gestoppt: PID 100
+[2026-06-10 06:33:51] Prozess gestartet: Settings PID 100
+[2026-06-10 06:33:51] Prozess gestartet: Terminal PID 101
+[2026-06-10 06:33:51] Prozess gestoppt: PID 101
+[2026-06-10 06:33:51] Prozess gestartet: Terminal PID 102
+[2026-06-10 06:33:51] Prozess gestoppt: PID 102
+[2026-06-10 06:33:52] Prozess gestartet: App-Manager PID 100
+[2026-06-10 06:33:52] Prozess gestartet: Terminal PID 101
+[2026-06-10 06:33:54] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:33:54] Prozess gestartet: Einstellungen PID 101
+[2026-06-10 06:33:54] Prozess gestartet: Dateien PID 102
+[2026-06-10 06:33:54] Prozess gestartet: Chat PID 103
+[2026-06-10 06:33:54] Prozess gestoppt: PID 101
+[2026-06-10 06:33:54] Prozess gestoppt: PID 103
+[2026-06-10 06:33:54] Prozess gestoppt: PID 102
+[2026-06-10 06:33:54] Prozess gestoppt: PID 100

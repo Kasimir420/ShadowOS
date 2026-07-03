@@ -1,0 +1,39 @@
+[2026-06-09 15:25:00] Prozess gestartet: Terminal PID 100
+[2026-06-09 15:25:00] Prozess gestoppt: PID 100
+[2026-06-09 15:27:20] Prozess gestartet: Rechner PID 100
+[2026-06-09 15:27:20] Prozess gestartet: Spiele PID 101
+[2026-06-09 15:27:20] Prozess gestartet: Notizen PID 102
+[2026-06-09 15:27:20] Prozess gestoppt: PID 102
+[2026-06-09 15:27:20] Prozess gestoppt: PID 101
+[2026-06-09 15:27:20] Prozess gestoppt: PID 100
+[2026-06-10 02:32:40] Prozess gestartet: Settings PID 100
+[2026-06-10 02:32:40] Prozess gestartet: Terminal PID 101
+[2026-06-10 02:32:40] Prozess gestoppt: PID 101
+[2026-06-10 02:32:40] Prozess gestartet: App-Manager PID 100
+[2026-06-10 02:32:40] Prozess gestartet: Terminal PID 101
+[2026-06-10 02:32:40] Prozess gestartet: Terminal PID 102
+[2026-06-10 02:32:40] Prozess gestoppt: PID 102
+[2026-06-10 02:35:19] Prozess gestartet: Settings PID 100
+[2026-06-10 02:35:19] Prozess gestartet: Terminal PID 101
+[2026-06-10 02:35:19] Prozess gestoppt: PID 101
+[2026-06-10 02:35:19] Prozess gestartet: Terminal PID 102
+[2026-06-10 02:35:19] Prozess gestoppt: PID 102
+[2026-06-10 02:35:19] Prozess gestartet: App Manager PID 100
+[2026-06-10 02:35:19] Prozess gestartet: Terminal PID 101
+[2026-06-10 02:44:15] Prozess gestartet: App Manager PID 100
+[2026-06-10 02:44:15] Prozess gestartet: Terminal PID 101
+[2026-06-10 06:26:33] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:26:33] Prozess gestartet: Dateien PID 101
+[2026-06-10 06:26:33] Prozess gestartet: Einstellungen PID 102
+[2026-06-10 06:26:33] Prozess gestartet: Chat PID 103
+[2026-06-10 06:26:33] Phase-1-Smoke-Test App-Log.
+[2026-06-10 06:26:33] Prozess gestartet: Terminal PID 100
+[2026-06-10 06:26:33] Prozess gestoppt: PID 100
+[2026-06-10 06:26:33] Prozess gestartet: Chat PID 100
+[2026-06-10 06:26:33] Prozess gestartet: Einstellungen PID 101
+[2026-06-10 06:26:34] Prozess gestartet: Pakete PID 100
+[2026-06-10 06:26:34] Package installiert: notes_demo
+[2026-06-10 06:26:34] Prozess gestartet: Notizen Demo PID 101
+[2026-06-10 06:26:34] Package entfernt: notes_demo
+[2026-06-10 06:26:34] Package installiert: notes_demo
+[2026-06-10 06:26:34] Package entfernt: notes_demo
